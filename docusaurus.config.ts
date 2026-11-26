@@ -5,8 +5,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Wiki',
-  tagline: 'Documentação do teclado Tergo Sofle',
+  title: 'Tergo Wiki',
+  tagline: 'Documentação oficial do teclado ergonômico Tergo Sofle',
   favicon: 'logo/logo_icon_l_png.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -44,10 +44,8 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/TergoTeclados/Tergo-Sofle-Documentation/edit/main/',
         },
         blog: {
           showReadingTime: true,
@@ -55,10 +53,8 @@ const config: Config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/TergoTeclados/Tergo-Sofle-Documentation/edit/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',

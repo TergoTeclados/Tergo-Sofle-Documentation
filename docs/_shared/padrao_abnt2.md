@@ -1,8 +1,3 @@
-### Padrão ABNT2
+Este é o mapa da camada principal no padrão **ABNT2**. As teclas destacadas em vermelho são as que mudam em relação ao padrão internacional:
 
-Nesse padrão, esse é o layout de teclas da camada base do seu teclado.
-
-As teclas abaixo em vermelho são as que são diferentes em relação ao layout internacional.
-
-![Exemplo](/img/base_abnt.svg)
-
+![Camada base ABNT2](/img/base_abnt.svg)

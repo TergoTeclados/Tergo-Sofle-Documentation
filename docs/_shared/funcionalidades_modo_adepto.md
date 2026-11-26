@@ -1,20 +1,11 @@
-### Funcionalidades que já vem configuradas no modo adepto (camada 1)
+<details>
+<summary>O que muda no Modo Adepto? (clique para conhecer)</summary>
 
-O modo adepto muda qual é a camada base.
+O **Modo Adepto** ativa teclas com duplo comportamento (**Tap-Hold**: um toque rápido faz uma ação, segurar faz outra):
 
-Você pode colocar o que quiser na camada que corresponde ao modo adepto (camada 1), mas ela é chamada assim pois já vem com funcionalidades interessantes configuradas que devem tornar sua experiência de digitação ainda mais avançada.
+- **Espaço com camada de Mouse:** tocar digita espaço normalmente; segurar ativa a camada que simula o mouse.
+- **Home Row Mods:** segurar as teclas da fileira central (onde seus dedos já descansam) aciona modificadores como `Ctrl`, `Alt`, `Shift` e `Win/Cmd`, reduzindo o esforço dos dedos mínimos.
 
-Essas funcionalidades consistem de teclas com comportamentos especiais que visam uma experiência ainda mais ergonômica e avançada de digitação. Em destaque, ele adiciona teclas com:
+Recomendamos primeiro se adaptar bem ao teclado e ler o [guia de como digitar com ergonomia](../ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md) antes de experimentar o Modo Adepto.
 
-- Duplo comportamento para a tecla espaço (também conhecido como Tap-Hold) para ir à camada do simulador de mouse se segurada;
-
-- Comportamento Tap-Hold nas teclas da Home Row para utilização de modificadores.
-
-Não se assuste! Te explicamos tudo. Um passo por vez.
-
-Recomenda-se que você explore o restante do manual e, em seguida, o [guia de como digitar com ergonomia](../ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md), e que se adapte ao teclado antes de você experimentar essas funcionalidades do modo adepto.
-
-:::note
-Alterar entre o modo básico e adepto não é persistente, voltando ao modo básico caso o teclado seja reiniciado.
-:::
-
+</details>

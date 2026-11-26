@@ -1,6 +1,5 @@
-## Como digitar com o teclado Tergo
+## Próximo passo: comece a digitar com ergonomia {#proximos-passos}
 
-Este guia é o próximo que você deve seguir após ler este atual.
+Agora que você já conhece o básico do seu teclado, o próximo passo é aprender a posicionar mãos, braços e inclinadores, além de praticar a digitação no seu ritmo.
 
-Visite o [guia de como digitar com ergonomia](../ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md) e entenda as maneiras ideais de utilizar seu teclado Tergo.
-
+👉 **Continue em: [Como digitar com ergonomia](../ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md)**

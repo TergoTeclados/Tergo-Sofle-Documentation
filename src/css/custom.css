@@ -4,28 +4,29 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/* Paleta harmonizada com a identidade visual azul/indigo da Tergo */
 :root {
   --ifm-color-primary: #313fc2;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary-dark: #2c38af;
+  --ifm-color-primary-darker: #2935a5;
+  --ifm-color-primary-darkest: #222c88;
+  --ifm-color-primary-light: #3d4bcd;
+  --ifm-color-primary-lighter: #4856d0;
+  --ifm-color-primary-lightest: #6873d8;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #8e97e6;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+/* Tons mais claros no tema escuro para ótimo contraste */
+html[data-theme='dark'] {
+  --ifm-color-primary: #9da6f2;
+  --ifm-color-primary-dark: #7f8bec;
+  --ifm-color-primary-darker: #707de9;
+  --ifm-color-primary-darkest: #4b5be1;
+  --ifm-color-primary-light: #bbc1f8;
+  --ifm-color-primary-lighter: #cad0fa;
+  --ifm-color-primary-lightest: #eef0fe;
+  --ifm-link-color: #9da6f2;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
@@ -34,5 +35,16 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: 0.75rem;
+}
+
+/* Melhor legibilidade para imagens nos manuais */
+.markdown img {
+  border-radius: 8px;
+}
+
+/* Tabelas um pouco mais confortáveis de ler */
+.markdown table {
+  display: table;
+  width: 100%;
 }

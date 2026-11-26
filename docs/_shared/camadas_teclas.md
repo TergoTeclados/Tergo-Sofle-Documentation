@@ -1,75 +1,44 @@
-## Camadas de teclas
+**"Onde foram parar as setas, o F1–F12 e os outros símbolos?"**
 
-**Onde estão as outras teclas do meu teclado?**
+O Tergo Sofle tem todas essas teclas, mas organizadas em **camadas**, para que você alcance tudo sem precisar tirar as mãos da posição de repouso.
 
-Seu teclado tem mais teclas do que você vê na camada principal!
-
-**Como usar:** Segure uma tecla especial de mudança de camada e pressione outra tecla para acessar as teclas dessa camada.
-
-:::tip
-
-Funciona de forma parecida como a tecla **Shift** em teclados normais:
-
-Quando você segura o Shift, as teclas mudam de função (números viram símbolos, letras ficam maiúsculas).
-
+:::tip Pense nas camadas como a tecla Shift
+Em qualquer teclado comum, segurar **Shift** muda temporariamente o que as teclas fazem (letras viram maiúsculas, números viram símbolos). No Tergo Sofle, existem teclas dedicadas que fazem o mesmo para outras funções: **você segura a tecla da camada e pressiona a tecla desejada**.
 :::
 
-No Tergo Sofle, você tem **6 camadas** diferentes:
-- **Base**: Letras, números e teclas básicas
-- **Símbolos**: Símbolos especiais, F1-F12, setas
-- **Mídia**: Controle de volume, play/pause
-- **Mouse**: Simula movimentos do mouse
-- **Numérico**: Teclado numérico completo.
-- **Ajustes**: Configurações do teclado
+Seu teclado vem com **6 camadas** configuradas de fábrica:
 
-**Veja abaixo onde as teclas de mudança de camadas ficam no seu teclado:**
+| Camada | O que tem nela |
+|---|---|
+| **Base** | Letras, números e teclas do dia a dia |
+| **Símbolos e Navegação** | Símbolos especiais, `F1–F12` e setas direcionais |
+| **Mídia** | Controle de volume e play/pause |
+| **Numérico** | Teclado numérico completo |
+| **Ajustes** | Configurações do próprio teclado (RGB, modos, Bluetooth, etc.) |
+| **Mouse** | Simula movimentos e cliques do mouse *(acessível no Modo Adepto, explicado ao final)* |
 
-![Exemplo](/img/exemplo_teclas_camada_destacadas.svg)
+Veja abaixo onde ficam as teclas que ativam cada camada:
 
-:::note Sobre a camada de mouse
+![Teclas de mudança de camada destacadas](/img/exemplo_teclas_camada_destacadas.svg)
 
-Te ensinaremos como acessar a camada de mouse posteriormente neste guia.
+### Na prática: como usar as setas
 
-:::
+As setas direcionais ficam na camada **Símbolos e Navegação**, na metade direita:
 
-### Exemplo de camada: como usar as setas de navegação
+![Camada de símbolos e navegação](/img/exemplo_camada_simbolos.svg)
 
-Você quer usar setas de navegação?
+Para usá-las:
+1. **Segure** a tecla da camada **Símbolos e Navegação** (tecla do dedão na metade esquerda).
+2. **Pressione** onde ficam `I`, `J`, `K` e `L`:
+   - `I` → `↑` (cima)
+   - `K` → `↓` (baixo)
+   - `J` → `←` (esquerda)
+   - `L` → `→` (direita)
 
-Perceba que elas se localizam na camada de **Símbolos e Navegação**, na metade direita do teclado:
+### Mapa completo das camadas
 
-![Exemplo](/img/exemplo_camada_simbolos.svg)
+A imagem abaixo reúne todas as camadas para consulta rápida. Observe o título de cada bloco (alguns diferem entre **ABNT2 / ANSI** e **Com fio / Sem fio**).
 
-Assim, para utilizá-las:
-- Segure a tecla que acessa a camada de **Símbolos e Navegação** (tecla do dedão na metade esquerda do teclado)
-- Clique onde se localizam as teclas de seta:
-  - `↑` fica onde está a tecla física `I`
-  - `↓` fica onde está a tecla física `K`
-  - `←` fica onde está a tecla física `J`
-  - `→` fica onde está a tecla física `L`
+*Dica: você também pode visualizar e editar todas as camadas em tempo real pelo software do teclado, mostrado logo adiante (na versão com fio, o Vial identifica as camadas por número em vez de nome).*
 
-### Todas camadas de teclas
-
-Veja todas as camadas de teclas na imagem abaixo.
-
-:::tip
-
-Além de utilizar a imagem mais abaixo como referência, você pode se guiar e customizá-las pelo software do teclado, que será mostrado logo em seguida.
-
-:::
-
-:::note Sobre as imagens abaixo
-
-Atente-se ao título das imagens abaixo.
-
-Algumas fotos parecem duplicadas, mas é porque referem-se especificamente ao padrão ABNT2/ANSI ou versão Padrão/Wireless do teclado.
-
-:::
-
-:::note Sobre visualizar no software de customização
-
-No software de customização, que mostraremos em seguida, as camadas podem não são identificadas pelo nome na **versão com fio**, mas podem ser identificadas pelo conteúdo presente nelas.
-
-:::
-
-![Todas camadas de todas versões](/img/todas-camadas-todas-versoes.svg)
+![Todas as camadas de todas as versões](/img/todas-camadas-todas-versoes.svg)

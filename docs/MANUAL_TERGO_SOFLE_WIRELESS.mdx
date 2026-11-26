@@ -1,8 +1,10 @@
 ---
-sidebar_label: 'Manual Tergo Sofle Wireless'
+sidebar_label: 'Manual (Sem fio / Wireless)'
 sidebar_position: 3
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 import Inclinadores from './_shared/inclinadores.md';
 import LayoutTeclado from './_shared/layout_teclado.md';
 import PadraoInternacional from './_shared/padrao_internacional_ansi_wireless.md';
@@ -12,349 +14,226 @@ import ModoBasicoAdepto from './_shared/modo_basico_adepto.md';
 import FuncionalidadesModoAdepto from './_shared/funcionalidades_modo_adepto.md';
 import ComoDigitar from './_shared/como_digitar.md';
 import Contato from './_shared/contato.md';
-import PratiqueDigitacao from './_shared/pratique_digitacao.md';
-import TeclasFisicas from './_shared/teclas_fisicas.md'
+import TeclasFisicas from './_shared/teclas_fisicas.md';
 
-# Manual Tergo Sofle Wireless
+# Manual Tergo Sofle (Sem fio / Wireless)
 
-**O lançamento da versão sem fio é novidade para você? [Clique aqui](https://tecladoergonomico.com.br/blog/versao-sem-fio-ja-disponivel/) e leia sobre esse lançamento.**
+Neste manual você encontra o essencial para ligar, entender e configurar o seu Tergo Sofle **sem fio (Wireless)**, passo a passo e sem pressa.
 
-Este manual é especificamente para a versão sem fio do teclado Tergo Sofle.
+*Adquiriu a versão com fio? Veja o [Manual (Com fio)](./MANUAL_TERGO_SOFLE.mdx).*
 
-Se você adquiriu a versão com fio, veja o [manual da versão com fio](./MANUAL_TERGO_SOFLE.mdx).
+:::tip Dica antes de começar
+Recomendamos passar por este manual antes de treinar digitação para entender onde ficam as teclas e camadas. Mas, se já quiser testar a digitação agora, você pode ir direto para a seção [**Pratique a digitação!**](ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md#pratique-a-digitação).
+:::
 
-## Resumo
+---
 
-Neste manual você vai saber os aspectos importantes para utilizar seu teclado Tergo Sofle.
+## 1. Instalação e inclinadores
 
-## Aproveite sua jornada!
+1. **Conecte o receptor USB** ao seu computador.
+2. **Ligue as duas metades** empurrando as chaves laterais **para frente**.
 
-Com um passo de cada vez, entenda cada aspecto do seu teclado.
-
-Os guias te ajudarão e estão super detalhados, para que você desfrute do máximo potencial de cada aspecto do seu teclado.
-
-## Instalação
-
-- Conecte o receptor do teclado ao seu computador;
-
-- Ligue as metades do teclado empurrando as chaves laterais para frente.
+:::warning Cuidado com a chave lateral liga/desliga
+Deslize a chave com suavidade e nunca force além do limite para evitar quebrá-la. No uso do dia a dia, você não precisa ficar desligando o teclado, pois ele entra automaticamente em modo de economia de energia (veja os detalhes na seção de bateria).
+:::
 
 <Inclinadores />
 
-<PratiqueDigitacao />
+---
 
-## Cuidados com seu teclado
-
-Antes de explorarmos o restante das funcionalidades, é importante que você conheça alguns cuidados essenciais para manter seu teclado funcionando perfeitamente por muito tempo.
-
-O teclado Tergo foi projetado para ser durável e facilmente renovável, mas é importante ficar atento a nossas recomendações:
-
-:::warning Cuidados com durabilidade
-- **Cuidados com chave liga/desliga**: Não force a chave
-- **Ao conectar cabos**: Não force os conectores USB **superiores**. Se o cabo não entrar facilmente, verifique se está na posição correta antes de aplicar força
-- **Proteção contra líquidos**: Mantenha bebidas e outros líquidos longe do teclado para evitar danos
-- **Manutenção e desmontagem**: Se precisar desmontar o teclado ou realizar manutenções, consulte primeiro o [manual de montagem e manutenção](./CUIDADOS_E_RESOLUCAO/manutencao/MANUAL_DE_MONTAGEM_E_MANUTENCAO.mdx) para fazer isso com segurança
-:::
-
-:::note Cuidados com limpeza
-- **Exposição ao sol**: Evite deixar o teclado exposto diretamente à luz solar, pois isso pode danificar os componentes
-- **Produtos para limpeza**: Evite usar álcool para limpar a estrutura do teclado. As peças superiores (exceto as teclas) podem ser pintadas e o álcool pode afetar a tinta
-- **Método recomendado**: Prefira limpar o teclado a seco, usando um pano macio ou a vassourinha que enviamos junto com o teclado
-:::
-
-:::tip Dica para preservar chaves liga/desliga
-Para evitar desgaste desnecessário, não se preocupe em desligar as metades quando não for necessário. O teclado tem baixo consumo no modo de descanso.
-:::
-
-:::tip Cuidados com bateria
-Recomendamos uma inspeção anual da bateria. 
-
-Verifique periodicamente se há sinais de estufamento (inchaço), vazamentos ou danos físicos.
-
-Não é normal acontecer e nunca tivemos relatos disso, porém é um cuidado que se deve ter com baterias.
-
-Caso note qualquer irregularidade, realize a troca imediata para evitar danos ao teclado.
-:::
+## 2. Layout de teclas
 
 <LayoutTeclado />
 
-## Layout de teclas
+### Mapa da camada principal
 
-O seu teclado pode vir configurado no [padrão internacional (ASNI)](#padrão-internacional-ansi) ou em [português (ABNT2)](#padrão-abnt2).
+Selecione abaixo o padrão do seu teclado para ver o layout correspondente:
+
+<Tabs groupId="keyboard-layout">
+  <TabItem value="abnt2" label="Português (ABNT2)" default>
+    <PadraoABNT2 />
+  </TabItem>
+  <TabItem value="ansi" label="Internacional (ANSI)">
+    <PadraoInternacional />
+  </TabItem>
+</Tabs>
 
 <TeclasFisicas />
 
-<PadraoInternacional />
+---
 
-<PadraoABNT2 />
+## 3. Camadas de teclas
 
 <CamadasTeclas />
 
-## ZMK Studio: Software para configuração
+---
 
-### Acessar o ZMK Studio
+## 4. Receptor, bateria e Bluetooth
 
-:::warning
-Após abrir o ZMK Studio e selecionar seu teclado, você verá uma mensagem na sua tela pedindo para "desbloquear" seu teclado.
+### Receptor com tela
 
-Há 2 formas de fazer isso.
+![Receptor com tela do Tergo Sofle Wireless](/img/receptor_com_tela.jpg)
 
-A primeira é:
-- Primeiro: Segure a tecla para acessar a camada de ajustes (conforme exemplo abaixo)
-- Segundo: Clique na tecla `ESC` (tecla mais superior à esquerda no teclado)
+O receptor com tela mostra informações úteis em tempo real:
+- Nível de bateria de cada metade
+- Status da conexão com o computador (dongle) e dispositivos Bluetooth
+- Teclas modificadoras ativas (`Ctrl`, `Alt`, `Shift`, `Cmd/Win`, `CapsLock`, etc.)
+- Camada ativa no momento
 
-A segunda forma é:
-- Clicar ao mesmo tempo as 2 teclas mostradas na imagem mais abaixo.
-
-Consulte as imagens abaixo.
+:::note Como ler o indicador de bateria na tela
+- **A queda não é linear:** é normal parecer que desce rápido de 100% para ~80%, mas isso é apenas uma limitação da estimativa visual.
+- **Durante a recarga:** a tela exibirá `100%` enquanto o cabo estiver conectado. Guie-se pelo **LED azul** próximo ao USB para saber quando a carga terminou.
+- **Quando chegar a 0%:** o indicador some, mas o teclado ainda funciona por algum tempo. Coloque para carregar assim que possível.
 :::
 
-Forma 1 de desbloquear:
+### Bateria e recarga
 
-![Exemplo](/img/wireless-desbloquear-zmk-studio.svg)
+- **Duração estimada:** cerca de **1 mês** por carga (uso de ~8h/dia, sem precisar desligar).
+- **Descanso automático:** após **15 minutos** sem uso, entra em sono profundo e acorda instantaneamente ao apertar qualquer tecla.
+- **Tempo de carga:** carga completa em aproximadamente **1 hora**.
 
-Forma 2 de desbloquear (a partir da versão 1.2.0 do _firmware_):
+:::warning Como recarregar corretamente
+1. Mantenha a chave lateral na posição **ligado (para frente)**.
+2. Conecte um cabo USB-C na metade que deseja carregar.
+3. Uma **luz azul** próxima à entrada USB ficará acesa enquanto carrega e **apagará** quando a carga atingir 100%.
+:::
 
-![Exemplo](/img/desbloquear_zmk_studio_2.svg)
+**Boas práticas de bateria**
+- **Não precisa desligar todo dia:** o consumo em descanso é mínimo e deixar ligado preserva a chave física. Desligue as metades apenas se for guardar o teclado por bastante tempo, viajar/enviar pelos Correios ou abrir para manutenção.
+- **Recarregue antes de zerar:** tente recarregar preventivamente a cada **15 a 20 dias** em vez de deixar descarregar por completo.
 
-O teclado usa a interface para configurações em tempo real [ZMK Studio](https://zmk.studio/).
+### Conectar múltiplos dispositivos (Bluetooth)
 
-Você pode utilizar o [ZMK Studio no próprio navegador](https://zmk.studio/) ou [baixar o aplicativo](https://github.com/zmkfirmware/zmk-studio/releases) para seu sistema operacional.
+O Tergo Sofle Wireless permite parear e alternar entre **vários dispositivos Bluetooth** (por exemplo, usar no PC principal e trocar rapidamente para um notebook ou celular), tudo gerenciado pelo receptor.
 
-Abra o ZMK Studio e selecione seu teclado para fazer customizações. As modificações são feitas em tempo real.
+Veja o passo a passo completo em [Como conectar múltiplos dispositivos](./guias/especifico_versao_wireless/COMO_CONECTAR_MULTIPLOS_DISPOSITIVOS.md).
 
-### Customizar teclado ABNT2 no ZMK Studio
+---
 
-Se você usa o teclado no padrão ABNT2 (padrão brasileiro), é importante ler esta seção para entender como customizá-lo pelo ZMK Studio, pois há algumas particularidades importantes.
+## 5. ZMK Studio: software para configurar suas teclas
+
+O Tergo Sofle Wireless usa o **[ZMK Studio](https://zmk.studio/)** para visualizar e alterar o mapeamento das teclas em tempo real:
+
+- 🌐 **[Abrir ZMK Studio no navegador](https://zmk.studio/)** *(não precisa instalar nada)*
+- 💻 **[Baixar aplicativo do ZMK Studio](https://github.com/zmkfirmware/zmk-studio/releases)**
+
+### Primeiro acesso: desbloquear o teclado
+
+Por segurança, ao selecionar o seu teclado no ZMK Studio, aparecerá uma mensagem pedindo para **desbloqueá-lo**. Escolha uma das duas formas abaixo:
+
+<Tabs>
+  <TabItem value="forma-1" label="Forma 1 (todas as versões)" default>
+
+1. **Segure** a tecla da camada de ajustes (abaixo da tampa direita).
+2. **Pressione `ESC`** (tecla superior mais à esquerda).
+
+![Forma 1 de desbloquear o ZMK Studio](/img/wireless-desbloquear-zmk-studio.svg)
+
+  </TabItem>
+  <TabItem value="forma-2" label="Forma 2 (firmware 1.2.0+)">
+
+Pressione **ao mesmo tempo** as duas teclas destacadas abaixo:
+
+![Forma 2 de desbloquear o ZMK Studio](/img/desbloquear_zmk_studio_2.svg)
+
+  </TabItem>
+</Tabs>
+
+### Editar, salvar e restaurar configurações
+
+- **Ver e editar:** clique em qualquer tecla no mapa visual para alterar sua função e navegue pelas camadas para conhecer o layout completo.
+- **Salvar alterações:** após editar, clique em **Salvar** no canto superior direito. Se você não salvar, as mudanças serão descartadas na próxima reinicialização do teclado.
+- **Restaurar padrão de fábrica:** clique em `Tergo Sofle` no topo da tela e depois em `Restore Stock Settings`.
+
+:::note Sobre os recursos do ZMK Studio
+O ZMK Studio é uma plataforma em evolução constante. Recursos ainda não disponíveis na interface visual podem ser configurados via código-fonte (veja [o que já é suportado](https://zmk.dev/docs/features/studio#capabilities) e o [guia de modificação do código-fonte](./guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md)).
+:::
+
+### Usa ABNT2? Leia antes de customizar no ZMK Studio
 
 <details>
-<summary>Customizar teclado ABNT2 no ZMK Studio (Clique para expandir)</summary>
+<summary>Como funciona o mapeamento ABNT2 dentro do ZMK Studio (clique para abrir)</summary>
 
-#### Por que esta seção é importante?
+O ZMK Studio ainda exibe o mapa visual apenas no padrão **internacional (ANSI)**. Por isso, teclas brasileiras como `Ç`, `~`, `[` e `]` aparecem com o símbolo equivalente do teclado americano.
 
-O ZMK Studio ainda não exibe as teclas no layout brasileiro (ABNT2). Em vez disso, ele mostra o layout internacional. Isso pode confundir usuários brasileiros que esperam ver as teclas como `Ç`, `~`, `[`, `]`, entre outras.
+**Exemplo:** no lugar onde o seu teclado digita `Ç`, o ZMK Studio mostra `;` (ponto e vírgula):
 
-**Exemplo prático:** Onde deveria aparecer a tecla `Ç`, você verá um `;` (ponto e vírgula), como mostrado na imagem abaixo.
+![Tecla ponto e vírgula representando Ç no ZMK Studio](/img/zmk-studio-semicolon.jpg)
 
-![Exemplo](/img/zmk-studio-semicolon.jpg)
+Isso acontece porque o computador traduz a tecla enviada pelo teclado para o padrão ABNT2. Ao customizar, basta escolher no ZMK Studio a tecla ANSI correspondente na tabela abaixo:
 
-#### Como funciona o mapeamento
-
-Para que o teclado funcione corretamente no padrão brasileiro, é necessário especificar no software a tecla do padrão internacional correta que se traduz para a tecla em ABNT2.
-
-Isso significa que quando você pressiona uma tecla física, o seu computador traduz para o caractere correto do layout ABNT2.
-
-#### Tabela de mapeamento das teclas especiais
-
-A tabela abaixo mostra como algumas teclas especiais do layout brasileiro são mapeadas no ZMK Studio:
-
-| Tecla que você vê no ZMK Studio | Tecla real no ABNT2 | Descrição |
-|----------------------------------|---------------------|-----------|
-| `;` (ponto e vírgula) | `Ç` | Cê cedilha |
-| `[` (colchete esquerdo) | `~` | Tilde (acento) |
+| O que você escolhe no ZMK Studio | O que sai no computador (ABNT2) | Descrição |
+|---|---|---|
+| `;` (ponto e vírgula) | `Ç` | Cê-cedilha |
+| `[` (colchete esquerdo) | `~` | Til (acento) |
 | `]` (colchete direito) | `[` | Colchete esquerdo |
 | `Shift + ]` | `{` | Chave esquerda |
 | `\` (barra invertida) | `]` | Colchete direito |
 | `Shift + \` | `}` | Chave direita |
 
-Assim, busque pela tecla no padrão internacional correta no software.
+**Teclas com combinações automáticas:** você também pode configurar uma única tecla para acionar uma combinação com `Shift` (como `(` = `Shift + 9` e `)` = `Shift + 0`). Confira a camada **SymNv** (Símbolos e Navegação) do seu teclado no ZMK Studio para ver exemplos prontos.
 
-#### Teclas que são combinações de outras
-
-Algumas teclas especiais do layout brasileiro são criadas através de combinações de teclas no teclado tradicional. No ZMK Studio, você pode configurar uma única tecla para executar essas combinações automaticamente.
-
-**Exemplo prático:** A tecla `{` (chave esquerda) é obtida tradicionalmente em teclados ABNT2 pressionando `Shift + ]` ao mesmo tempo.
-
-#### Como configurar combinações no ZMK Studio
-
-No ZMK Studio, você pode configurar uma tecla para executar automaticamente uma combinação. Vamos usar os parênteses como exemplo:
-
-**No teclado tradicional:**
-- Para digitar `(`: pressione `Shift + 9`
-- Para digitar `)`: pressione `Shift + 0`
-
-**No Tergo Sofle configurado:**
-- Uma única tecla já executa a combinação `Shift + 9`, resultando em `(`
-- Uma única tecla já executa a combinação `Shift + 0`, resultando em `)`
-
-**Dica:** Você pode encontrar exemplos de como isso é feito na camada SymNv (símbolos e navegação) do seu teclado, onde os parênteses já estão configurados desta forma.
-
-#### Resumo
-
-Quando você estiver customizando seu teclado no ZMK Studio:
-
-1. **Lembre-se:** As teclas mostradas são do layout internacional
-2. **Consulte a tabela:** Para saber qual tecla física corresponde ao caractere brasileiro desejado
-3. **Teste sempre:** Após fazer alterações, teste o teclado para confirmar que as teclas funcionam como esperado
+**Dica final:** sempre teste a tecla alterada em um bloco de notas antes de salvar!
 
 </details>
 
-### Sobre o ZMK Studio
+---
 
-Aproveite e já abra o ZMK Studio, e navegue pelas camadas de teclas para entender a posição de cada tecla em cada camada. Não se assuste, é mais simples do que parece.
+## 6. Atalhos no próprio teclado
 
-Com o [ZMK Studio](https://zmk.studio/), você tem funcionalidades diversas. Algumas das principais que você provavelmente utilizará são:
+Segurando a tecla da **camada de ajustes** (lado direito, abaixo da região coberta), você acessa atalhos diretos no teclado:
 
-- Ver o mapeamento de cada tecla;
-- Modificar o que cada tecla faz;
-- Modificar camadas;
-- Entre outros.
+![Camada de ajustes da versão Wireless](/img/camada-ajustes-wireless.svg)
 
-:::note
-O ZMK Studio é uma tecnologia muito recente e vem aos poucos lançando novidades.
+| Tecla (segurando Ajustes) | O que faz | Observação |
+|---|---|---|
+| `X` / `C` / `V` | Troca a camada base (Básico / Adepto / Extra) | Volta ao Básico ao reiniciar |
+| `ESC` | Desbloqueia o teclado no ZMK Studio | Necessário ao conectar no software |
+| `BT1`–`BT5` / `PC↔BT` | Alterna entre o PC (receptor) e dispositivos Bluetooth | Detalhes no [guia de múltiplos dispositivos](./guias/especifico_versao_wireless/COMO_CONECTAR_MULTIPLOS_DISPOSITIVOS.md) |
 
-Algumas customizações ainda não podem ser feitas diretamente por ele e requerem programação.
+---
 
-Você pode aprender a como modificar o código-fonte do seu teclado consultando o guia de [customização do código-fonte](./guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
+## 7. Cuidados para o teclado durar anos
 
-O que o ZMK Studio suporta hoje e o que está previsto de funcionalidades pode ser visto [clicando aqui](https://zmk.dev/docs/features/studio#capabilities).
+O Tergo Sofle foi projetado para ser durável e fácil de manter. Alguns cuidados simples preservam seu teclado por muito tempo:
 
-Fique por dentro de atualizações que a Tergo Teclados lançar para ter a versão mais atual do seu software sempre disponível.
+**Durabilidade e hardware**
+- **Não force a chave liga/desliga** nem os **conectores USB superiores** ao encaixar o cabo de recarga.
+- **Mantenha líquidos longe** do teclado para evitar curtos e danos internos.
+- **Antes de abrir ou desmontar**, desligue as duas metades e consulte o [manual de montagem e manutenção](./CUIDADOS_E_RESOLUCAO/manutencao/MANUAL_DE_MONTAGEM_E_MANUTENCAO.mdx).
+
+**Limpeza e conservação**
+- **Evite sol direto**, pois o calor e os raios UV podem danificar os componentes.
+- **Não use álcool na estrutura do teclado:** as peças superiores (exceto as teclas) podem ser pintadas e o álcool danifica a pintura.
+- **Limpe a seco** usando um pano macio ou a vassourinha enviada com o teclado.
+
+:::tip Inspeção anual da bateria
+Recomendamos fazer uma inspeção visual anual das baterias para verificar se há sinais de estufamento (inchaço), vazamentos ou danos físicos. Embora não seja normal acontecer (e nunca tenhamos tido relatos), é uma boa prática de segurança com qualquer bateria de lítio. Caso note alguma irregularidade, realize a troca imediata.
 :::
 
-### Salve ou dispense suas customizações
+---
 
-Após realizar a customização, no canto superior direito você pode salvar ou descartar as customizações.
+## 8. Para explorar depois (opcional)
 
-Se você não salvar, elas serão resetadas na próxima reinicialização do teclado.
-
-### Como resetar configurações
-
-Para resetar suas customizações para a configuração de fábrica, clique em `Tergo Sofle` no topo da tela e então em `Restore Stock Settings`.
-
-### Restaurar configurações originais
-
-Caso tenha realizado customizações pelo ZMK Studio,
-você pode restaurar para as configurações originais no próprio ZMK Studio.
-
-Para isso, clique em `Tergo Sofle` (no topo da tela) e, em seguida, em `Restore Stock Settings`.
+:::note Não precisa aprender isto hoje!
+Se você está começando agora, pode pular direto para o [próximo passo](#proximos-passos) e voltar aqui quando já estiver confortável digitando.
+:::
 
 <ModoBasicoAdepto />
 
 <FuncionalidadesModoAdepto />
 
-## Recarga e Baterias
+### Atualizar _firmware_ e trocar o receptor
 
-### Duração
+- **Atualizar _firmware_:** quando lançarmos melhorias, siga o [guia de atualização de firmware](./guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).
+- **Trocar o receptor:** não é possível usar dois receptores sincronizados ao mesmo tempo. Para trocar por um receptor novo, é preciso regravar o firmware. Veja os detalhes em [Como trocar o receptor](./guias/especifico_versao_wireless/COMO_TROCAR_O_RECEPTOR.md).
 
-A bateria de cada metade do teclado tem recarga com duração estimada em 1 mês considerando uso diário de 8 horas e sem desligar.
+### Modificar o código-fonte do _firmware_ (avançado)
 
-### Descanso automático
+Para quem programa e quer personalizar recursos que o ZMK Studio ainda não oferece, consulte o [Manual de Modificação do Código-Fonte](./guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
 
-Após 15 minutos sem ser usado, o teclado entra em modo de "sono profundo", que diminui o consumo de bateria. Ele é acordado na próxima interação com o teclado.
-
-### Recarga
-
-:::warning
-Para recarregar:
-- Deixe a chave na posição de ligado (para frente)
-- Conecte o USB à metade do teclado que será carregada
-
-Enquanto estiver carregando corretamente, uma luz azul próxima à entrada do USB permanecerá ligada.
-
-Quando a carga total for atingida, ela irá desligar.
-:::
-
-A carga total é atingida dentro de 1 hora.
-
-Recarregue ambas metades conforme necessário.
-
-:::warning
-Tome cuidado para não forçar a chave lateral de liga/deliga para não quebrá-la acidentalmente.
-:::
-
-:::tip
-Por mais que desligar as metades do teclado enquanto não estiver em uso possa contribuir com a duração da carga,
-a diferença tende a ser pouco relevante dado a presença do descanso automático do teclado.
-
-Nesse caso, torna-se dispensável desligar as metades do teclado no dia a dia durante o uso recorrente.
-
-Recomenda-se desligar as metades para os casos de:
-- Deixar o teclado parado ou guardado por um tempo
-- Levar o teclado para viajens ou enviá-lo pelo correio
-- Realizar manutenções e o abrir
-:::
-
-:::note
-Recomenda-se não deixar o teclado descarregar totalmente para recarregá-lo. Carregue-o eventualmente enquanto em uso a cada 15-20 dias.
-:::
-
-
-## Receptor
-
-### Com tela
-
-![Exemplo](/img/receptor_com_tela.jpg)
-
-O receptor com tela te fornece ótimos feedbacks visuais sobre funcionalidades do teclado, como:
-- Nível de bateria das metades
-- Dongle conectado ao computador
-- Dispositivos bluetooth conectados (isso será explicado em um tópico mais abaixo)
-- Teclas especiais ativas (CMD, Alt, Ctrl, Shift, CapsLock, etc)
-- Camada ativa
-
-:::note
-Você vai perceber que o nível de bateria mostrado na tela não baixa de forma linear.
-
-É normal parecer que inicialmente baixa rápido (de 100% para 80%), mas é apenas uma limitação visual.
-
-Enquanto você estiver carregando uma metade do teclado, ele mostrará 100%. Guie-se pela luz azul explicada em tópicos anteriores para saber se sua bateria está carregada.
-
-Quando a bateria chegar, na tela, a 0%, o indicador sumirá. Mas seu teclado ainda terá carga para funcionar por certo tempo. Entretanto, recomenda-se colocá-lo para carregar assim que possível.
-:::
-
-## Atalhos no teclado
-
-Algumas configurações são feitas no próprio teclado.
-
-Estando na camada de ajustes (por padrão segurando a tecla do lado direito abaixo da região coberta), você conta com atalhos para opções diversas.
-
-Além disso, você pode visualizar o mapeamento de todas essas teclas e modificar pela interface do ZMK Studio.
-
-![Exemplo](/img/camada-ajustes-wireless.svg)
-
-### Alterar camada base
-
-Enquanto na camada de ajustes, altere entre as 3 possíveis camadas base configuradas clicando X, C ou V.
-
-### Conectar dispositivos Bluetooth e alterar entre dispositivos conectados
-
-O Tergo Sofle Wireless suporta conectar e controlar individualmente múltiplos dispositivos que possuem _Bluetooth_.
-
-Você pode, por exemplo, usar o teclado no seu computador e, eventualmente, trocar o foco dele para seu notebook ou smartphone para responder alguém.
-
-Isso acontece por meio da presença do receptor, que gerencia as comunicações do teclado.
-
-Entenda a funcionalidade e como utilizá-la vendo o guia de [como conectar multiplos dispositivos](./guias/especifico_versao_wireless/COMO_CONECTAR_MULTIPLOS_DISPOSITIVOS.md).
+---
 
 <ComoDigitar />
 
-## Atualizar firmware
-
-A Tergo Teclados pretende lançar futuramente melhorias no Firmware do teclado e você deve ser notificado disso.
-Para atualizar o firmware, consulte o [guia de como atualizar o firmware](./guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).
-
-### Trocar receptor
-
-O processo de trocar o receptor do teclado por um novo é o mesmo que o de atualizar o firmware.
-
-É importante notar que não há como ter 2 receptores prontos para uso a qualquer momento. O teclado requer passar pelo processo de uma nova gravação do firmware para funcionar com o novo receptor.
-
-Consulte o guia mensionado anteriormente.
-
-## Modificar manualmente o _firmware_
-
-Isto aqui é considerado um tópico avançado, para você que tem interesse em programar e modificar diretamente o código-fonte do seu teclado.
-
-Existem modificações mais específicas que a interface ZMK Studio ainda não oferece mas que podem ser modificadas no próprio _firmware_. Isso vai requerer conhecimento em programação e baixar softwares.
-
-No guia de funcionalidades do teclado é comentado o que já é suportado pelo software ZMK Studio e o que ainda não é.
-
-Para se aventurar no mundo de modificação do _firmware_, use o [Manual de Modificação do Firmware](./guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
-
-## Próximos passos
-
-Vá para o [guia de como digitar com ergonomia](./ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md) e descubra a maneira recomendada para digitar.
-
 <Contato />
-

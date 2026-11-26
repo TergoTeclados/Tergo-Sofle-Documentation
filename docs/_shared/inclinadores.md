@@ -1,14 +1,14 @@
-### Inclinadores - Como encaixá-los
+### Como encaixar os inclinadores
 
-As vantagens de ergonomia e maneiras recomendadas de usar os inclinadores serão detalhados no próximo guia - o de ergonomia.
+Os inclinadores chegam em pares encaixados entre si:
 
-Os inclinadores são enviados em pares que chegam encaixados entre si.
-- Separe os inclinadores puxando-os em direções opostas
-- Para acoplar eles no teclado, fique atento ao recorte que cada inclinador possui em um dos cantos: ele deve ficar com a parte com recorte para baixo, ou seja, na direção do usuário, e coincidindo com o buraco do LED, conforme imagem abaixo
+1. **Separe o par** puxando os dois inclinadores em direções opostas.
+2. **Encaixe embaixo de cada metade** observando o recorte em um dos cantos: ele deve ficar voltado **para baixo (em sua direção)** e alinhado com o furo do LED, como na imagem abaixo.
 
-:::tip
-Caso você esteja colocando errado, você sentirá resistência dos imãs para encaixar o inclinador.
+:::tip Como saber se está na posição certa
+Se você tentar encaixar do lado errado, sentirá os ímãs se repelindo. Basta girar o inclinador até ele encaixar naturalmente.
 :::
 
-![Exemplo](/img/como_encaixar_inclinadores.jpg)
+![Como encaixar os inclinadores](/img/como_encaixar_inclinadores.jpg)
 
+*As vantagens ergonômicas e a melhor inclinação para você estão explicadas no próximo guia ([Como digitar com ergonomia](../ergonomia/COMO_DIGITAR_COM_ERGONOMIA.md)).*

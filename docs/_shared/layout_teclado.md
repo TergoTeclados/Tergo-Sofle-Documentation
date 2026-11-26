@@ -1,37 +1,30 @@
-### Garanta que o layout do teclado está correto no seu dispositivo
+### Confira se o layout do computador bate com o teclado
 
-O seu teclado pode vir configurado no padrão internacional (ASNI) ou em português (ABNT2).
+O Tergo Sofle pode vir configurado no padrão **Português (ABNT2)** ou no padrão **Internacional (ANSI)**. Para tudo funcionar corretamente, o idioma/layout do seu sistema operacional precisa ser o mesmo do teclado.
 
-Faça o seguinte teste para garantir que seu dispositivo já está corretamente configurado para o teclado:
-- Se o seu é  **em português (ABNT2)**, experimente digitar a tecla `Ç` e veja se ela aparece corretamente
-- Se o seu é **no padrão internacional (ANSI)**, experimente digitar a tecla `;` e veja se ela aparece corretamente
+**Faça um teste rápido agora:**
+- Se o seu teclado é **ABNT2**, digite a tecla `Ç` e veja se ela aparece normalmente.
+- Se o seu teclado é **Internacional (ANSI)**, digite a tecla `;` e veja se ela aparece normalmente.
 
-Caso **não funcione como esperado**, você pode consultar abaixo como configurar o teclado corretamente para seu sistema.
+Se apareceu certo, ótimo, pode seguir em frente! Caso tenha saído outro caractere, abra as instruções abaixo:
 
 <details>
-<summary>Configuração de Layout do Teclado (Clique para expandir)</summary>
+<summary>Como configurar o layout no Windows ou macOS (clique para abrir)</summary>
 
-Pode ser necessário realizar uma configuração adicional no seu computador. Entenda isso abaixo.
+Se o teclado anterior do seu computador já era do mesmo padrão (ex.: ABNT2 → ABNT2), normalmente nenhuma configuração extra é necessária. O ajuste só costuma ser preciso se você trocou de padrão (ex.: usava ABNT2 e pegou o Tergo no padrão ANSI, ou vice-versa).
 
-:::note
-Para o correto funcionamento do teclado, o layout de teclado configurado no seu computador precisa seguir o padrão do seu teclado.
+**No Windows 11:**
 
-Se o teclado que você utilizava no seu computador antes do Tergo Sofle era no padrão ABNT2 (teclados com a tecla `Ç` presente) e ele funcionava normalmente, o seu teclado Tergo Sofle que você adquiriu no padrão ABNT2 também deve também funcionar normalmente sem necessidade de modificações extras.
+A imagem abaixo mostra um computador com os dois layouts instalados: Internacional (ANSI) e Português (ABNT2).
 
-Entretanto, se o seu teclado era ABNT2 e você adquiriu o teclado Tergo Sofle no padrão internacional (ou vice-versa), provavelmente terá que realizar a configuração adicional abaixo.
-:::
+![Layouts de teclado no Windows 11](/img/teclados_no_windows.png)
 
-No Windows 11, a imagem abaixo representam respectivamente o computador com 2 layouts de teclado configurados: internacional (ASNI) e o ABNT2.
+[Assista a um vídeo curto mostrando como configurar no Windows 11](https://www.youtube.com/watch?v=UWwcIcwkPlA).
 
-![Exemplo](/img/teclados_no_windows.png)
+**No macOS (Apple):**
 
-[Clique aqui](https://www.youtube.com/watch?v=UWwcIcwkPlA) para ver um breve vídeo de como configurar isso no Windows 11.
+Para configurar o teclado no padrão Internacional (ANSI), acesse:
 
-#### No sistema operacional Mac (Apple)
-
-No Mac, o fluxo pode ser diferente. A princípio, siga o seguinte fluxo para configurar o teclado no padrão internacional (ASNI):
-
-`System Settings > Keyword > Change Keyboard Type > ANSI (U.S.)`
+`System Settings > Keyboard > Change Keyboard Type > ANSI (U.S.)`
 
 </details>
-

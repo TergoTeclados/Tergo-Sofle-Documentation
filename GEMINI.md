@@ -1,0 +1,20 @@
+# Regras de Escrita e Estilo da Documentação (Tergo Sofle)
+
+Estas diretrizes se aplicam a toda a documentação e páginas deste repositório.
+
+## Pontuação e naturalidade do texto
+- **Nunca use o caractere travessão (`—`, em-dash).** Ele deixa o texto com cara artificial. Use vírgulas, dois-pontos, parênteses, ponto final ou hífen simples (`-`) conforme o contexto.
+- Escreva em português brasileiro natural, direto e humano, como alguém explicando com calma para quem acabou de abrir a caixa do teclado.
+
+## Clareza e tom para iniciantes
+- O Tergo Sofle introduz vários conceitos novos (formato dividido, camadas, layout ANSI/ABNT2, softwares de remapeamento). Sempre priorize uma progressão do mais simples para o mais avançado, evitando sobrecarregar quem está no primeiro dia.
+- Evite jargão técnico desnecessário nas páginas iniciais (por exemplo, prefira "documentação" em vez de "repositório").
+- Em páginas de entrada, menus e cards de acesso rápido, descreva seções de manutenção e resolução de problemas de forma genérica e tranquila (ex.: "Cuidados, manutenção e suporte", "conservação, limpeza e orientações quando precisar"). Não liste falhas alarmantes na vitrine da documentação.
+
+## Padronização de termos
+- Refira-se às duas versões do teclado de forma consistente: **Com fio** e **Sem fio (Wireless)** (ou **Wireless**).
+- Escreva corretamente os padrões de teclado: **ANSI** e **ABNT2**.
+
+## Formatação em Docusaurus / MDX
+- Mantenha os manuais em Markdown simples de editar, recorrendo apenas a recursos nativos do Docusaurus quando trouxerem ganho claro (como `<Tabs>`, tabelas e `<details>`).
+- Evite empilhar várias caixas coloridas (`:::tip`, `:::note`, `:::warning`, `:::danger`) em sequência. Reserve alertas visuais fortes para avisos realmente críticos (como risco de dano ao hardware ou bloqueios no primeiro uso).

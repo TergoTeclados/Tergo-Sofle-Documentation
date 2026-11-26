@@ -1,22 +1,14 @@
-### Algumas teclas físicas são visualmente diferentes do que elas realmente fazem
+### Por que algumas teclas têm desenhos diferentes?
 
-Devido ao design especial do teclado, os kits de teclas tradicionais fornecidos no mercado não contêm algumas teclas com o texto exato esperado. Por exemplo, a tecla de "espaço" geralmente é substituída por uma tecla de "seta para a direita" (` → `), ainda mantendo uma intuição visual.
+Por causa do formato compacto e dividido do Tergo Sofle, algumas teclas usam ícones ou símbolos aproximados. Por exemplo, o **Espaço** costuma vir com uma seta para a direita (`→`).
 
-:::tip
-
-A ausência do texto exato não deve afetar sua experiência. As técnicas de digitação que recomendaremos enfatizam evitar o hábito de olhar para o teclado, desenvolvendo memória muscular do posicionamento de cada tecla com a prática da digitação.
+Não se preocupe: com poucos dias de uso você desenvolve memória muscular e passa a digitar sem precisar olhar para as teclas.
 
 <details>
-<summary>Entenda mais sobre as teclas físicas</summary>
+<summary>Entenda mais sobre as teclas físicas enviadas com o teclado</summary>
 
-Você recebe com seu teclado todas teclas físicas que acompanham os kits que utilizamos na fabricação, mesmo que algumas não sejam utilizáveis no teclado dado ao tamanho, como a própria tecla de "espaço" que é gigante. Mas isso permite a você reaproveitar o kit de teclas em um teclado tradicional caso venha a substituir suas teclas atuais do teclado Tergo Sofle.
+Você recebe junto com o Tergo Sofle todas as teclas restantes do kit usado na montagem, mesmo as maiores que não cabem neste formato (como a barra de espaço tradicional). Assim, você pode reaproveitar o kit inteiro em um teclado comum se um dia trocar as teclas do Tergo.
 
-Kits com teclas especiais de tamanho pequeno (1u) são raros, incomuns e muito custosos. Além disso, a funcionalidade de cada tecla pode ser personalizada via software para otimizar seu uso diário.
+Kits com legendas exatas em tamanho pequeno (`1u`) são raros e muito caros; além disso, como você pode personalizar qualquer tecla via software, a legenda física rapidamente deixa de ser necessária.
 
 </details>
-:::
-
-
-
-
-
