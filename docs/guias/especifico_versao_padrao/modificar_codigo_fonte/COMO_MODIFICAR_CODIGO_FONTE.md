@@ -3,128 +3,67 @@ sidebar_label: 'Modificar Firmware'
 sidebar_position: 1
 ---
 
-# Modificar Firmware - Versão com fio
+# Modificar Firmware (Versão com fio)
 
-Este manual vai te guiar em relação a como modificar o firmware presente no seu teclado para ter controle total de todos aspectos do seu teclado e funcionalidades disponibilizadas pelo [firmware QMK](https://docs.qmk.fm/#/).
+Este guia é voltado para quem quer editar diretamente o código-fonte do [firmware QMK](https://docs.qmk.fm/#/) (via nosso fork do Vial-QMK) para desbloquear recursos que vão além da interface visual do Vial.
 
-## Requisitos
+## Requisitos e visão geral
 
-Espera-se que você tenha conhecimento em programação para modificar diretamente o firmware. Ficará facilitado caso você tenha experiência com linguagem C e sistema de versionamento Git.
+- **Conhecimento recomendado:** noções de programação (experiência com linguagem **C** e **Git** facilita bastante).
+- **Como funciona:** o Tergo Sofle com fio usa o **Vial**, um fork do firmware open-source **QMK** (em C) que adiciona a interface de edição em tempo real. O código-fonte com as adaptações da Tergo está no [nosso fork do Vial-QMK](https://github.com/TergoTeclados/vial-qmk-firmware).
 
-## Visão Geral do firmware
+## 1. Preparar o ambiente
 
-O firmware QMK é open-source e dedicado para uso em teclados. Ele é baseado na linguagem C.
+1. Siga até o tópico 3 do guia oficial [Setting Up Your QMK Environment](https://docs.qmk.fm/#/newbs_getting_started) e não esqueça de rodar `qmk setup`.
+2. Faça um fork ou clone o [repositório Vial-QMK da Tergo](https://github.com/TergoTeclados/vial-qmk-firmware). *(Se preferir usar interface visual para o Git, recomendamos o [GitHub Desktop](https://desktop.github.com/).)*
+3. Dentro da pasta do repositório clonado, baixe os submódulos executando:
+   ```bash
+   qmk git-submodule
+   ```
+   *(Se suspeitar que algum submódulo faltou, rode também `git submodule update --init --recursive`.)*
 
-O Vial é um fork do QMK e trás como adicional a interface visual para configuração Vial, que é o firmware que vem com seu teclado.
+:::tip Otimização recomendada do Git
+Como o repositório tem muitos arquivos e submódulos, as operações de Git podem ficar lentas. Após clonar, execute o script de otimização correspondente ao seu sistema:
 
-A Tergo tem o [fork do firmware Vial QMK](https://github.com/TergoTeclados/vial-qmk-firmware), onde se encontra o código-fonte do teclado com suas modificações.
-
-## Preparar ambiente de programação
-
-Siga até o tópico 3 do guia [Setting Up Your QMK Environment](https://docs.qmk.fm/#/newbs_getting_started), da página oficial do QMK. Não esqueça de executar o `qmk setup`.
-
-Com o GitHub faça um fork ou simplesmente clone o [fork do firmware Vial QMK](https://github.com/TergoTeclados/vial-qmk-firmware). Caso não tenha muita experiência com git por interface de comando, você pode experimentar o [GitHub Desktop](https://desktop.github.com/).
-
-Então, dentro da pasta do firmware, execute `qmk git-submodule`.
-
-_Por garantia, caso ache que o comando não funcionou, execute `git submodule update --init --recursive`._
-
-### Otimizações do Git (Recomendado)
-
-:::tip Importante
-
-O repositório contém muitos submódulos e arquivos, o que pode tornar as operações Git lentas.
-
-Para melhorar a performance, execute um dos scripts de otimização após clonar o repositório:
-
-**Windows (PowerShell):**
-```powershell
-.\setup-git-optimizations.ps1
-```
-
-**Linux/Mac:**
-```bash
-./setup-git-optimizations.sh
-```
-
-Ele otimiza as verifiações do git e evita verificar submodulos com frequência.
-
+- **Windows (PowerShell):** `.\setup-git-optimizations.ps1`
+- **Linux / macOS:** `./setup-git-optimizations.sh`
 :::
 
-## Compilar firmware do seu teclado
+## 2. Editar e compilar o firmware
 
-Após realizar os passos anteriores, abra o QMK MSYS na pasta do firmware e chame o script `./compile_tergo.sh`.
+As configurações específicas do teclado ficam em `keyboards/tergo_sofle`. Faça suas alterações lá e, para compilar:
 
-O script irá gerar o firmware e colocá-lo na pasta `.build_tergo` o firmware na versão ANSI e ABNT2.
+1. Abra o **QMK MSYS** (ou terminal com QMK) na raiz do repositório.
+2. Execute `./compile_tergo.sh`.
+3. O script gera os arquivos `.uf2` (versões ANSI e ABNT2) na pasta `.build_tergo` (ou `.build`, caso você compile manualmente com comandos QMK, gerando arquivos como `tergo_sofle_rev1_default_rp2040_ce.uf2`).
 
-_Ps: Seu Tergo Sofle pode ter ou não RGB e telas OLED. Você não precisa se preocupar em desabilitar essas funcionalidades ao compilar o firmware caso não tenha algo pois funcionará normalmente._
+*Nota: mesmo que o seu teclado não tenha RGB ou telas OLED, você não precisa desabilitar esses recursos no código; o firmware funciona normalmente.*
 
-## Gravar firmware no teclado
+## 3. Gravar no teclado
 
-Caso tenha conseguido compilar sem erros o firmware, o arquivo com o firmware a ser usado se encontrará na pasta `.build`, na raiz do repositório.
+Pegue o arquivo `.uf2` gerado e grave nas duas metades seguindo o [guia de atualização de firmware](../COMO_ATUALIZAR_FIRMWARE.md).
 
-Ele tem a extensão `.uf2`, e o nome será algo semelhante a `tergo_sofle_rev1_default_rp2040_ce.uf2`.
+---
 
-Copie esse arquivo e use ele para gravar seu teclado.
+## Limitações conhecidas do fork Vial
 
-Para fazer isso, basta seguir os passos do [guia de como atualizar o firmware](../COMO_ATUALIZAR_FIRMWARE.md).
+Como o Vial é um fork do QMK, algumas opções da documentação oficial do QMK podem ser sobrescritas pela camada do Vial:
 
-## Começar as modificações
+- **Não funcionam no Vial:** `TAPPING_TERM_PER_KEY` e variações semelhantes (como `PERMISSIVE_HOLD_PER_KEY`).
+- **Funciona nos testes:** `QUICK_TAP_TERM`.
 
-Você agora pode encontrar as configurações do teclado na pasta `keyboards/tergo_sofle`.
+*(Se você descobrir outras incompatibilidades, fique à vontade para nos avisar e enriquecer esta lista!)*
 
-Faça suas customizações e aproveite sua jornada!
+## Recursos, comunidade e contribuição
 
-## Atenção em relação a compatibilidade do Vial
+- **Documentação oficial do QMK:** [site oficial](https://docs.qmk.fm/#/) ou [repositório no GitHub](https://github.com/qmk/qmk_firmware) (ótimo para pesquisar issues e exemplos) e [lista geral de recursos](https://github.com/samhocevar-forks/qmk-firmware/blob/master/docs/features.md) *(referência histórica para ter noção do que existe)*.
+- **Comunidades:** [Discord da Tergo](https://discord.gg/uJwf5hnurs), [Discord do QMK](https://discord.com/invite/qmk) e os subreddits [r/olkb](https://www.reddit.com/r/olkb/) e [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/).
+- **Contribua:** nossa equipe é pequena e super dedicada! Pull requests, melhorias e compartilhamento de funcionalidades no [repositório do firmware](https://github.com/TergoTeclados/vial-qmk-firmware) são sempre bem-vindos.
 
-O Vial é um fork do QMK. A maioria da documentação que você vai encontrar é diretamente relacionada ao QMK.
+## Perguntas frequentes (FAQ)
 
-Dado isso, há certas funcionalidades do Vial (não muito claras) que, de acordo com nossos testes e pesquisas, parecem não ser compatíveis com o fork do Vial (que é usado), e não resultam em nenhum efeito pois são sobrepostas pelo Vial.
+**Quando vale usar o QMK puro em vez do fork Vial-QMK da Tergo?**
+Apenas se você não fizer questão da interface do Vial e quiser recursos que o Vial limita, como [tap-hold por tecla](https://github.com/qmk/qmk_firmware/blob/master/docs/tap_hold.md) ou novidades muito recentes do QMK. *(O QMK padrão conta com a interface [VIA](https://www.caniusevia.com/), que é mais limitada que o Vial.)*
 
-O que parece não funcionar:
-
-- `TAPPING_TERM_PER_KEY` e semelhantes (como `PERMISSIVE_HOLD_PER_KEY`)
-
-O que houve dúvida se funcionava mas parece ter funcionado:
-
-- `QUICK_TAP_TERM`
-
-_Caso encontre outras, agradecemos caso possa contribuir a essa lista_
-
-## Se aventure na documentação e nos fóruns
-
-Bem vindo à comunidade do QMK!
-
-[Aqui há uma lista de features populares do QMK](https://github.com/samhocevar-forks/qmk-firmware/blob/master/docs/features.md). Ps: lista meio desatualizada, use apenas para ter noção das features.
-
-[Consulte o site da documentação oficial](https://docs.qmk.fm/#/) ou, como eu prefiro, essa mesma [documentação diretamente no github](https://github.com/qmk/qmk_firmware).
-
-No [repositório do QMK Firmware](https://github.com/qmk/qmk_firmware), pesquise nas issues e PRs pessoas que tiveram problemas semelhantes ou que implementaram funcionalidades semelhantes.
-
-Busque pelo seu problema no google e você provavelmente encontrará pessoas que tiveram o mesmo. Em especial, você encontra muitos usuários nos Reddits [r/olkb](https://www.reddit.com/r/olkb/) e [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/).
-
-[Venha conversar no discord da Tergo](https://discord.gg/uJwf5hnurs). Venha compartilhar experiências com outros usuários!
-
-[Tire dúvidas diretamente com a comunidade QMK no Discord](https://discord.com/invite/qmk). Eles são ótimas pessoas dispostas a ajudas. Saiba usar com moderação.
-
-## Contribua também!
-
-A Tergo Teclados possui uma equipe super dedicada, porém pequena. Mas que busca dar o máximo possível de suporte para a criação de novas funcionalidades para nossos teclados!
-
-Ficariamos gratos caso queira contribuir com a comunidade, compartilhando funcionalidades que você fez, resolvendo issues no [nosso repositório do firwmare](https://github.com/TergoTeclados/vial-qmk-firmware), entre outros!
-
-## FAQ
-
-### Quando devo usar o firmware 'qmk' normal ao invés do 'vial-qmk' dos repositório da TergoTeclados?
-
-Usar o fork default do QMK é caso você não tenha interesse no Vial ou queira modificar coisas que o Vial limita.
-
-Alguns exemplos principais são:
-- [tap-hold per key](https://github.com/qmk/qmk_firmware/blob/master/docs/tap_hold.md): O Vial não permite isso mas pode ser interessante para sua aplicação;
-- Outras funcionalidades novas lançadas no QMK que o fork do Vial ainda não acompanhou.
-
-Além disso, o qmk default tem a interface [VIA](https://www.caniusevia.com/), que permite alterar teclas, mas que é muito mais limitada.
-
-### E se os Forks da Tergo estiverem desatualizados?
-
-É só nos notificar que atualizaremos eles em relação às origens.
+**E se os forks da Tergo estiverem desatualizados?**
+É só nos avisar que sincronizamos com os repositórios originais.

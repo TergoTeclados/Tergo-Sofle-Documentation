@@ -1,23 +1,21 @@
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 import EditableTemplate from '@site/src/components/EditableTemplate';
 import TestarMalContatoPlaca from '../../../_shared/testar_mal_contato_placa.md';
 
 # Teclado não liga
 
-Seu teclado não está ligando ou respondendo? Siga este guia passo a passo para diagnosticar o problema.
+Seu teclado não está ligando ou não responde ao computador? Siga os testes abaixo na ordem.
 
-:::tip Importante
-Abaixo, anote os resultados de cada teste que você fizer para posteriormente nos enviar. 
+Se precisar entrar em contato com o suporte, **anote o resultado de cada teste no bloco abaixo** para nos enviar: isso agiliza muito o diagnóstico!
 
-Isso nos ajudará a identificar a causa do problema.
-:::
-
-<EditableTemplate defaultText={`Versão do teclado (com foi ou sem fio): 
+<EditableTemplate defaultText={`Versão do teclado (com fio ou sem fio): 
 
 TESTE INICIAL:
 1. Desligar/ligar teclado: 
 2. Porta USB diferente: 
 
-VERSÃO PADRÃO:
+VERSÃO COM FIO:
 
 Testes com cabo entre metades CONECTADO
 3. Conectar USB esquerda (com cabo entre metades): 
@@ -30,158 +28,99 @@ Testes com cabo entre metades DESCONECTADO
 7. Conector USB lateral: 
 8. Trocar cabo USB: 
 
-VERSÃO WIRELESS:
+VERSÃO SEM FIO (WIRELESS):
 
 Testes ligando metades pela chave liga/desliga
 9. LED vermelho esquerda liga?: 
 10. LED vermelho direita liga?: 
 
 Testes com cabo conectado para alimentação
-11. Esquerda: LED vermelho esquerda liga brevemente?:
+11. Esquerda: LED vermelho liga brevemente?:
 12. Esquerda: teclas respondem?:
-13. Esquerda: Status do LED azul com chave desligada (piscando, aceso ou apagado):
-14. Esquerda: Status do LED azul ao ligar a chave (piscando, aceso ou apagado):
+13. Esquerda: status do LED azul com chave desligada (piscando, aceso ou apagado):
+14. Esquerda: status do LED azul ao ligar a chave (piscando, aceso ou apagado):
 
-15. Direita: LED vermelho esquerda liga brevemente?:
-16. Direita: Status do LED azul com chave desligada (piscando, aceso ou apagado):
-17. Direita: Status do LED azul ao ligar a chave (piscando, aceso ou apagado):
+15. Direita: LED vermelho liga brevemente?:
+16. Direita: status do LED azul com chave desligada (piscando, aceso ou apagado):
+17. Direita: status do LED azul ao ligar a chave (piscando, aceso ou apagado):
 18. Direita: teclas respondem?:
 
 Testes ligando metades individualmente
 19. Ligar só metade esquerda: 
 20. Ligar só metade direita: 
 
-Imãs internos
+Ímãs internos
 21. Resultado da investigação:
 
 OUTRAS OBSERVAÇÕES:
-
 `} />
 
-## Teste inicial
+## 1. Teste rápido inicial
 
-Antes de testar componentes específicos, tente estas soluções mais simples:
+Antes de abrir ou testar peças específicas, tente o mais simples:
+1. **Reinicie o teclado:** desconecte o cabo USB do PC (versão com fio) ou desligue as duas metades e reconecte o receptor (versão sem fio).
+2. **Teste outra porta USB** do computador (e, se possível, outro cabo USB).
 
-- **Desligue e ligue completamente o teclado**
-  - Versão Padrão: desconecte o cabo USB do computador (não precisa desconectar as metades)
-  - Versão Wireless: desligue ambas as metades e o receptor USB
-- **Conecte o teclado em um USB diferente do seu computador**
+## 2. Diagnóstico por versão
 
-## Específico Versão Padrão
+Selecione abaixo a versão do seu teclado:
 
-O problema provavelmente estará relacionado a um dos 3 pontos abaixo:
-- Placa controladora problemática
-- Algum cabo USB problemático
-- Conector USB lateral problemático
+<Tabs groupId="keyboard-version">
+<TabItem value="com-fio" label="Versão com fio" default>
 
-:::danger Atenção
-Para ligar o teclado, lembre-se de usar sempre a conexão **USB superior** do teclado (não a USB entre as metades).
+Na versão com fio, a causa costuma estar no cabo USB, na placa controladora ou no conector USB lateral.
 
-O USB entre as metades serve **apenas** para conectar as duas metades.
+:::danger Cuidados com os cabos USB
+- Conecte ao computador **sempre pela entrada USB superior** (nunca pelas entradas laterais).
+- Só conecte ou desconecte o cabo entre as metades **com o teclado desligado**.
 :::
 
-:::warning
+**Teste A: com o cabo entre as metades conectado**
+1. Mantenha o cabo ligando as duas metades.
+2. Conecte o cabo do computador na entrada superior da **metade direita** e veja se responde.
+3. Se não responder, desconecte da direita e teste novamente na **metade esquerda** (posição normal).
 
-Apenas desconecte ou conecte o cabo USB entre as metades **apenas com o teclado desligado**.
+**Teste B: com o cabo entre as metades desconectado**
+1. Com o teclado desligado, remova o cabo lateral que liga as duas metades.
+2. Conecte apenas a **metade esquerda** ao computador e teste.
+3. Depois desconecte e teste apenas a **metade direita** conectada ao computador.
 
-Fazer com ele ligado pode gerar comportamentos inesperados.
+**Teste C: inspeção visual e outro cabo**
+- Observe se os conectores USB laterais têm folga ou rachadura (se quiser ver melhor, remova a tampa superior).
+- Teste outro cabo USB sabidamente funcional para conectar o teclado ao computador.
 
-:::
+</TabItem>
+<TabItem value="sem-fio" label="Versão sem fio (Wireless)">
 
-### Com USB entre metades conectado
+**Teste A: verificar o LED vermelho ao ligar**
+1. Em cada metade, desligue a chave lateral.
+2. Olhando pela **entrada USB superior**, ligue a chave e observe se um **LED vermelho pisca brevemente**. Repita na outra metade.
 
-- Mantenha o cabo USB conectando as duas metades
-- Conecte o cabo USB ao computador na **metade direita**
-- Teste se o teclado responde
-- Se não funcionar, desconecte da esquerda e conecte novamente na **metade esquerda** (a normalmente usada)
-- Teste novamente
+**Teste B: testar alimentação direta pelo cabo USB**
+Com o receptor conectado ao computador, teste uma metade de cada vez:
+1. Deixe a chave lateral na posição **desligado** e conecte um cabo USB do PC à entrada superior da metade.
+2. Observe e anote: o **LED vermelho** piscou? Como está o **LED azul** (normalmente fica **piscando** com a chave desligada)? As teclas respondem?
+3. Agora **ligue a chave lateral** e observe novamente o **LED azul** (o esperado é parar de piscar, ficando aceso carregando ou apagado se já estiver em 100%).
+4. Repita na outra metade.
 
-### Com USB entre metades desconectado
+**Teste C: testar uma metade de cada vez**
+1. Desligue as duas metades e reconecte o receptor.
+2. Ligue **apenas a metade esquerda** e teste as teclas (se o receptor tiver tela, veja se a bateria esquerda aparece após alguns segundos).
+3. Desligue a esquerda e repita **apenas com a metade direita**.
 
-- Desconecte o cabo USB que conecta as duas metades
-- Conecte o cabo USB ao computador apenas na **metade esquerda**
-- Teste se o teclado responde
-- Se não funcionar, desconecte da esquerda e conecte apenas na **metade direita**
-- Teste novamente
+</TabItem>
+</Tabs>
 
-### Analisar conexão USB lateral
+## 3. Verificar ímã interno descolado (pedidos anteriores ao 7540)
 
-- Desconecte o cabo USB que conecta as duas metades
-- Observe se o conector USB parece ter danos, como estar rachado ou solto
-- Se quiser uma melhor análise visual, abra a tampa superior e procure por rachaduras no USB
+Em teclados anteriores ao pedido **7540**, um ímã interno pode sair do lugar e impedir o teclado de ligar sem causar danos permanentes. Veja como verificar em [Ímã interno descolado](../../manutencao/IMA_DESCOLADO.mdx).
 
-### Trocar cabo USB
+## 4. Testes avançados (casos raros)
 
-- Experimente usar outro cabo USB para conectar o teclado ao computador
-- Certifique-se de que o cabo está funcionando (teste em outro dispositivo)
-
-## Específico Versão Wireless
-
-### Verificar LED de inicialização
-
-Faça os passos abaixo para ambas metades do teclado:
-- Desligue a metade do teclado
-- Observe o teclado pela **entrada USB superior** e ligue a chave de liga/desliga
-- Uma luz vermelha deve acender brevemente ao ligar
-- Repita o teste com a outra metade
-
-### Testar se metade funciona sendo alimentada diretamente pelo USB
-
-Este teste visa ver se a metade do teclado funcionará sendo alimentada pelo computador ao invés de pela bateria,
-para identificar se a culpa pode estar no circuito de alimentação.
-
-No caso de correto funcionamento, espera-se que:
-- LED vermelho acenda ao conectar o teclado com cabo USB com chave na posição de desligado
-- LED azul fique piscando considerando chave desligada e conectado por USB
-- LED azul fique ou totalmente ligado ou desligado com chave na posição ligada e conectado por USB
-
-Como testar:
-- Conecte o receptor ao computador normalmente
-- Deixe a chave da bateria na posição **desligado**
-- Conecte a metade do teclado sendo testada ao computador também, com outro cabo USB
-- Repare se a luz vermelha acende também assim como no teste anterior e anote isso
-- Repare se há uma luz azul e anote seu status: piscando, acesa ou apagada (espera-se que piscando)
-- Veja se as teclas do teclado funcionam e anote
-- Agora, **ligue a chave** que liga/desliga o teclado
-- Repare novamente na luz azul: piscando, acesa ou apagada (espera-se que não esteja mais piscando)
-- Repita o teste para a outra metade
-
-### Testar metades individualmente
-
-- Desligue ambas as metades e o receptor
-- Ligue apenas a **metade esquerda** e o receptor
-- Teste se o teclado responde
-- Tem tela OLED? Veja se aparece a bateria na tela. Obs.: pode demorar um pouco
-- Desligue tudo e repita com apenas a **metade direita** ligada
-
-## Imã interno descolado
-
-Um possível problema que pode fazer com que o teclado não ligue é o descolamento dos imãs internos da estrutura. Este problema não causa danos permanentes ao teclado, mas pode impedir o funcionamento correto.
-
-Para investigar e resolver este problema, consulte o [guia sobre imãs descolados](../../manutencao/IMA_DESCOLADO.mdx).
-
-## Próximos passos
-
-Se nenhum dos testes acima resolveu o problema:
-
-- **Anote os resultados no template** dos testes realizados
-- **Entre em contato** e envie os testes realizados
-- Informe quais testes foram feitos e seus resultados
-- Experimente os testes avançados seguintes
-
-Também há testes mais avançados que devem ser relevantes para descobrirmos a causa do problema.
-
-## Testes avançados
-
-Esses testes visam descobrir outras possíveis causas mais incomuns:
-- Mal contato da placa controladora
-- Tela OLED causando problema
+Se os testes acima não resolveram, você já pode nos enviar o resumo preenchido no topo da página ou experimentar dois testes adicionais:
 
 <TestarMalContatoPlaca />
 
-### Tela OLED com problema
+### Testar sem a tela OLED (apenas versão com fio com OLED)
 
-Por mais que extremamente raro, é válido testar:
-- Remova a tela OLED, puxando ela pelas laterais para cima aos poucos, aplicando a força necessária
-  - Veja [essa seção de outro guia nosso](../../manutencao/TROCAR_PLACA_CONTROLADORA.mdx#remoção-da-tela-oled) que explica isso com detalhes
-
+Embora muito raro, uma tela OLED defeituosa pode impedir o teclado de inicializar. Tente removê-la cuidadosamente seguindo [esta seção do guia de troca de placa](../../manutencao/TROCAR_PLACA_CONTROLADORA.mdx#remoção-da-tela-oled) e ligue o teclado sem a tela para testar.

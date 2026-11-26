@@ -1,192 +1,75 @@
-# Modificar Firmware - Versão Wireless
+# Modificar Firmware (Versão sem fio / Wireless)
 
-Este manual vai te guiar em relação a como modificar o firmware presente no seu teclado para ter controle total de todos aspectos do seu teclado e funcionalidades disponibilizadas pelo [firmware ZMK](https://zmk.dev/).
+Este guia é para quem deseja editar o código-fonte do [firmware ZMK](https://zmk.dev/) do Tergo Sofle Wireless para desbloquear customizações que o ZMK Studio ainda não oferece (como tempo de descanso, knobs, macros e combos).
 
-## Para que você pode querer modificar o código-fonte
-
-Algumas funcionalidades requerem alterar o código-fonte, como:
-
-- Alterar o tempo para o teclado entrar em modo de descanso;
-- Customizações no layout que o software ZMK ainda não permite realizar diretamente, como knob, macros e combos;
+A grande vantagem do ZMK é que **você não precisa instalar compiladores no seu computador**: o próprio GitHub Actions compila o firmware automaticamente a cada `push`!
 
 ## Requisitos
 
-Espera-se que você tenha conhecimento mínimo em programação para modificar diretamente o firmware. Ficará facilitado caso você tenha experiência com sistema de versionamento Git.
+- Conhecimento básico de edição de arquivos de código e Git.
+- Se não tiver costume com Git no terminal, o [GitHub Desktop](https://desktop.github.com/) e o [VS Code](https://code.visualstudio.com/) deixam todo o processo visual e simples.
 
-:::tip Experimente usar o GitHub Desktop
+---
 
-Caso não tenha muita experiência com a ferramente Git por interface de comando, sugerimos o uso do [GitHub Desktop](https://desktop.github.com/).
+## 1. Preparar seu fork no GitHub
 
-Com ele, você terá facilidade em salvar as customizações. Tudo pela interface visual do aplicativo.
+1. Faça um **fork** do [repositório do Tergo Sofle Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle).
+2. No seu fork, abra a aba **Actions** e ative os workflows (você também pode disparar uma compilação manual por lá para testar).
+3. Clone o seu fork para o computador e abra a pasta no editor de texto.
+
+## 2. Editar, compilar e baixar o firmware
+
+1. Faça suas alterações nos arquivos de configuração (veja a estrutura abaixo).
+2. Salve, faça **commit** e **push** para o seu fork no GitHub.
+3. Abra a aba **Actions** no GitHub: um workflow com o nome do seu commit começará a compilar automaticamente.
+4. Quando concluir com sucesso, role até a seção **Artifacts** no final da página e baixe o arquivo compactado `firmware`. *(Se não aparecer logo após terminar, atualize a página. Se der erro, clique no job para ler o log.)*
+5. Extraia o `.zip` e grave os arquivos `.uf2` no teclado seguindo o [guia de atualização de firmware](./COMO_ATUALIZAR_FIRMWARE.mdx).
+
+---
+
+## 3. Entendendo a estrutura do repositório
+
+No ZMK, você não edita o núcleo do firmware, apenas arquivos de configuração:
+
+| Pasta / arquivo | Para que serve |
+|---|---|
+| `config/sofle.keymap` | Layout das teclas, camadas, macros, combos e comportamento dos knobs (bem comentado) |
+| `config/sofle.conf` | Configurações gerais, como o tempo para o teclado entrar em modo de descanso |
+| `boards/shields/dongle_display` | Configuração da tela do receptor |
+| `boards/shields/sofle` | Definição de hardware das metades do teclado |
+| `build.yaml` e `.github/` | Definem o que o GitHub Actions compila automaticamente a cada `push` |
+
+:::tip O receptor (dongle) é o cérebro do teclado
+As metades enviam apenas os sinais das teclas para o receptor, que processa o `config/sofle.keymap`. Por isso, na maioria das alterações feitas apenas no `sofle.keymap`, você só precisa regravar o **receptor**, sem precisar mexer nas metades.
 :::
 
-## Visão Geral do firmware
+---
 
-O [firmware ZMK](https://zmk.dev/) é um firmware open-source e dedicado para uso em teclados.
+## 4. Customizações mais pedidas no código-fonte
 
-O software ZMK Studio é uma tecnologia nova e permite diversas customizações no teclado. Porém, ele ainda possui diversas limitações. Você pode ver o que o ZMK Studio permite customizar e o que está planejado de ser implementado [clicando aqui](https://zmk.dev/docs/features/studio).
+### Alterar o tempo até o teclado dormir
 
-O firmware do teclado Tergo Sofle pode ser encontrado no [nosso repositório](https://github.com/TergoTeclados/zmk-config-tergo-sofle).
+Edite `CONFIG_ZMK_IDLE_SLEEP_TIMEOUT` em `config/sofle.conf` informando o valor em **milissegundos**:
 
-## Visão geral do processo de desenvolvimento
+- Exemplo para 15 minutos: `15 * 60 * 1000 = 900000`
 
-Cada commit que você realizar e der push ao repositório irá executar automaticamente um workflow que compilará seu firmware.
+### Alterar o comportamento dos knobs
 
-Ou seja, você não precisará executar nada no seu computador além de usar o sistema de versionamento git e um editor de texto para realizar as modificações no seu código-fonte.
+1. Abra `config/sofle.keymap` e localize as camadas dentro de `keymap`.
+2. Em cada camada existe uma linha `sensor-bindings`, por exemplo:
+   ```c
+   sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+   ```
+3. Troque os keycodes por qualquer opção da [lista oficial de keycodes do ZMK](https://zmk.dev/docs/keymaps/list-of-keycodes).
 
-## Preparar ambiente de programação
-
-1 - Com o GitHub, faça um fork do [nosso repositório do Tergo Sofle Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle).
-
-2 - No seu fork, visite a página "Actions" e garante que as "actions" estão ativadas. Será nessa aba que seu firmware será compilado.
-
-:::tip
-Após isso você pode mandar manualmente executar a "action" que constrói o firmware do seu teclado clicando na que aparece nessa aba.
+:::warning Limitação com scroll de mouse nos knobs
+Substituir `PG_UP` / `PG_DN` diretamente por keycodes de scroll de mouse (vertical ou horizontal) ainda não funciona dessa forma simples. Estamos acompanhando a melhor forma de habilitar esse recurso.
 :::
 
-3 - Faça um clone do fork para seu computador, para começar a realizar modificações.
+---
 
-A partir de agora você está preparado para modificar o código-fonte.
+## Recursos e comunidade
 
-:::tip
-
-Tenha um editor de texto para modificar com eficácia o firmware, como o [VSCode](https://code.visualstudio.com/).
-:::
-
-## Modificar código-fonte
-
-4 - Faça as alterações que quiser no código-fonte
-
-:::tip
-
-O próximo tópico deste guia vai te indicar customizações que você pode querer fazer.
-:::
-
-5 - Salve as alterações no código, faça commit e então faça push ao seu repositório
-
-6 - No repositório, visite a página `Actions`. Nela, você deve ver um `job` executando automaticamente com o nome do último commit que você deu push. Esse é o job referente a compilação do firmware do seu teclado
-
-7 - Abra o job e perceba que **quando ele completar com sucesso** ele deixará um arquivo compactado com nome `firmware` ao final da página, na sessão "Artifacts".
-
-:::tip
-Caso o job tenha completado com sucesso mas você não esteja vendo o arquivo com nome `firmware`, atualize a página e olhe novamente.
-:::
-
-:::warning
-Caso ocorra algum erro durante o processo, clique no evento que deu erro e localize a origem lendo o registro da compilação.
-:::
-
-8 - Baixe o arquivo e extraia o conteúdo dele para uma pasta. Você verá diversos arquivos que serão usados para gravar o firmware do seu teclado.
-
-Pronto! Agora você já pode utilizar os arquivos para gravar seu teclado. Para isso, consulte o guia de [como atualizar o firmware](./COMO_ATUALIZAR_FIRMWARE.mdx).
-
-## Começar a modificar
-
-### Como aprender a customizar
-
-Bem vindo à comunidade do firmware ZMK!
-
-Continue lendo este guia para entender o nosso código-fonte e sugestões do que customizar.
-
-O [próximo tópico](#entendendo-o-repositório) te ajudará a entender os arquivos do repositório e onde serão realizadas customizações.
-
-Em seguida, mostraremos [como realizar algumas customizações que você pode ter interesse](#customizar-funcionalidades-da-versão-wireless-no-código-fonte).
-
-Consulte também o site da [documentação oficial do firmware ZMK](https://zmk.dev/docs) e descubra funcionalidades do teclado e como implementá-las.
-
-Busque pelo seu problema no google e você provavelmente encontrará pessoas que tiveram o mesmo. Em especial, você encontra muitos usuários nos Reddits [r/olkb](https://www.reddit.com/r/olkb/) e [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/).
-
-[Tire dúvidas diretamente com a comunidade ZMK no Discord](https://discord.com/invite/sycytVQ). Eles são ótimas pessoas dispostas a ajudas.
-
-:::note
-A comunidade do ZMK fornece ótima ajuda. Saiba usar do tempo dos ajudantes com moderação e siga as regras corretamente.
-:::
-
-### Entendendo o repositório
-
-O firmware ZMK não espera que você modifique o código-fonte do firmware em si, mas sim crie uma configuração para o teclado, que é o caso do repositório do firmware do Tergo Sofle.
-
-A partir desses arquivos de configuração você customiza seu teclado.
-
-#### Resumo sobre as pastas do repositório do Tergo Sofle wireless
-
-##### Configurações gerais
-
-A pasta `config` possui a configuração e customizações do teclado.
-
-Você irá querer customizar o layout e funcionalidades como macro e combos no arquivo `config/sofle.keymap`, que possui diversos comentário para te ajudar.
-
-Além disso, há configurações que são feitas no `config/sofle.conf`, como o tempo para o teclado entrar em modo de descanso.
-
-##### Shields
-
-Na pasta `boards/shields` você encontra "shields".
-
-"Shields" são customizações adicionais que originam do hardware.
-
-Nela você encontrará as shields:
-- `dongle_display`, que configura uma tela para o receptor;
-- `sofle`, que cria as **metades** do teclado.
-
-#### O coração do seu teclado é o receptor (dongle)
-
-:::tip Entendendo o receptor
-
-As configurações gerais do teclado são aplicadas no arquivo `config/sofle.keymap`, como falado antes, e não na pasta `boards/shields/sofle`.
-
-Isso pois essa configuração é colocada no dongle em si.
-
-Quem interpreta todos sinais das partes do teclado é o receptor.
-
-As partes do teclado são meramente "shields", que enviam ao receptor os sinais de digitação.
-
-É o receptor quem processa esses sinais.
-
-É por isso que a maioria das customizações que você realizar no `sofle.keymap` que adicionem funcionalidades não necessitam da regravação do firmware nas partes do teclado, e sim apenas no receptor.
-
-:::
-
-##### Outros
-
-A pasta `.github` contém configurações que fazem com que uma "action" para compilar o firmware seja executada automaticamente ao dar push no repositório.
-
-O arquivo `build.yaml` especifica o que deve ser compilado e com quais configurações.
-
-### Contribua também!
-
-A Tergo Teclados possui uma equipe super dedicada, porém pequena. Mas que busca dar o máximo possível de suporte para a criação de novas funcionalidades para nossos teclados!
-
-Ficariamos gratos caso queira contribuir com a comunidade, compartilhando funcionalidades que você fez, resolvendo issues no [nosso repositório do firwmare](https://github.com/TergoTeclados/zmk-config-tergo-sofle), entre outros!
-
-## Customizar funcionalidades da versão Wireless no código-fonte
-
-Agora que você já preparou seu ambiente de trabalho, é hora de customizar!
-
-### Mudar tempo para o teclado dormir
-
-- Modifique a variável `CONFIG_ZMK_IDLE_SLEEP_TIMEOUT` do arquivo `config/sofle.conf`.
-
-Calcule de forma simples com base nos minutos que quer que ele demore e coloque o valor em milisegundos.
-
-Exemplo: 15 minutos = `15 * 60 (segundos) * 1000 (mili)` = 900000
-
-### Modificar comportamento do knob
-
-No arquivo `config/sofle.keymap`, procure pelas camadas do teclado. Busque por "keymap".
-
-Você verá que em cada camada de teclas, há uma linha dizendo `sensor-bindings`. Exemplo:
-
-`sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;`
-
-Você pode modificar essa linha **para cada camada do teclado** para especificar o comportamento do knob em cada camada.
-
-Para saber o que você pode colocar no lugar do comportamento padrão, veja a [lista de keycodes do ZMK](https://zmk.dev/docs/keymaps/list-of-keycodes), e então escolha o que interessa a você colocar no lugar.
-
-:::warning Sobre colocar scroll horizontal e vertical nos knobs
-
-Caso queira colocar scroll horizontal ou vertical de mouse, ao invés de PG_UP/PG_DN, não é possível fazer isso simplesmente utilizando o keycode que se refere a scroll de mouse. Não funcionará se utilizá-los.
-
-Estamos investigando como habilitar isso da melhor maneira possível.
-
-:::
-
+- **Documentação oficial:** [ZMK Docs](https://zmk.dev/docs) e [recursos suportados pelo ZMK Studio](https://zmk.dev/docs/features/studio).
+- **Comunidades:** [Discord oficial do ZMK](https://discord.com/invite/sycytVQ) *(lembre-se de pesquisar antes e usar com moderação)* e os subreddits [r/olkb](https://www.reddit.com/r/olkb/) e [r/ErgoMechKeyboards](https://www.reddit.com/r/ErgoMechKeyboards/).
+- **Contribua:** sugestões, melhorias e pull requests no [nosso repositório ZMK](https://github.com/TergoTeclados/zmk-config-tergo-sofle) são muito bem-vindos!

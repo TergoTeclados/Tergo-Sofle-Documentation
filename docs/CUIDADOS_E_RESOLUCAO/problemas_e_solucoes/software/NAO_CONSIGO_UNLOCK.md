@@ -1,21 +1,18 @@
-# Não consigo mais dar unlock no meu teclado Wireless
+# Não consigo desbloquear meu teclado no ZMK Studio
 
-## Causas
+Se você alterou ou removeu as teclas usadas para desbloquear o teclado no ZMK Studio, veja como recuperar o acesso:
 
-- Trocou as teclas usadas para desbloquear o firmware
+## 1. Tente a segunda forma de desbloqueio
 
-## Solução
+Primeiro, teste a **Forma 2** (pressionar simultaneamente as duas teclas destacadas no canto) mostrada na seção [Primeiro acesso: desbloquear o teclado](../../../MANUAL_TERGO_SOFLE_WIRELESS.mdx#primeiro-acesso-desbloquear-o-teclado) do Manual Sem fio.
 
-1. Utilize a segunda forma de desbloquear o firmware (pressionar teclas dos cantos do teclado simultaneamente) conforme descrito no manual da versão Wireless.
+## 2. Se não funcionar, restaure usando o firmware de desbloqueio
 
-2. Caso a anterior não funcione, faça o seguinte:
-- Baixe um firmware especial nosso que fornece o ZMK Studio já desbloqueado. [Clique aqui para baixá-lo](https://drive.google.com/file/d/10Cg9ifkHMFN5sqUrocjji1m3S-rXUi6Z/view?usp=sharing).
-- Grave esse firmware, seguindo o guia de como atualizar o firmware da versão Wireless.
-- Agora, abra o ZMK Studio e procure pela opção para restaurar configuração de fábrica.
-- Feito isso, baixe e grave o [firmware original do Tergo Sofle](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases) e o grave novamente no seu teclado.
+1. Baixe o [firmware especial com ZMK Studio já desbloqueado](https://drive.google.com/file/d/10Cg9ifkHMFN5sqUrocjji1m3S-rXUi6Z/view?usp=sharing).
+2. Grave esse arquivo no receptor seguindo o [guia de atualização de firmware (Wireless)](../../../guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).
+3. Abra o **ZMK Studio**, clique em `Tergo Sofle` no topo da tela e selecione **`Restore Stock Settings`** para voltar às configurações de fábrica.
+4. Por fim, baixe e grave novamente o [firmware oficial mais recente do Tergo Sofle](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases).
 
-:::warning
-
-É importante gravar novamente o firmware do Tergo Sofle com o ZMK Studio bloqueado, pois tê-lo desbloqueado é uma vulnerabilidade de segurança para seu teclado e seu computador.
-
+:::warning Volte sempre para o firmware oficial ao terminar
+Não permaneça usando o firmware desbloqueado no dia a dia. Regravar o firmware oficial bloqueado protege o seu teclado e o seu computador contra alterações indesejadas.
 :::

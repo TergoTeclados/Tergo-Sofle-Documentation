@@ -2,87 +2,65 @@ import YouTubeVideo from '@site/src/components/YouTubeVideo';
 
 # Montar e Manter o Teclado
 
-Neste manual você descobrirá como montar/desmontar seu teclado Tergo Sofle e realizar manutenções diversas.
+Este guia mostra como desmontar, montar e fazer manutenções básicas no seu Tergo Sofle com segurança.
 
+Se tiver qualquer dificuldade ou preferir não mexer no hardware, fale com a nossa equipe: ajudamos a diagnosticar e também podemos fazer o reparo para você.
 
-
-## Nós te ajudamos!
-
-Caso tenha qualquer problema que não encontrou a solução na documentação, nos contate que te ajudaremos a descobrir qual é a causa e também podemos arrumar para você!
-
-:::warning
-Danos causados por tentativa de manutenção manual são sujeitos a perda de garantia.
+:::warning Sobre garantia
+Danos causados durante tentativas de manutenção manual podem afetar a cobertura da garantia. Faça tudo com calma e com o teclado completamente desligado.
 :::
 
-### Vídeo de montagem/desmontagem e troca do OLED/Controladora
+## Vídeo demonstrativo
 
-Este vídeo te mostra o processo.
+Assista ao processo de montagem, desmontagem e troca do OLED/controladora, e leia os detalhes abaixo para não perder nenhum cuidado:
 
-Ainda assim, recomendamos ler o guia para entender detalhes finos e cuidados que você deve ter.
-
-<YouTubeVideo 
-  videoId="jODsPcJ7b0g" 
+<YouTubeVideo
+  videoId="jODsPcJ7b0g"
   title="Tutorial de Montagem e Manutenção"
   embed={true}
 />
 
-## Trocar tampa superior (cover)
+---
 
-Você pode ter escolhido a tampa superior opaca ou em acrílico.
+## Trocar a tampa superior (cover)
 
-Fique atento ao pontos abaixo:
+Você pode usar a tampa superior opaca ou em acrílico. Na versão **com fio com telas OLED**, fique atento à altura dos pilares (espaçadores):
 
-:::warning
-Caso seu teclado tenha telas integradas (versão com fio), os pilares nos quais a tampa vai podem ter tamanhos diferentes:
-A tampa em acrílico espera um pilar com altura de 10mm, enquanto a tampa opaca espera um de 9mm.
-A tampa em acrílico pode ser colocada no pilar de 9mm, mas acabará ficando meio inclinada devido a presença da tela.
-O pilar de 10mm suporta também o cover opaco, porém deve ficar um fino vão na lateral da tampa que pode não agradar alguns usuários.
-Se você encomendou as 2 tampas, você deve ter pares extras de pilares com essa altura diferente.
-Para trocar os pilares, consulte o tópico mais abaixo para aprender a montar e desmontar seu teclado.
-:::
+- **Tampa em acrílico:** usa pilares de **10 mm** (se instalada em pilares de 9 mm, pode ficar levemente inclinada por causa da tela).
+- **Tampa opaca:** usa pilares de **9 mm** (funciona em pilares de 10 mm, mas deixa um pequeno vão lateral).
 
-## Montar e desmontar switches e keycaps
+Se você adquiriu as duas tampas, deve ter recebido pares extras de pilares na altura correspondente. Para trocá-los, veja a seção abaixo.
 
-Para isso, veja [esse guia](./COLOCAR_E_REMOVER_SWITCHES.md).
+---
 
-## Montar e desmontar a estrutura do teclado
+## Switches e keycaps
 
-Cada metade do teclado consiste de:
-- Top plate: onde os switches mecânicos estão;
-- Placa de Circuito Integrado (PCI): onde estão os componentes eletrônicos;
-- Bottom plate: a parte debaixo da estrutura que fecha o teclado
-- Cover: peça que cobre a região onde fica a tela e placa controladora.
+Para remover ou trocar teclas e switches com segurança, siga o guia [Trocar switches ou keycaps](./COLOCAR_E_REMOVER_SWITCHES.md).
 
-Para cada metade do teclado, ele possui 14 parafusos, 5 espaçadores de 7mm e 2 espaçadores de 9mm:
+---
 
-:::warning
-Atenção ao tamanho dos espaçadores.
-Versões iniciais do Tergo Sofle utilizavam espaçador de 6mm ao invés do de 6mm.
-Você pode saber qual o seu usa desmontando e medindo ou vendo se a estrutura possui uma profundidade extra de 1mm ao redor da região onde o parafuso passa.
-:::
+## Montar e desmontar a estrutura do teclado {#montar-e-desmontar-a-estrutura-do-teclado}
 
-- 5 parafusos na bottom plate (embaixo do teclado), prendendo a bottom plate aos espaçadores de 6mm que vão à top plate;
-- 5 parafusos na top plate, escondidos entre os switches, prendendo a top plate aos espaçadores de 6mm que vão à bottom plate;
-- 2 parafusos na PCI, prendendo a PCI aos espaçadores de 9mm que vão ao cover;
-- 2 parafusos no cover, prendendo o cover aos espaçadores de 9mm que vão para a PCI.
+Cada metade do teclado é formada por 4 camadas físicas:
+- **Top plate:** chapa superior onde os switches ficam encaixados.
+- **PCI (placa-base):** placa eletrônica principal.
+- **Bottom plate:** base inferior que fecha o teclado.
+- **Cover:** tampa superior sobre a placa controladora (e tela OLED, quando houver).
 
-### Atenção ao parafusar/desparafusar
+### Parafusos e espaçadores (por metade)
 
-Não aperte muito os parafusos, pois, ao tentar desrosqueá-lo depois, pode acontecer da força exercida fazer com que o parafuso conectado ao outro lado do espaçador perca pressão. Assim, você tentará parafusar/desparafusar e vai sentir que o parafuso está rodando em falso e não está entrando/saindo, pois o parafuso do outro lado que segurava o espaçador afroxou e agora o espaçador está girando junto ao seu parafuso.
+Cada metade usa **14 parafusos**, **5 espaçadores de 7 mm** *(versões iniciais do Tergo Sofle usavam 6 mm em vez de 7 mm)* e **2 espaçadores de 9 mm** (ou 10 mm para tampa em acrílico):
 
-Tome cuidado especialmente em relação a isso com os parafusos dos covers: se o parafuso conectado à PCI afrouxar pode acabar sendo difícil de apertá-lo novamente, já que para acessá-lo você precisaria chegar na PCI e para isso precisaria abrir a parte debaixo do teclado.
+- **5 parafusos na bottom plate** (embaixo do teclado) + **5 parafusos na top plate** (entre os switches), presos aos 5 espaçadores estruturais.
+- **2 parafusos na PCI** + **2 parafusos no cover**, presos aos 2 pilares da tampa.
 
-A solução é achar o parafuso equivalente no outro lado e segurá-lo também com uma chave.
+### Cuidado ao apertar e soltar parafusos
 
-## Resolução de problemas
+**Não aperte os parafusos com força exagerada.** Se apertar demais, na hora de soltar depois o parafuso do lado oposto do espaçador pode afrouxar, fazendo o espaçador girar em falso junto com a chave. Isso dá mais trabalho especialmente nos parafusos da tampa (*cover*), pois exige abrir a parte de baixo do teclado para segurar o parafuso oposto com outra chave.
 
-### Relacionado a switches
+---
 
-Caso queira trocar pois está tendo experiência com algum problema relacionado a tecla não estar enviando o caracter esperado, verifique primeiramente se está configurado corretamente no Vial e se você está na camada esperada. Se não, tente remover o switch, ver se não entortou as pernas deles, e botar outro no lugar. Caso não detecte o problema entre em contato conosco.
+## Manutenções específicas
 
-### Trocar placa controladora
-
-Caso esteja certo de que você tem problemas na placa controladora e queira trocá-la, entre em contato conosco que podemos trocar ou enviar uma nova para você mesmo colocar e te orientar.
-
-Para mais detalhes de como realizar esta manutenção entre em contato.
-
+- **Tecla falhando:** confira primeiro no software (Vial / ZMK Studio) se não está em outra camada; depois veja o guia [Teclas com problema](../problemas_e_solucoes/hardware/TECLAS_COM_PROBLEMA.mdx).
+- **Trocar placa controladora:** siga o passo a passo completo em [Trocar placa controladora](./TROCAR_PLACA_CONTROLADORA.mdx) ou fale conosco se preferir enviar o teclado para fazermos a troca.

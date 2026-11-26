@@ -1,48 +1,19 @@
+# Trocar switches ou keycaps
 
-# Trocar Switch ou keycaps
+Graças aos conectores _hotswap_ do Tergo Sofle, trocar keycaps ou switches mecânicos é bem simples e não exige solda. Cada switch tem vida útil estimada de 50 milhões de cliques, mas você pode trocá-los sempre que quiser testar outros modelos ou substituir algum com falha.
 
-Com a tecnologia _hotswap_ é muito fácil trocar os switches mecânicos.
+![Como usar o removedor de keycaps e switches](/img/tirar_keycaps_e_switch.png)
 
-Cada switch tem a vida útil estimada de 50 milhões de cliques. Se você deseja trocá-lo é provavelmente porque encontrou algum problema ou quer experimentar outros tipos de switch.
+## 1. Remover a keycap
 
-![Exemplo](/img/tirar_keycaps_e_switch.png)
+Encaixe o **removedor de keycaps** (o lado com arames) ao redor da tecla e puxe para cima com firmeza e suavidade.
 
-## Remover Keycap
+## 2. Remover o switch
 
-Remova a keycap com o removedor de keycaps, conforme imagem exemplo. Basta encaixar a ferramenta na keycap e puxar.
+Com o **removedor de switches** (o lado tipo pinça), pressione as pequenas travas na **parte superior e inferior** do switch e puxe para cima. Evite apertar com força exagerada: pressione apenas o suficiente para soltar as travas.
 
-## Trocar Switch
+## 3. Cuidados ao encaixar novos switches
 
-Remova o switch com o removedor de switch apertando e puxando a parte superio e inferior do switch que é onde ficam as travas.
-
-Você pode sentir pouca ou muita resistencia para puxá-lo. Evite apertar demais: aperte apenas o necessário para agarrar as travas e puxe para cima.
-
-## Atenção ao montar ou trocar switches
-
-### Troque um por vez
-
-Caso queira trocar todos switches do seu teclado ou uma grande quantidade, dê preferência por trocar um por vez.
-
-Isso porque os switches ao redor do switch que você retirou ajudam a sustentar a top plate no lugar, evitando que ela envergue ao tentar colocar um novo switch.
-
-Ter a top plate envergada não gera problemas muito relevantes. É principalmente uma questão estética e pode fazer com que switches saiam sem querer quando você tentar retirar uma keycap.
-
-### Cuidado para não entortar as pernas ao tentar inserir
-
-Fique atento para não entortar as pernas do switch ao encaixá-lo novamente. Caso encaixe e ele não funcione, é provável que você entortou alguma perna. Retire-o e então desentortar manualmente já deve ser suficiente para resolver o problema.
-
-## Resistência ao colocar novo switch
-
-Caso sinta resistência para encaixar o switch, fique atento a 2 pontos:
-
-### Perna entortada
-
-Nesse caso, manualmente desentortá-la costuma resolver o problema.
-
-Forçar a entrada com a perna torta pode danificar o _hotswap_, então fique atento a isso.
-
-### Top plate resistindo
-
-Microvariações na fabricação fazem com que alguns buracos tenham um pouco mais de resistencia para suportar a largura do switch.
-
-Recomenda-se lixar levemente se possível o buraco. Mas, em geral, um pouco mais de força já deve fazer com que ele encaixe, porém pode gerar dificuldade ao tentar tirá-lo da próxima vez.
+- **Troque um por vez (se for trocar vários):** os switches vizinhos ajudam a sustentar a chapa superior (*top plate*) no lugar, evitando que ela envergue ao pressionar um novo switch. *(Mesmo que envergue um pouco, não prejudica o funcionamento, mas pode fazer algum switch soltar junto quando você puxar uma keycap no futuro.)*
+- **Verifique os pinos metálicos antes de encaixar:** confira se as duas pernas metálicas embaixo do switch estão retas. **Nunca force** se sentir resistência forte, pois isso pode danificar o conector _hotswap_. Se um pino entortar, basta desentortá-lo cuidadosamente com os dedos ou uma pinça.
+- **Furo justo na top plate:** pequenas variações de fabricação podem deixar alguns encaixes um pouco mais firmes. Se tiver certeza de que os pinos estão alinhados e a resistência vier apenas das bordas da chapa, um pouco mais de pressão firme (ou lixar bem de leve a borda do furo) resolve.

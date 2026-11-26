@@ -1,101 +1,68 @@
-# Atualizar Firmware - Versão com fio
+# Atualizar Firmware (Versão com fio)
 
-A Tergo Teclados pretende continuar realizando melhorias no _firmware_ do teclado. Para atualizá-lo é fácil, basta seguir as instruções aqui presentes.
+Atualizar o _firmware_ do Tergo Sofle (com fio) é rápido e seguro. Você pode precisar fazer isso para instalar melhorias lançadas pela Tergo, trocar entre os layouts **ABNT2** e **ANSI**, ou gravar sua própria versão customizada.
 
-## Para que atualizar o firwmare?
+*Dica: se o seu teclado tem telas OLED, você pode conferir a versão atual do firmware entrando na **camada de ajustes** e olhando o topo da tela direita.*
 
-Alguns motivos do porquê você pode querer atualizar o firmware:
+---
 
-- Trocar entre a versão ABNT2 ou Internacional
-- Instalar uma atualização nova do firmware fornecida pela Tergo Teclados
-- Colocar sua versão customizada do firmware
+## 1. Salve suas customizações do Vial (opcional)
 
-## Visualizar versão atual
+Atualizar o _firmware_ restaura o teclado para o padrão de fábrica. Se você já personalizou teclas no Vial e não quer perder tudo:
 
-Caso você possua telas OLED, você pode ver a versão do firmware do seu teclado indo para a camada de ajustes e visualizando a tela OLED direita, na parte superior.
+1. Abra o [aplicativo desktop do Vial](https://get.vial.today/download/).
+2. Clique em **File > Save current layout** (ou pressione `Ctrl + S`) e salve o arquivo no seu computador.
+3. Depois da atualização, basta reimportar clicando em **File > Load saved layout**.
 
-## Baixar firmware
+## 2. Baixe o arquivo do firmware
 
-Sempre que houver um lançamento de uma nova versão do firwmare, ela será publicada no [repositório do Firwmare](https://github.com/TergoTeclados/vial-qmk-firmware/releases).
+1. Acesse a [página de lançamentos do Firmware (Com fio)](https://github.com/TergoTeclados/vial-qmk-firmware/releases).
+2. Baixe o arquivo `.uf2` mais recente escolhendo o layout desejado (**ABNT2** ou **Internacional / ANSI**).
 
-Baixe a versão mais recente do firwmare para garantir que você está em dia com as atualizações.
+*(Se quiser mudar para ABNT2, confira também o guia [Como usar layout Português Brasil ABNT2](./COMO_USAR_LAYOUT_PORTUGUES_BRASIL_ABNT.md).)*
 
-Basta clicar no arquivo com final do tipo `.uf2` para baixá-lo.
+## 3. Grave o firmware em cada metade
 
-:::warning
-Baixe o arquivo referente ao layout desejado de teclas: no padrão internacional ou no padrão ABNT2.
-Caso deseje utilizar o padrão ABNT2, consulte o guia de [como utilizar o layout brasileiro](./COMO_USAR_LAYOUT_PORTUGUES_BRASIL_ABNT.md).
+Cada metade do teclado possui sua própria placa controladora, acessada pelo conector **USB superior** de cada lado.
+
+:::danger Atenção às entradas USB
+Use sempre a entrada **USB superior** de cada metade para conectar ao computador. As entradas **laterais** servem apenas para comunicação entre as duas metades e nunca devem ser ligadas ao PC.
 :::
 
-## Salvar customizações atuais do Vial
+### Gravar a metade esquerda
 
-Caso tenha customizações que realizou no Vial e pretende mantê-las, você precisa salvá-las no seu computador, pois atualizar o _firmware_ retornará seu teclado para as configurações de fábrica.
+1. Desconecte o cabo USB superior que liga o teclado ao computador.
+2. **Segure a tecla superior mais à esquerda** (por padrão, `ESC`) e reconecte o cabo ao computador ([veja este vídeo curto](https://www.youtube.com/watch?v=cs2bDVUJNUQ)).
+3. Solte a tecla: uma pasta do sistema deve abrir automaticamente, indicando que o teclado entrou em modo de gravação (_boot_).
+4. Copie ou arraste o arquivo `.uf2` baixado para dentro dessa pasta.
 
-Para isso, você precisa da [versão desktop do aplicativo do Vial](https://get.vial.today/download/) para salvar seu layout atual.
+![Pasta de modo boot aberta no computador](/img/exemplo_modo_boot.png)
 
-Clique em "File > Save current layout" (ou use o atalho `Ctrl+S`), e o salve em uma pasta no seu computador. Ele será carregado novamente após atualizar seu teclado.
+A pasta vai fechar sozinha em poucos segundos, indicando que a gravação terminou e a metade esquerda reiniciou.
 
-## Colocar firmware no teclado
+### Gravar a metade direita
 
-Cada metade do teclado conta com uma placa controladora independente, que pode ser acessada a partir do USB **superior** de cada metade. É a partir dele que atualizaremos cada metade para uma nova versão do _firmware_.
+1. Desconecte o cabo do lado esquerdo e conecte o mesmo cabo USB do computador na entrada **USB superior da metade direita**.
+2. Repita exatamente os mesmos passos, agora **segurando a tecla superior mais à direita** ao conectar o cabo.
+3. Copie o mesmo arquivo `.uf2` para a pasta que abrir e aguarde ela fechar automaticamente.
 
-:::warning
-Atenção às entradas USB que serão usadas para atualizar o firmware: são as entradas superiores de cada metade do teclado.
-As entradas USBs das laterais servem puramente para a comunicação entre as metades do teclado.
-:::
+Depois disso, reconecte os cabos normalmente (lado esquerdo no computador) e, se salvou um backup no passo 1, carregue-o novamente pelo Vial.
 
-### Gravar o lado esquerdo
+---
 
-- Inicialmente, desconecte o cabo que conecta o teclado ao computador, que fica conectado à parte superior do teclado.
+## Alternativa: ativar o modo de gravação fisicamente
 
-- Mantenha pressionada a tecla superior mais à esquerda (que por padrão é o `ESC`) e conecte novamente o cabo energizado. [Este breve vídeo](https://www.youtube.com/watch?v=cs2bDVUJNUQ) mostra este passo.
+Se o atalho das teclas não abrir a pasta (por exemplo, após gravar um firmware customizado sem atalho de boot), você pode ativar o modo de gravação diretamente na placa:
 
-- Ao largar a tecla, uma pasta deve se abrir no seu computador, conforme exemplo mais abaixo, indicando que seu teclado entrou em modo de _boot_.
+1. Abra a tampa superior da metade desejada usando a chave Philips do kit de manutenção.
+2. Com a metade conectada ao computador pela entrada USB superior, localize o **botão de reset** entre as colunas dos parafusos.
+3. Pressione o botão **2 vezes rapidamente** (a parte plástica traseira da chave facilita bastante).
 
-- Copie ou mova o arquivo do _firmware_ para a pasta que abriu.
+<details>
+<summary>Meu teclado não tem botão físico de reset (versões anteriores à 1.2.2)</summary>
 
-![Exemplo](/img/exemplo_modo_boot.png)
+Procure pelos **2 furos marcados com a letra `R`** logo acima do conector USB lateral:
+1. Segure um clipe metálico comum (de papel).
+2. Com o teclado conectado pela entrada USB superior, encoste a ponta do clipe **2 vezes rapidamente no furo de cima** para entrar em modo de gravação.
 
-Após isso, a pasta deve sumir automaticamente, indicando que a placa controladora reiniciou.
-
-### Gravar o lado direito
-
-Agora, você ainda usará o cabo USB que está conectado ao seu computador para gravar o lado esquerdo.
-
-Dessa vez, ele será conectado na entrada USB superior da metdade direita do teclado, que é onde fica a placa controladora.
-
-Faça os mesmos passos que o lado esquerdo, porém agora para o lado direito, sendo que dessa vez a tecla a ser pressionada é a mais superior à direita.
-
-:::warning
-O USB para atualizar o lado direito, assim como é para o esquerdo, é o que fica na parte superior do teclado, e não os laterais.
-Os USBs laterais servem apenas para a comunicação entre as metades do teclado.
-:::
-
-## Importar configuração do Vial
-
-Por fim, opcionalmente, importe de volta seu layout salvo para o Vial clicando em "File > Load saved layout"
-
-## Alternativa: abrir modo de gravação de forma física
-
-Se você não consegue mais ativar o modo de gravação (bootloader) por meio dos atalhos do teclado, pode ser que você:
-
-- Gravou firmware customizado que não foi configurado para ativar o modo de gravação.
-
-A solução para isso é ativar o modo de gravação de forma física:
-
-- Abra a tampa superior do seu teclado;
-- Procure pelo botão de reset: entre as colunas que ficam os parafusos;
-- Com o teclado conectado por cabo, clique brevemente 2 vezes nesse botão para ativar modo de gravação.
-
-:::tip
-Utilize a chave philips do kit de manutenção para abrir a tampa e a parte de trás dela para pressionar o botão.
-:::
-
-### Não tenho o botão! E agora?
-
-Algumas versões mais antigas do teclado Tergo Sofle (antes da 1.2.2) não possuem o botão.
-
-Nesse caso, procure pelos 2 furos acima da região do USB **lateral**. Eles estarão marcados pela letra **R**, simbolizando "Reset".
-
-- Pegue um clips metálico (o que usa para prender papel mesmo);
-- Segue ele e, com a ponta dele, toque o clips metálico brevemente 2 vezes no **furo de cima**.
+</details>

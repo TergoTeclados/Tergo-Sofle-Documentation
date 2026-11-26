@@ -2,182 +2,83 @@ import YouTubeVideo from '@site/src/components/YouTubeVideo';
 
 # Trocar placa controladora
 
-Se você quiser trocar a placa controladora do seu teclado, por qualquer motivo que seja, este guia te ajudará.
+A placa controladora é a placa retangular protegida pela tampa superior de cada metade do teclado:
 
-## O que é
+![Placa controladora sob a tampa superior](/img/trocando-placa-1.jpg)
 
-A placa controladora é a placa retangular que fica coberta pela tampa superior do seu teclado.
+Antes de trocar, confirme se a falha é realmente na placa consultando nossa seção de [Problemas e Soluções](../problemas_e_solucoes/README.md) ou falando com a nossa equipe. Você pode adquirir uma placa de reposição já testada, soldada e com firmware gravado na [loja da Tergo](https://tecladoergonomico.com.br/loja/), ou nos enviar o teclado para fazermos a substituição.
 
-![Exemplo](/img/trocando-placa-1.jpg)
+:::warning Atenção antes de começar
+Manutenções manuais exigem cuidado e danos causados durante a troca podem prejudicar a garantia. Se for a versão **sem fio (Wireless)**, redobre a atenção com a bateria que fica logo abaixo da placa.
+:::
 
 ## Vídeo tutorial
 
-:::tip Leia também o guia
+Assista ao vídeo e acompanhe o passo a passo escrito abaixo para os cuidados mais finos:
 
-Recomendamos a leitura do guia junto ao vídeo para entender cuidados e detalhes finos durante o processo.
-
-:::
-
-<YouTubeVideo 
-  videoId="jODsPcJ7b0g" 
+<YouTubeVideo
+  videoId="jODsPcJ7b0g"
   title="Tutorial de Troca de Placa Controladora"
   embed={true}
 />
 
-## Primeiro tenha certeza do problema
+---
 
-Antes de resolver trocar a placa, já diagnosticou que o problema é nela mesmo?
+## 1. Preparação
 
-Busque por nossa lista de problemas e soluções (em desenvolvimento) ou entre em contato conosco para te ajudarmos.
+1. **Desligue totalmente o teclado** (desconecte os cabos na versão com fio ou desligue as chaves na versão Wireless).
+2. Remova a tampa superior (*cover*) e os 5 parafusos da parte inferior (*bottom plate*) para expor a placa-base ([veja o guia de montagem](./MANUAL_DE_MONTAGEM_E_MANUTENCAO.mdx#montar-e-desmontar-a-estrutura-do-teclado)).
+3. Se tiver **tela OLED**, remova-a primeiro (veja abaixo).
 
-## Quer trocar sozinho ou prefere ter nossa ajuda?
+### Remoção da tela OLED {#remoção-da-tela-oled}
 
-:::warning
-Realizar manutenções sozinho exige cuidado e atenção.
-Caso prefira, você pode nos enviar seu teclado que realizamos o processo para você.
-Problemas ou danos causados decorrentes do processo de troca manual por parte do cliente podem prejudicar a cobertura da sua garantia.
+Puxe a tela OLED suavemente para cima, aos poucos, até desencaixar os 4 pinos. É normal sentir certa resistência e até algum pino maleável entortar levemente; na hora de recolocar, basta alinhá-lo com cuidado usando os dedos.
+
+---
+
+## 2. Remover a placa antiga
+
+:::warning Não troque as placas de lado!
+Se você pretende reutilizar as placas, identifique qual é a **esquerda** e qual é a **direita**. Na versão sem fio (Wireless), cada lado tem um firmware específico.
 :::
 
-### Cuidados com o Wireless
+1. Com a estrutura aberta, pegue a chave Philips do kit de manutenção e posicione a ponta metálica **por baixo**, nos dois furos sem pino soldado ao lado do conector USB.
+2. Empurre suavemente cada lado aos poucos para levantar a placa:
 
-:::warning
-Pela versão Wireless possuir baterias, elas requerem cuidados especiais que serão mostrados nas seções abaixo.
+![Empurrando a placa controladora por baixo com a chave Philips](/img/trocando-placa-2.jpg)
+
+![Placa começando a se soltar](/img/trocando-placa-3.jpg)
+
+3. Quando a placa já estiver parcialmente solta, segure-a com a mão e puxe suavemente para cima enquanto apoia para trás:
+
+![Segurando a placa com a mão para terminar a remoção](/img/trocando-placa-4.jpg)
+
+4. É normal que os últimos pinos da placa antiga entortem ao sair. Na versão Wireless, você verá a bateria logo abaixo:
+
+![Placa removida mostrando a bateria abaixo](/img/trocando-placa-5.jpg)
+
+**Dois detalhes após remover:**
+- Verifique se nenhum pequeno engate plástico do conector da placa-base saiu grudado em algum pino (é raro, mas se sair, basta encaixá-lo de volta na placa-base).
+- Pode sair uma fina fita plástica amarelada usada na fabricação; ela pode ser mantida ou removida sem problemas.
+
+:::danger Versão Wireless: cuidado máximo com a bateria
+A bateria fica logo abaixo da placa controladora e tem corpo macio. **Nunca perfure, dobre ou amasse a bateria.** Se notar qualquer dano nela, interrompa o uso e fale conosco (mande uma foto se estiver em dúvida) para substituição imediata.
 :::
 
-## Adquira uma placa controladora nova da Tergo
+---
 
-Na [loja da Tergo](https://tecladoergonomico.com.br/loja/) você encontrará peças de reposição.
+## 3. Encaixar a nova placa
 
-Adquira por lá a sua nova placa controladora, que já vem testada, com pinos já soldados e com o _firmware_ gravado, pronto para troca.
+1. Confira novamente se está colocando a placa no lado correto (**esquerda** ou **direita**).
+2. Os pinos são finos e maleáveis. Apoie a nova placa sobre os conectores (*headers*) e verifique visualmente se **todos os pinos** estão alinhados com os furos:
 
-## Prepare-se para remover a placa antiga
+![Alinhando todos os pinos antes de pressionar a placa](/img/trocando-placa-6.jpg)
 
-Para isso:
-- Desligue totalmente o teclado, desconectando cabos ou desligando chaves de liga/desliga;
-- Desparafuse e remova a tampa superior;
-- Remova a estrutura do teclado, desparafusando a parte debaixo (5 parafusos);
-- Remova a tela OLED, caso tenha.
+3. Se algum pino estiver torto, retire a placa e alinhe-o delicadamente com os dedos ou uma pinça antes de empurrar.
+4. Com tudo alinhado, pressione a placa pelo centro de forma firme e uniforme até encaixar.
 
-Caso tenha dificuldades ou queira entender melhor como desmontar a estrutura do teclado, consulte o [guia de montagem](./MANUAL_DE_MONTAGEM_E_MANUTENCAO.mdx).
-
-### Remoção da tela OLED
-
-Basta puxá-la para cima, aos poucos, de forma que desencaixem os 4 pinos na qual ela é conectada.
-
-Deve haver certa resistência.
-
-Pode ser que alguns dos pinos, que são maleáveis, dobrem durante o processo.
-
-Não há problema, uma vez que ao final você pode ajeitá-los manualmente para encaixar novamente as telas.
-
-## Remoção da placa antiga
-
-:::warning
-Caso pretenda colocar as placas de volta, atente-se a qual metade ela pertencia, para evitar trocar elas de lado.
-
-Essencial na versão sem fio, no qual cada placa tem um firmware próprio respectivo à qual metade do teclado ela pertence.
+:::danger Versão Wireless: não esmague a bateria
+Pressione apenas o suficiente para a placa encaixar bem nos conectores. É normal sobrar um pequeno vão entre a placa e os conectores; **jamais force a placa contra a bateria**.
 :::
 
-As placas controladoras possuem certa resistência para serem removidas e cuidado para não serem danificadas.
-
-Se você está trocando sua placa controladora, é porque provavelmente a antiga está defeituosa. Assim, é pouco relevante danificá-la durante a remoção.
-
-Entretanto, é necessário cuidado para não danificar o resto das partes do teclado.
-
-Assim, explicaremos passo a passo de forma detalhada como remover a placa controladora antiga.
-
-### Removendo com a chave philips
-
-Após remover a estrutura do teclado, pegue a chave philips do seu kit de manutenção.
-
-Para remover a placa controladora, você precisará usar a chave para empurrar a placa para cima aos poucos.
-
-Conforme a imagem abaixo, posicione a chave de baixo para cima, com a parte metálica encaixando no buraco ao lado do USB, que não possui nenhum pino soldado.
-
-Empurre um pouco cada um dos dois furos, para que a placa saia.
-
-![Exemplo](/img/trocando-placa-2.jpg)
-
-Conforme você faz isso, a placa vai saindo e fica cada vez mais fácil de empurrá-la.
-
-![Exemplo](/img/trocando-placa-3.jpg)
-
-A partir de certo ponto, conforme imagem abaixo, já não é mais necessário utilizar a chave e pode ser utilizada a própria mão.
-
-![Exemplo](/img/trocando-placa-4.jpg)
-
-Assim, agarre a placa simultaneamente puxe para cima e continue empurrando para trás.
-
-Conforme imagem abaixo, quando a placa sair, os últimos pinos dela estarão tortos, o que não é problema, e a placa removida.
-
-Também, se tiver bateria, você irá vê-la.
-
-![Exemplo](/img/trocando-placa-5.jpg)
-
-:::warning
-Revise os pinos da placa controladora e os encaixes da placa-base para ver se algum engate dos encaixes da placa-base acabou saindo junto com o pino da placa controladora.
-É raro, mas se acontecer basta colocar esse engate de volta no lugar que ele estava na placa-base.
-:::
-
-:::note
-Pode também haver uma fina camada de plástico amarelado que sairá com a placa controladora.
-Essa é uma fita utilizada no processo de fabricação, e pode ser removida ou mantida sem problemas.
-:::
-
-### Wireless: Cuidado com a bateria
-
-:::danger
-A versão Wireless acomoda a bateria embaixo da placa controladora.
-Baterias requerem alta atenção para não serem danificadas, pois são macias.
-Caso danifique a bateria, recomenda-se a troca imediata, diretamente pela Tergo Teclados.
-Caso tenha dúvidas sobre o dano, nos mande foto.
-:::
-
-## Colocar nova placa
-
-:::warning
-Caso pretenda colocar as placas de volta, atente-se a qual metade ela pertencia, para evitar trocar elas de lado.
-
-Essencial na versão sem fio, no qual cada placa tem um firmware próprio respectivo à qual metade do teclado ela pertence.
-:::
-
-Para colocar a nova placa é mais simples, mas também requer atenção aos detalhes.
-
-Os pinos da placa controladora são maleáveis e finos. Também podem estar levemente desalinhados quando você recebê-la.
-
-Assim, posicione a placa controladora nos conectores (também conhecidos como "headers") onde ela será conectada.
-
-Veja se todos os pinos parecem estar apropriadamente posicionados nos buracos, de forma que se você pressionar a placa para baixo eles entrarão corretamente.
-
-A imagem abaixo ilustra isso.
-
-![Exemplo](/img/trocando-placa-6.jpg)
-
-Se algum não estiver, você pode remover a placa e empurrá-los levemente com algum objeto (ou mesmo com os dedos e unhas) para que ele consiga entrar corretamente ao ser empurrado.
-
-Se tudo parecer certo, empurre a placa, apertando ela no meio com o dedo conforme necessário para que ela entre.
-
-Confira se todos os pinos estão entrando corretamente. Se estiverem, está tudo certo.
-
-Se não, remova a placa, ajuste os pinos que precisar, e tente novamente.
-
-:::danger
-Na versão Wireless, aperte o quanto for suficiente para que a placa controladora entre e não amasse a bateria.
-Pode ser que fique um pequeno vão entre os conectores e a placa controladora: é normal.
-Jamais forçe a placa a ponto de amassar a bateria.
-:::
-
-### Coloque as telas OLED novamente
-
-Coloque as telas caso tenha.
-
-Pode ser necessário mexer nos pinos para encaixarem adequadamente, assim como foi o caso da placa controladora.
-
-## Tudo pronto! Hora de testar
-
-Ligue seu teclado e tudo deve funcionar normalmente.
-
-Se algo não funcionar, provavelmente bastará regravar o firmware.
-
-Entre em contato caso necessário.
-
+5. Recoloque a tela OLED (se houver), remonte a estrutura e ligue o teclado para testar. Se algo não responder como esperado, regravar o firmware costuma resolver (ou fale com a nossa equipe!).

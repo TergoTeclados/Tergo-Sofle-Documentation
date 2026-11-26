@@ -1,63 +1,34 @@
-# Restaurar Configuração de Fábrica - Versão com fio
+# Restaurar Configuração de Fábrica (Versão com fio)
 
-Este guia explica como restaurar seu teclado Tergo Sofle para as configurações de fábrica, removendo todas as customizações que foram feitas através do Vial.
+Este guia mostra como limpar todas as customizações feitas pelo Vial e devolver seu Tergo Sofle (com fio) ao layout padrão de fábrica.
 
-## Para que restaurar a configuração de fábrica?
+## 1. Salve um backup antes (opcional)
 
-Alguns motivos do porquê você pode querer restaurar a configuração de fábrica:
+Se quiser guardar seu layout atual antes de resetar:
+1. Abra o [aplicativo desktop do Vial](https://get.vial.today/download/).
+2. Clique em **File > Save current layout** (ou `Ctrl + S`) e salve o arquivo no seu computador.
 
-- Remover customizações que estão causando problemas
-- Voltar ao layout padrão após experimentar configurações personalizadas
-- Resolver problemas de funcionamento do teclado
-- Preparar o teclado para uma nova configuração do zero
+## 2. Restaure a metade esquerda
 
-## Salvar configurações atuais (opcional)
+Todas as customizações do Vial ficam salvas na placa controladora da **metade esquerda**, então você só precisa fazer o processo nela.
 
-Caso tenha customizações que realizou no Vial e pretende mantê-las como backup, você pode salvá-las no seu computador antes de restaurar.
-
-Para isso, você pode precisar da [versão desktop do aplicativo do Vial](https://get.vial.today/download/) para salvar seu layout atual.
-
-Clique em "File > Save current layout" (ou use o atalho `Ctrl+S`), e o salve em uma pasta no seu computador.
-
-## Restaurar configuração de fábrica
-
-Cada metade do teclado conta com uma placa controladora independente, que pode ser acessada a partir do USB **superior** de cada metade. É a partir dele que restauraremos cada metade para as configurações de fábrica.
-
-:::warning
-Atenção às entradas USB que serão usadas para restaurar a configuração: são as entradas superiores de cada metade do teclado.
-As entradas USBs das laterais servem puramente para a comunicação entre as metades do teclado.
+:::danger Atenção à entrada USB
+Use sempre a entrada **USB superior** da metade esquerda. As entradas laterais servem apenas para conectar uma metade à outra.
 :::
 
-### Restaurar o lado esquerdo
+1. Desconecte o cabo USB superior que liga o teclado ao computador.
+2. **Segure a tecla superior mais à esquerda** (por padrão, `ESC`) e reconecte o cabo ao computador ([veja este vídeo curto](https://www.youtube.com/watch?v=cs2bDVUJNUQ)).
+3. Solte a tecla. Uma pasta do sistema vai abrir, indicando que o teclado entrou em modo de _boot_.
+4. **Pronto: nesse instante o teclado já foi restaurado para as configurações de fábrica.** Você não precisa copiar nenhum arquivo para a pasta.
+5. Desconecte o cabo do computador e conecte novamente para usar o teclado normalmente.
 
-- Inicialmente, desconecte o cabo que conecta o teclado ao computador, que fica conectado à parte superior do teclado.
+![Pasta de modo boot aberta no computador](/img/exemplo_modo_boot.png)
 
-- Mantenha pressionada a tecla superior mais à esquerda (que por padrão é o `ESC`) e conecte novamente o cabo energizado. [Este breve vídeo](https://www.youtube.com/watch?v=cs2bDVUJNUQ) mostra este passo.
+*Nota: você não precisa repetir o processo na metade direita.*
 
-- Ao largar a tecla, uma pasta deve se abrir no seu computador, conforme exemplo mais abaixo, indicando que seu teclado entrou em modo de _boot_.
+## 3. Confirme se voltou ao padrão
 
-- **A partir desse momento seu teclado já foi restaurado para as configurações de fábrica**.
+1. Reconecte o teclado ao computador normalmente.
+2. Abra o Vial e confira se as teclas voltaram ao layout de fábrica.
 
-- Agora, basta desconectar o teclado do seu computador e conectá-lo novamente para que ele volte a funcionar normalmente.
-
-![Exemplo](/img/exemplo_modo_boot.png)
-
-### E o lado direito?
-
-Você não precisa se preocupar em fazer o processo para a metade direita do teclado.
-
-Isso porque as configurações e customizações ficam salvas na placa esquerda.
-
-## Verificar a restauração
-
-Após restaurar ambas as metades:
-
-1. Reconecte o teclado normalmente ao computador
-2. Abra o Vial e verifique se o teclado está funcionando com as configurações padrão
-3. Teste algumas teclas para confirmar que o layout está no padrão de fábrica
-
-## Alternativa: gravar novamente o firmware
-
-Você pode querer gravar novamente o firmware caso seu problema não tenha sido resolvido.
-
-Para isso, siga o [guia de como atualizar o firmware](./COMO_ATUALIZAR_FIRMWARE.md).
+Se o comportamento inesperado continuar mesmo após a restauração, você pode regravar o _firmware_ completo seguindo o [guia de atualização de firmware](./COMO_ATUALIZAR_FIRMWARE.md).

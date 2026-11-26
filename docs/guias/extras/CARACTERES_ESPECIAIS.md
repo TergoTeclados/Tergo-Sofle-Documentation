@@ -1,81 +1,43 @@
-# Como digitar caracteres especiais ou números ordinais no padrão ABNT2
+# Como digitar caracteres especiais e ordinais no padrão ABNT2
 
-Você quer digitar caracteres como ordinais ou outros símbolos? Por exemplo:
+Precisa digitar símbolos como `º`, `ª`, `§`, `¹`, `²` ou `³` no padrão brasileiro **ABNT2**? Este guia mostra como acessá-los no Tergo Sofle e como criar atalhos de um único clique para os que você mais usa.
 
-`º` `ª` `§` `¹` `²` `³`
+## Como funciona no padrão ABNT2
 
-Vamos te ensinar, com foco no caso de teclados ABNT2, que normalmente contêm esses símbolos.
+Nos teclados ABNT2 tradicionais, esses símbolos aparecem desenhados como a terceira função de algumas teclas (em azul na imagem):
 
-## Como funciona em teclados ABNT2
+![Localização dos caracteres especiais em um teclado ABNT2 tradicional](/img/layout-abnt2-teclado-normal.png)
 
-### Essas teclas no ABNT2
+Para digitá-los, existem dois caminhos equivalentes no sistema:
+- Segurar **`Alt Gr`** (que é o **Alt direito**, `RAlt`) + a tecla do símbolo.
+- Ou segurar **`Ctrl + Alt`** + a tecla do símbolo.
 
-Em teclados ABNT2, você encontra essas teclas especiais junto a outras teclas físicas do teclado.
+## Como digitar no Tergo Sofle (ABNT2)
 
-Veja no exemplo abaixo.
+Primeiro, recomendamos configurar a tecla **Alt direito (`RAlt`)** no software do teclado (Vial ou ZMK Studio) em uma posição confortável na metade direita, por exemplo, no canto inferior direito.
 
-![Exemplo](/img/layout-abnt2-teclado-normal.png)
+*(Atenção: não confunda com o **Alt esquerdo**. No padrão ABNT2, apenas o **Alt direito / `RAlt`** aciona esses símbolos.)*
 
-Perceba a localização dessas teclas, marcadas em azul.
+### Números sobrescritos (`¹`, `²`, `³`)
 
-### Como são digitadas
+Segure **`Alt direito`** e pressione `1`, `2` ou `3`.
 
-Para digitá-las, há 2 caminhos:
+### Ordinais e parágrafo (`ª`, `º`, `§`)
 
-- Segurar as teclas `Ctrl`+`Shift` e clicar a tecla que contém o símbolo
-- Ou segurar a tecla `Alt Gr` (que é o Alt direito) e clicar a tecla que contém o símbolo
+Segure **`Alt direito`** + a **tecla da camada de Símbolos**, e pressione:
 
-## Como digitá-las no teclado Tergo Sofle (ABNT2)
+| Símbolo desejado | Tecla física (na camada de Símbolos) | Caractere normal dessa posição |
+|---|---|---|
+| `ª` | `V` | `[` |
+| `º` | `B` | `]` |
+| `§` | `S` | `=` |
 
-Seguiremos a mesma ideia que é para digitar em teclados tradicionais.
+## Dica: criar teclas de 1 clique no software
 
-Levaremos como base o layout original do teclado Tergo Sofle e a localização das teclas nas camadas de símbolos padrões.
+Se você digita `º`, `ª` ou `§` com frequência no dia a dia, não precisa fazer a combinação de três teclas toda vez:
 
-Primeiramente, recomendamos que no software de customização você a tecla **Alt direito** (costuma ser representado como `RAlt` no software) na metade direita do seu teclado, no canto mais inferior à direita, por exemplo, para segurá-la com algum dedo da mão direita.
-
-:::note
-
-Não confunda com o **Alt direito** com o **Alt esquerdo**.
-
-Em teclados ABNT2, é o **Alt direito** que possui essa funcionalidade especial de digitar esses símbolos.
-
-:::
-
-### Para números
-
-Para os números é simples:
-- Segure o **Alt direito**
-- Clique em algum dos números desejados: `1`, `2`, `3`
-
-Como resultado, você obterá `¹`, `²` ou `³`.
-
-### Caracteres especiais `º` `ª` `§`
-
-E então, para digitá-las:
-- Segure o **Alt direito**, que você posicionou no seu teclado
-- Acesse a camada de símbolos, segurando a tecla específica para mudar a camada
-- Clique na tela que contém o símbolo que irá virar o que você deseja:
-  - Para `ª`, clique na tecla física `V` (que normalmente resultaria no símbolo de `[`)
-  - Para `º`, clique na tecla física `B` (que normalmente resultaria no símbolo de `]`)
-  - Para `§`, clique na tecla física `S` (que normalmente resultaria no símbolo de `=`)
-
-:::tip Crie uma tecla dedicada para essas funcionalidades
-
-Usa esses símbolos com frequência e gostaria deles com acesso mais simples?
-
-Experimente customizar o teclado pelo software de customização e escolher teclas dedicadas para essa funcionalidade.
-
-Na tecla de seu interesse, crie uma combinação que já inclua o modificador (tecla RAlt pressionada) e então a tecla do símbolo.
-
-:::
-
-## Sugestão: gerar essas teclas com um só clique
-
-Com as capacidades do teclado, você pode customizá-lo para que com o clique de uma tecla você obtenha o símbolo desejado.
-
-Para isso, sugerimos:
-- Criar uma camada nova ou usar uma existente
-- Criar teclas nessa camada que simulam a ação descrita no tópico anterior
-  - Para `ª`, criar tecla que simula clicar no `Alt Gr` + `[`
-  - Para `º`, criar tecla que simula clicar no `Alt Gr` + `]`
-  - Para `§`, criar tecla que simula clicar no `Alt Gr` + `=`
+1. No software de customização, escolha uma posição em uma camada (ou crie uma nova camada).
+2. Configure a tecla já incluindo o modificador **`RAlt` (Alt Gr)** combinado com o símbolo correspondente:
+   - `ª` → `RAlt + [`
+   - `º` → `RAlt + ]`
+   - `§` → `RAlt + =`

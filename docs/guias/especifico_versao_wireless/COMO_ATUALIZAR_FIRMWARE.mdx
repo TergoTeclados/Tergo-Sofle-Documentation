@@ -1,296 +1,127 @@
 import YouTubeVideo from '@site/src/components/YouTubeVideo';
 
-# Atualizar Firmware - Versão Wireless
+# Atualizar Firmware (Versão sem fio / Wireless)
 
-A Tergo Teclados pretende continuar realizando melhorias no _firmware_ do teclado. Para atualizá-lo é fácil, basta seguir as instruções aqui presentes.
+Atualizar o _firmware_ do Tergo Sofle Wireless permite receber melhorias oficiais, trocar entre os layouts **ABNT2** e **ANSI**, sincronizar um novo receptor ou instalar customizações próprias.
 
-## Onde baixar o firmware
+---
 
-Sempre que houver um lançamento de uma nova versão do firwmare, ela será publicada no [repositório do Firmware](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases) e cada usuário notificado. Atente-se à dica abaixo para baixar o correto.
+## 1. Baixe os arquivos do firmware
 
-Basta clicar em cada arquivo do tipo `.uf2` para baixar cada um.
+Acesse a [página de lançamentos do Firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases) e baixe os arquivos `.uf2` necessários (receptor, metade esquerda e metade direita).
 
-:::tip Qual o arquivo correto para o meu receptor?
-
-Há 2 critérios a ter atenção ao baixar o arquivo para seu receptor, pois há 4 versões diferentes:
-- Linguagem desejada: **ABNT2** ou **ANSI**
-- Versão ta tela utilizada: **displayV1** ou **displayV2**
-
-Baixe o arquivo que o nome equivale ao seu.
+:::tip Qual arquivo baixar para o receptor?
+Existem 4 variações para o receptor, combinando dois critérios:
+- **Layout:** `ABNT2` ou `ANSI`
+- **Versão da tela:** `displayV1` ou `displayV2`
 
 <details>
-<summary>Qual versão da tela é a minha?</summary>
+<summary>Como saber se minha tela é displayV1 ou displayV2?</summary>
 
-Basta verificar quando adquiriu o teclado ou o número do seu pedido.
+Confira a data da compra ou o número do pedido:
+- **Antes de 04/12/2025** (pedidos anteriores ao **7261**): `displayV1`
+- **A partir de 04/12/2025** (pedidos a partir do **7261**): `displayV2`
 
-- Se foi **antes de 04/12/2025** (ou pedido **7261**), você tem o **displayV1**
-- Se foi **depois de 04/12/2025** (ou pedido **7261**), você tem o **displayV2**
-
-Obs.: Ambas versões de telas são fisicamente iguais, mas usam tecnologias diferentes, por isso a diferença. Caso não tenha telas, qualquer uma delas pode ser utilizada. Se gravar a versão errada, não haverá danos no teclado, mas a tela apresentará erros visuais ou não funcionará.
+*Observação: as duas telas são fisicamente iguais, mas usam componentes internos diferentes. Se o seu receptor não tem tela, qualquer uma das duas funciona. Gravar a versão errada não danifica o teclado; apenas faz a tela exibir artefatos ou ficar apagada.*
 
 </details>
 :::
 
-## Colocar firmware no teclado
+---
 
-O processo de gravação do _firmware_ no teclado consiste em:
-- Colocar a parte do teclado que receberá o firmware em modo de gravação
-- Copiar e colar o arquivo especifico do firmware para essa parte na pasta que abrir no computador
-- Repetir o processo conforme necessário para cada parte: receptor, metade esquerda e metade direita
+## 2. Entenda o processo antes de começar {#colocar-firmware-no-teclado}
 
-:::warning Atenção: passos adicionais se estiver atualizando teclado por causa de problema
+Gravar o firmware consiste em três passos simples para cada parte que precisar atualizar (**receptor**, **metade esquerda** e **metade direita**):
+1. Colocar a parte desejada em **modo de gravação** (abre uma pasta chamada `NICENANO` no computador).
+2. Copiar e colar o arquivo `.uf2` correspondente dentro da pasta `NICENANO`.
+3. Aguardar a pasta fechar sozinha (isso significa que o dispositivo reiniciou com o novo firmware).
 
-Antes de gravar o _firmware_ do teclado em sua respectiva parte, pode ser necessário gravar primeiro o firmware de reset.
+![Pasta NICENANO aberta no computador](/img/exemplo_modo_boot_wireless.png)
 
-Se você está atualizando o firmware pois alguma parte do teclado parou de funcionar e não apenas por atualizar funcionalidades, precisa gravar o `reset-firmware` antes de gravar o firmware próprio da parte. 
+**Dois avisos rápidos que evitam sustos:**
+- **Erro de transferência no sistema operacional:** às vezes a pasta `NICENANO` fecha tão rápido após gravar que o Windows/macOS exibe um erro de "falha na transferência". Isso é normal e pode ser ignorado; o firmware geralmente gravou normalmente. Se houver algum problema real, consulte o [guia de solução de gravação do ZMK](https://zmk.dev/docs/troubleshooting/flashing-issues).
+- **A pasta sempre abre "vazia":** ao entrar em modo de gravação novamente, você não verá o `.uf2` anterior dentro dela, pois a placa consome o arquivo na gravação.
+- **Customizações do ZMK Studio:** atualizar o firmware pode apagar alterações feitas pelo ZMK Studio.
 
-Ou seja, o processo vira:
-
-- Colocar em modo de gravação
-- Colocar o firmware de reset
-- Colocar novamente em modo de gravação
-- Colocar firmware da parte do teclado
-- Repetir o processo para cada parte
-
-O `reset-firmware` é responsável por fazer com que o teclado tente parear novamente com as outras partes do teclado. Para isso, todas precisam terem sido resetadas usando esse firmware.
+:::warning Está regravando para resolver um problema ou trocar o receptor?
+Se alguma parte parou de se comunicar ou você trocou o receptor, grave primeiro o arquivo **`reset-firmware`** em **todas as partes** (receptor, esquerda e direita) antes de gravar o firmware definitivo de cada uma. O `reset-firmware` limpa o pareamento antigo para que as três partes voltem a se sincronizar.
 :::
 
-:::note
-Atualizar o _firmware_ pode acabar inesperadamente removendo as customizações que você realizou no teclado pelo ZMK Studio.
+---
 
-Por padrão, para resetar essas customizações isso é feito diretamente no painel do ZMK Studio.
-:::
+## 3. Escolha o método de gravação
 
-## Como gravar o firmware
+Existem dois caminhos para colocar as partes em modo de gravação:
 
-### Sequência de partes a gravar
+- **[Método por atalhos no teclado](#ativar-modo-de-gravação-por-atalhos-no-teclado):** mais prático! Recomendado para atualizações oficiais ou customizações de layout/keymap.
+- **[Método físico (botão / clipe)](#ativar-modo-de-gravação-de-cada-parte-fisicamente):** recomendado quando você **trocou o receptor**, precisa aplicar `reset-firmware` ou quando o teclado não está respondendo aos atalhos.
 
-Comece pelo receptor, e depois vá para as metades.
+---
 
-### Passo a passo
+## Método 1: ativar modo de gravação por atalhos {#ativar-modo-de-gravação-por-atalhos-no-teclado}
 
-1 - Desligue as metades do seu teclado
+### Gravar o receptor
 
-2 - Copie o arquivo que será gravado na parte do teclado
+*(Se você customizou apenas o arquivo `sofle.keymap`, normalmente só precisa atualizar o receptor, pois é ele quem processa a maioria das funções.)*
 
-:::tip
+1. Copie o arquivo `.uf2` do receptor *(se for usar `reset-firmware`, grave-o primeiro e depois repita o passo com o firmware principal)*.
+2. Com o receptor conectado ao computador e o teclado funcionando, pressione **ao mesmo tempo as 4 teclas destacadas abaixo**:
 
-Lembre-se de decidir qual é seu caso com base [no tópico anterior](#colocar-firmware-no-teclado): gravar `reset-firmware` primeiro ou gravar diretamente o firmware dessa parte
+![Atalho de 4 teclas para modo bootloader do receptor](/img/ativar-bootloader-receptor.svg)
 
-:::
+3. Localize a pasta `NICENANO` que vai abrir no computador e cole o arquivo `.uf2` dentro dela.
+4. Aguarde a pasta fechar sozinha e teste se o teclado responde.
 
-3 - Com a parte do teclado a ser gravada conectada no computador, ative o modo de gravação dela.
+### Gravar as metades (quando necessário)
 
-:::tip Dois caminhos para colocar em modo de gravação
+Comece sempre pela **metade esquerda** (facilita diagnósticos) e depois repita na **metade direita**:
 
-Existem **2 caminhos** para atualizar o firmware do seu teclado. Veja o que encaixa no seu caso:
+1. Copie o arquivo `.uf2` correspondente à metade que vai gravar.
+2. Com o teclado ligado, conecte um cabo USB-C do computador à entrada superior dessa metade.
+3. Segure a tecla da **camada de ajustes** (em vermelho abaixo) e pressione **`Boot Left`** (canto inferior esquerdo) ou **`Boot Right`** (canto inferior direito):
 
-- [**Método por atalhos no teclado**](#ativar-modo-de-gravação-por-atalhos-no-teclado): indicado para quem está customizando funcionalidades básicas do teclado, como camadas, funcionalidade do knob, macros, combos e outras funções similares, ou está apenas atualizando o firmware para uma **nova versão oficial fornecida pela Tergo Teclados**.
-- [**Método físico**](#ativar-modo-de-gravação-de-cada-parte-fisicamente): recomendado para quem precisa **regravar todas as partes do teclado** (receptor, metade esquerda e metade direita), pois **trocou o receptor** por um novo ou está tentando **resolver algum problema** (por exemplo, o teclado parou de responder após uma gravação).
+![Teclas Boot Left e Boot Right na camada de ajustes](/img/camada-ajustes-wireless.svg)
 
-:::
+4. Cole o arquivo `.uf2` na pasta `NICENANO` que abrir e aguarde ela fechar automaticamente.
 
-4 - Uma pasta chamada `NICENANO` se abrirá no seu sistema operacional. Caso não abra automaticamente na sua tela, você pode procurar no menu de dispositivos:
+*Dica: se você removeu ou moveu o atalho `Bootloader` da camada de ajustes, pode recolocá-lo temporariamente pelo ZMK Studio.*
 
-![Exemplo](/img/exemplo_modo_boot_wireless.png)
+---
 
-5 - Cole o arquivo copiado na pasta que abriu.
+## Método 2: ativar modo de gravação fisicamente {#ativar-modo-de-gravação-de-cada-parte-fisicamente}
 
-Após isso, a pasta sumirá automaticamente e seu dispositivo estará utilizando a nova versão do _firmware_.
+### Vídeo demonstrativo
 
-:::tip
+Este vídeo mostra o processo completo gravando todas as partes fisicamente. Em alguns detalhes o texto abaixo está mais atualizado, então use ambos juntos:
 
-Pode ser que ao colocar o arquivo na pasta ela suma antes mesmo do sistema avisar que o arquivo foi transferido com sucesso, e assim aparecer na sua tela um erro de falha na transferência.
-
-Isso é algo comum e que pode ser ignorado. Normalmente, o firmware foi gravado com sucesso e o que acontece é apenas uma falha de comunicação entre o sistema operacional e a placa do seu teclado, que fecha com o novo firwmare antes de avisar seu computador.
-
-Se tiver algum outro problema tente [ver a documentação oficial do ZMK](https://zmk.dev/docs/troubleshooting/flashing-issues) ou nos notifique.
-:::
-
-:::note
-Sempre que você colocar o teclado em modo de gravação e abrir a pasta NICENANO, você não verá nela o arquivo do firmware que você colocou nela.
-
-Isso é normal, pois o seu teclado "consome" o arquivo do firmware.
-:::
-
-6 - Conforme necessário, faça os mesmos passos para cada parte do teclado: receptor, metade esquerda e metade direita.
-
-:::warning
-
-Caso o teclado pare de responder a comandos após atualização, recomenda-se desligar e ligar todas as partes do teclado novamente.
-
-Desconecte e conecte novamente o receptor ao seu computador. Caso o teclado ainda não responda, desligue e ligue novamente as metades do teclado.
-
-Caso ainda assim, após tentar reiniciar todas as partes, o teclado não responda, repita todo o processo.
-:::
-
-## Ativar modo de gravação de cada parte fisicamente
-
-### Vídeo sobre o processo
-
-Fizemos um vídeo que resume parte do passo a passo abaixo que pode ajudar você.
-
-Ele explica um dos processos de gravação, que grava completamente todas as partes do teclado.
-
-Entretanto, dependendo do seu objetivo, o processo pode ser mais simples que isso. Porém, o descrito no vídeo funcionará para todos.
-
-Assim, recomendamos a leitura desse guia conforme necessário por possuir maior nível de detalhamento e ser mais atualizado.
-
-Vídeo abaixo:
-
-:::tip O vídeo pode estar um pouco desatualizado
-
-Fique atento também aos textos deste guia que são mais atualizados.
-
-:::
-
-<YouTubeVideo 
-  videoId="1R6661NIb30" 
+<YouTubeVideo
+  videoId="1R6661NIb30"
   title="Tutorial de Atualização de Firmware - Versão Wireless"
   embed={true}
 />
 
-### Ativar modo de gravação das partes do teclado
+### Passo a passo físico
 
-**Para o receptor**
+Antes de começar, **desligue as duas metades** e grave na ordem: **receptor → metade esquerda → metade direita**.
 
-Ao olhar para o seu receptor, você notará que ele possui um pequeno buraco na parte debaixo.
+**1. No receptor**
+1. Conecte o receptor ao computador por cabo USB.
+2. Localize o pequeno furo na parte de baixo do receptor.
+3. Usando o clipe metálico enviado com o teclado (ou uma pinça fina), encoste **2 vezes rapidamente** no contato metálico (geralmente dourado) dentro do furo.
+4. Quando a pasta `NICENANO` abrir, cole o `reset-firmware` (se necessário), entre no modo de gravação novamente e cole o firmware do receptor.
 
-- Pegue um objeto metálico fino que possa ser inserido no buraco, como um _clipe_, uma pinça metálica, ou um pininho metálico
+**2. Nas metades (esquerda e depois direita)**
+1. Com a chave Philips que acompanha o teclado, solte o parafuso da tampa superior mais próximo das teclas e gire a tampa para o lado para expor a placa.
+2. Conecte a metade ao computador via cabo USB-C.
+3. Localize o pequeno botão abaixo da chave liga/desliga e pressione-o **2 vezes rapidamente** (a ponta plástica traseira da chave facilita bastante).
+4. Quando a pasta `NICENANO` abrir, cole o `reset-firmware` (se necessário), repita o duplo clique e cole o firmware da respectiva metade.
 
-:::tip
-Nós enviamos um _clipe_ com o teclado.
-:::
+*Dica: às vezes 1 único toque curto ou longo já ativa o modo `NICENANO`. Aguarde 1 a 2 segundos após tocar; é normal precisar tentar mais de uma vez.*
 
-- Com o receptor conectado ao computador por cabo, toque brevemente 2 vezes na parte metálica vista nesse furo (normalmente dourada) com o objeto metálico
+---
 
-:::note
+## O teclado não responde após gravar?
 
-Às vezes 1 único toque, curto ou longo, basta para entrar em modo de gravação.
-
-Espere um breve intervalo para ver se a pasta abrirá.
-
-É normal que você não consiga de primeira, então tente novamente.
-:::
-
-Caso você tenha feito isso com sucesso, deverá abrir a pasta de gravação do seu dispositivo no seu sistema operacional.
-
-Grave o firwmare de reset, e então o firmware da partes específica do teclado.
-
-**Para as metades do teclado**
-
-Você precisará de acesso ao botão que está na placa eletrônica do seu teclado.
-
-Para isso, você deverá abrir o protetor da placa controladora, que é a peça da parte de cima do teclado presa por 2 parafusos.
-
-:::tip
-Use a chave philips que acompanha seu teclado para abrir os parafusos.
-
-Remover apenas o parafuso que fica mais perto das teclas já te permite mover o protetor para o lado e ter acesso ao botão.
-:::
-
-Assim, você encontrará um pequeno botão abaixo da chave de ligar/desligar.
-
-Então, com a metade do teclado conectada ao seu computador por meio de cabo, pressione 2 vezes rapidamente o botão para o dispositivo entrar no modo de gravação.
-
-Grave o firwmare de reset, e então o firmware da parte específica do teclado.
-
-:::tip
-
-Use a parte de trás da chave (parte plástica) para pressionar o botão com facilidade.
-:::
-
-:::note
-
-Às vezes 1 único clique, curto ou longo, basta para entrar em modo de gravação.
-
-Espere um breve intervalo para ver se a pasta abrirá.
-
-É normal que você não consiga de primeira, então tente novamente.
-:::
-
-### Ativar modo de gravação por atalhos no teclado
-
-#### Gravar o firmware no receptor
-
-Muitas vezes customizações ou atualizações requerem apenas atualizar o firmware do receptor.
-
-Esse método de mostra como fazer isso por meio de atalhos no teclado.
-
-O processo é o seguinte:
-
-1 - Copie o arquivo que será gravado no receptor
-
-:::note
-
-Se for necessário aplicar o firmware de reset, ele será gravado primeiro, e depois o processo repetido com o firmware correto.
-:::
-
-2 - Com o receptor do teclado conectado ao seu computador e o teclado em pleno funcionamento, coloque o receptor em modo de gravação clicando ao mesmo tempo as 4 teclas abaixo no seu teclado:
-
-![Exemplo](/img/ativar-bootloader-receptor.svg)
-
-3 - Uma pasta chamada `NICENANO` se abrirá no seu sistema operacional. Caso não abra automaticamente na sua tela, você pode procurar no menu de dispositivos:
-
-![Exemplo](/img/exemplo_modo_boot_wireless.png)
-
-4 - Cole o arquivo copiado na pasta que abriu
-
-Após isso, a pasta sumirá automaticamente e seu dispositivo estará utilizando a nova versão do _firmware_.
-
-5 - Teste se o teclado funciona
-
-:::warning
-
-Caso o teclado pare de responder a comandos após atualização, recomenda-se desligar e ligar todas as partes do teclado novamente.
-
-Desconecte e conecte novamente o receptor ao seu computador. Caso o teclado ainda não responda, desligue e ligue novamente as metades do teclado.
-
-Caso ainda assim, após tentar reiniciar todas as partes, o teclado não responda, você provavelmente terá que aplicar o firmware de reset e gravar o firmware pelo método mais abaixo nesse guia: [como ativar o modo de gravação fisicamente](#ativar-modo-de-gravação-de-cada-parte-fisicamente).
-:::
-
-#### Gravar as metades do teclado
-
-:::note
-
-Caso você esteja realizando customizações no código-fonte do teclado por conta própria que alterem apenas o arquivo `sofle.keymap`, você geralmente só irá precisar atualizar o _firmware_ do receptor, pois é ele que gere a maioria das funcionalidades.
-:::
-
-Agora, para cada metade do teclado, você gravará a versão mais recente do _firmware_.
-
-Repita os passos abaixo para cada metade:
-
-5 - Copie o arquivo do _firmware_ corresponde à metade do teclado que será atualizada (esquerda e então direita)
-
-:::warning
-
-Grave primeiro a metade esquerda, pois facilita possíveis resoluções de problemas.
-:::
-
-6 - Com o teclado em funcionamento, conecte um cabo USB extra do seu computador à metade do teclado que será atualizada
-
-7 - Coloque a metade do teclado em modo de gravação. Para isso, segure a tecla de acesso a camada de ajustes (marcada em vermelho na imagem abaixo) e pressione a tecla que ativa o modo de gravação da metade desejada: `Boot Left` caso você vá gravar a metade esquerda do teclado ou `Boot Right` caso seja a direita.
-
-Ambas teclas estão localizadas respectivamente no canto inferior esquerdo e canto inferior direito, conforme imagem abaixo:
-
-![Exemplo](/img/camada-ajustes-wireless.svg)
-
-8 - Repita os passos (3) e (4), que é localizar a pasta que abriu e colar o arquivo do _firmware_ nela.
-
-Repita para as metades do teclado.
-
-:::tip
-
-Caso você tenha alterado a camada de ajustes e/ou a localização da tecla `Bootloader` (que é a tecla que ativa o modo de gravação), você pode acessar o software ZMK Studio e alocar a tecla `Bootloader` temporariamente na metade do teclado que você pretende colocar no modo de gravação.
-:::
-
-## Solução de problemas - teclado não responde após gravação
-
-Caso seu teclado tenha parado de responder após atualizar alguma parte e você já tentou reiniciar individualmente cada parte, é provável que tenha acontecido algum dos itens abaixo:
-
-- A atualização aplicada é disruptiva e ela requer a gravação prévia do _firmware_ de _reset_ ou ativação do modo de gravação fisicamente
-- Você gravou o firmware de _reset_ na parte do teclado que parou de funcionar e ainda não gravou o firmware da parte após isso
-- Você usou uma versão customizada por você do _firmware_ que contém algum erro
-
-Para solucionar o problema, refaça o processo de gravação do firwmare fisicamente.
-
+1. Desconecte e reconecte o receptor no computador.
+2. Desligue e ligue novamente as duas metades do teclado.
+3. Se continuar sem responder, verifique se você gravou o `reset-firmware` sem gravar o firmware definitivo depois, se houve algum erro no firmware customizado, ou se a atualização exigia `reset-firmware` em todas as três partes. Em qualquer desses casos, refaça o processo completo pelo **[Método físico](#ativar-modo-de-gravação-de-cada-parte-fisicamente)**.

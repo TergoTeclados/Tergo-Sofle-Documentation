@@ -1,59 +1,32 @@
 # Teclas customizadas (keycaps)
 
-Esse guia visa falar sobre teclas (keycaps) customizadas para o Tergo Sofle.
+Quer encomendar keycaps com os símbolos exatos do seu layout (incluindo legendas secundárias para as camadas)? Veja o exemplo feito por um cliente da Tergo:
 
-A imagem abaixo é o teclado de um cliente que fez isso.
+![Tergo Sofle com keycaps customizadas](/img/keycaps_custom.jpeg)
 
-Nesse guia falaremos sobre pontos positivos e negativos e como você pode ter as suas próprias teclas customizadas.
+## Vale a pena? Prós e contras
 
-![Exemplo](/img/keycaps_custom.jpeg)
+**Vantagens**
+- Visual único e legenda exata de cada tecla (inclusive símbolos secundários das camadas).
+- Pode ajudar quem ainda prefere dar uma olhada rápida nas teclas no começo.
 
-## O que é possível de fazer com teclas customizadas
+**Desvantagens**
+- **Custo elevado:** cerca de ~R$ 750,00 (US$ 69 + ~70% de impostos de importação).
+- **Se você mudar o layout depois**, o desenho gravado na tecla deixa de bater com a função.
+- **Prazo mais longo** de entrega por passar pela alfândega.
+- Pode reforçar o hábito de olhar para o teclado ao digitar (o ideal é desenvolver memória muscular).
 
-- Ter teclas customizadas com o símbolo e tamanho do seu interesse;
-- Texto secundário nas teclas (veja a imagem).
+## Como encomendar na FK Caps
 
-## Vantagens
+A Tergo Teclados não fabrica keycaps customizadas, mas indicamos o site **FK Caps**, onde você pode editar cada tecla individualmente e mandar entregar no seu endereço (ou direto no nosso endereço para já montarmos seu teclado com elas).
 
-- Indicação visual de cada tecla, inclusive símbolos para teclas secundárias, como as da camada de símbolos.
-- Visual único.
+Um cliente compartilhou conosco um **layout semipronto do Tergo Sofle** para servir de ponto de partida (muito obrigado pela contribuição!):
 
-Isso pode te ajudar a se guiar principalmente nos primeiros dias com o teclado, caso prefira olhar para o teclado enquanto digita, o que não é recomendado.
+- **[Abrir layout semipronto na FK Caps](https://fkcaps.com/custom/ABC8H5)**
 
-## Desvantagens
+![Prévia do configurador FK Caps](/img/fkcustom.png)
 
-- Se você customizar o que alguma tecla faz o texto pode parar de fazer sentido;
-- Custo muito alto: **cerca de ~R$750,00 ($69 + ~70% de impostos)**;
-- Pode estimular o mau hábito de olhar para o teclado enquanto digita;
-- Tempo de entrega possivelmente longo (precisa passar pela alfândega e pagar impostos).
-
-## Como encomendar suas teclas customizadas
-
-A Tergo Teclados não fabrica teclas customizadas.
-
-Entretanto, indicamos um site para os clientes adquirirem suas próprias diretamente.
-
-Você pode adquirir para nosso endereço para montarmos seu teclado com elas ou mandar para seu próprio endereço para você mesmo encaixá-las.
-
-### Layout customizado semipronto do Tergo Sofle
-
-No site **FK Caps** você pode adquirir teclas customizadas e editar cada tecla.
-
-Nosso cliente compartilhou conosco a configuração que fez para suas teclas (muito obrigado por contribuir para a comunidade!).
-
-Você pode usar ela como um inicio e customizar de acordo com seu gosto, ou adquirir elas diretamente.
-
-[Clique aqui](https://fkcaps.com/custom/ABC8H5) para visitar o layout customizado.
-
-:::warning
-Revise o layout para ver se todas as teclas estão de acordo com o esperado e customize conforme necessário.
-O layout de teclas no site FK Caps não é mantido pela Tergo Teclados.
+:::warning Antes de finalizar a compra
+- **Revise cada tecla:** o layout na FK Caps não é mantido pela Tergo; confira e edite tudo conforme o seu padrão antes de comprar.
+- **Impostos de importação:** o valor no site não inclui impostos brasileiros. Acompanhe o rastreio (por exemplo, pelo app dos Correios) para pagar a taxa alfandegária assim que a encomenda chegar ao Brasil.
 :::
-
-:::warning
-Ao comprar, o valor no site não incluirá impostos.
-Quando chegar no Brasil, será retido na alfândega e cobrados impostos para liberação.
-Recomendo acompanhar o código de rastreio ou até baixar o aplicativo do Correios para monitorar sua encomenda e pagar os impostos assim que notificado.
-:::
-
-![Exemplo](/img/fkcustom.png)

@@ -1,29 +1,17 @@
-### Testar mal contato da placa controladora
+### Testar mau contato da placa controladora
 
-Primeiramente:
-- Abra a tampa da metade do teclado suspeita de problema
-- Levante a tela OLED conforme imagem abaixo para ter mais acesso à placa controladora
+1. Abra a tampa superior (*cover*) da metade suspeita.
+2. Se houver tela OLED, levante-a cuidadosamente como na imagem abaixo para acessar a placa controladora:
 
-![Exemplo](/img/oled-levantado.jpg)
+![Tela OLED levantada para acessar a placa controladora](/img/oled-levantado.jpg)
 
-- Ligue o cabo USB à metade do teclado que será testada
-- Faça pressão com o dedo a placa controladora
-- Veja se alguma tecla responde ou se o teclado liga
+3. Conecte o cabo USB do computador nessa metade para energizá-la.
+4. Pressione levemente a placa controladora com o dedo e veja se o teclado liga ou se as teclas voltam a responder. *(A foto abaixo mostra o ponto de pressão sem o cabo para ficar mais clara, mas faça o teste com o cabo conectado.)*
 
-:::tip
+![Ponto onde pressionar a placa controladora para testar mau contato](/img/apertando-placa.jpg)
 
-A foto abaixo não está com o cabo USB que liga ao computador conectado, mas deve ser conectado para energizar e ver se o teclado liga.
+#### Como ajustar o encaixe
 
-:::
+Se a pressão fez o teclado voltar a responder, tente assentar melhor a placa nos conectores: pressione-a com firmeza uniforme ou use a chave Philips do kit para levantá-la levemente por baixo (pelos furos ao lado do USB, sem forçar) e reencaixar:
 
-![Exemplo](/img/apertando-placa.jpg)
-
-#### Provável solução
-
-Agora, experimente levantar um pouco ou empurrar a placa controladora:
-
-- Use a chave philips que acompanha o kit de manutenção e empurre a placa controladora para cima, empurrando por um dos buracos próximos à borda da placa controladora
-
-Veja a imagem abaixo:
-
-![Exemplo](/img/trocando-placa-2.jpg)
+![Ajustando o encaixe da placa com a chave Philips](/img/trocando-placa-2.jpg)

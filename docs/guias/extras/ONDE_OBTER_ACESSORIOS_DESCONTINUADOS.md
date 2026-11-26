@@ -1,58 +1,45 @@
 # Onde obter acessórios descontinuados
 
-A Tergo Teclados se preocupa com a longevidade dos seus produtos e o suporte contínuo aos clientes. Por isso, disponibilizamos links para itens descontinuados, garantindo que quem já adquiriu nossos teclados ainda possa acessar peças e informações essenciais para manutenção e uso prolongado.
+Prezamos pela longevidade dos nossos teclados e pelo suporte contínuo a quem comprou versões anteriores. Abaixo estão links de referência para acessórios que já oferecemos no passado.
 
 ## Cabos magnéticos
 
-Os cabos magnéticos são super úteis, pois facilitam a conexão e desconexão de cabos de forma que evitam forçar os conectores USB das placas controladoras dos teclados.
+Cabos magnéticos facilitam conectar e desconectar o teclado sem forçar as entradas USB das placas controladoras. Pausamos a venda na loja após um relato de mau contato em cabos fornecidos por terceiros, até encontrarmos uma opção com o padrão de qualidade que buscamos.
 
-Entretanto, por agora, decidimos parar de oferecê-los, devido a um relato que recebemos de mal contato causado por este cabo que é fornecido por terceiros.
-
-Assim, até garantirmos conseguir oferecer o produto com máxima qualidade, não estaremos oferecendo eles em nossa loja.
-
-Mostraremos a você onde obtê-lo.
-
-:::warning
-Há 3 modelos diferentes de cabos que oferecemos. Tenha atenção e identifique qual é o seu.
+:::warning Atenção ao modelo do seu cabo
+Oferecemos **3 modelos diferentes** ao longo do tempo, e as pontas magnéticas nem sempre são compatíveis entre si. Identifique qual é o seu pelas fotos abaixo antes de comprar.
 :::
 
-### Opção 1
+### Modelo 1 (3 anéis metálicos)
 
-![Exemplo](/img/exemplo-cabo-magnetico-1.png)
+![Cabo magnético modelo 1](/img/exemplo-cabo-magnetico-1.png)
 
-Esse cabo foi o primeiro oferecido.
+Primeiro modelo oferecido: lado do computador apenas em **USB-A** e ponta magnética com **3 anéis metálicos**:
 
-Tem o lado que conecta ao computador apenas na opção USB A e **o lado da conexão magnética possui 3 anéis metálicos**, conforme exemplo abaixo
+![Detalhe dos 3 anéis metálicos](/img/exemplo-cabo-magnetico-1-1.png)
 
-![Exemplo](/img/exemplo-cabo-magnetico-1-1.png)
+- [Link de referência no AliExpress](https://pt.aliexpress.com/item/1005005325764969.html?spm=a2g0o.order_list.order_list_main.66.27ebcaa4cosEmh&gatewayAdapt=glo2bra)
 
-Você pode encontrá-lo no Aliexpress. [Clique aqui](https://pt.aliexpress.com/item/1005005325764969.html?spm=a2g0o.order_list.order_list_main.66.27ebcaa4cosEmh&gatewayAdapt=glo2bra) para um link exemplo.
+### Modelo 2 (conector magnético fixo)
 
-### Opção 2
+![Cabo magnético modelo 2](/img/exemplo-cabo-magnetico-2.png)
 
-![Exemplo](/img/exemplo-cabo-magnetico-2.png)
-<!-- ![alt text](image.png) -->
+Possui adaptador para USB-A e ponta magnética fixa.
 
-Possui adaptador para USB A e o lado magnético é fixo.
+- [Link de referência no AliExpress](https://pt.aliexpress.com/item/1005004063794606.html?spm=a2g0o.order_list.order_list_main.51.27ebcaa4cosEmh&gatewayAdapt=glo2bra)
 
-Você pode encontrá-lo no Aliexpress. [Clique aqui](https://pt.aliexpress.com/item/1005004063794606.html?spm=a2g0o.order_list.order_list_main.51.27ebcaa4cosEmh&gatewayAdapt=glo2bra) para um link exemplo.
+### Modelo 3 (conector articulado com mais anéis)
 
-### Opção 3
+![Cabo magnético modelo 3](/img/exemplo-cabo-magnetico-3.png)
 
-![Exemplo](/img/exemplo-cabo-magnetico-3.png)
+Possui adaptador para USB-A e maior mobilidade na ponta magnética. **Atenção:** tem mais anéis que o Modelo 1 e não é retrocompatível com ele.
 
-Possui adaptador para USB A e o lado magnético possui maior mobilidade. Une o melhor das duas opções anteriores.
+- [Link de referência no AliExpress](https://pt.aliexpress.com/item/1005005854668026.html?spm=a2g0o.order_list.order_list_main.21.27ebcaa4cosEmh&gatewayAdapt=glo2bra)
 
-**Tenha atenção que o conector magnético possui mais anéis do que a opção 1, não sendo retrocompatível**
+---
 
-Você pode encontrá-lo no Aliexpress. [Clique aqui](https://pt.aliexpress.com/item/1005005854668026.html?spm=a2g0o.order_list.order_list_main.21.27ebcaa4cosEmh&gatewayAdapt=glo2bra) para um link exemplo.
+## Inclinador antigo (colado)
 
-## Inclinador antigo
+Modelo anterior colado na base do teclado, com abertura ajustável em 3 níveis:
 
-O inclinador anteriormente utilizado no teclado era colado na estrutura.
-
-Podia ser aberto e regulado em 3 níveis diferentes.
-
-Deixamos de utilizar este modelo dado diversos fatores.
-
-[Clique aqui](https://pt.aliexpress.com/item/1005007172664849.html?spm=a2g0o.order_list.order_list_main.9.4be3caa42jp8iq&gatewayAdapt=glo2bra) para ter um link para eles.
+- [Link de referência no AliExpress](https://pt.aliexpress.com/item/1005007172664849.html?spm=a2g0o.order_list.order_list_main.9.4be3caa42jp8iq&gatewayAdapt=glo2bra)

@@ -1,27 +1,16 @@
-# USB da placa controladora com mal contato
+# USB da placa controladora com mau contato
 
-## Causas
+Se a conexão USB da placa controladora está falhando ou desconectando quando você mexe no cabo, verifique primeiro as causas mais simples:
 
-- Dano no USB
-- Problemas com o cabo sendo usado
-- Sujeira no USB
+## 1. Diagnóstico rápido
 
-## Como diagnosticar
+- **Inspecione a entrada USB:** veja se há sinais visíveis de dano ou folga.
+- **Teste outro cabo USB:** cabos desgastados são a causa mais frequente de mau contato.
+- **Limpe o conector:** com o teclado desligado, remova poeira ou fiapos acumulados dentro da entrada USB usando a vassourinha ou cuidadosamente com uma pinça.
 
-- Veja se há danos visíveis no USB
-- Experimente um cabo diferente
-- Experimente limpar a entrada do USB, com a vassourinha por exemplo ou puxando sujeita com uma pinça
+## 2. Se o defeito for na placa controladora
 
-## Possíveis soluções
+Se outro cabo não resolveu e a entrada está limpa:
 
-Caso não seja nenhum dos problemas anteriores e sim a placa, sugerimos as seguintes soluções:
-
-### Trocar placas controladoras entre si
-
-Como apenas uma das placas é a principal que é conectada ao computador, pode ser que trocar as placas entre si já solucione o seu problema.
-
-Nesse caso, siga [esse guia](../../manutencao/TROCAR_PLACA_CONTROLADORA.mdx) de forma que você troque as placas controladoras entre si ao invés de adquirir uma nova.
-
-### Trocar placa controladora por nova
-
-Siga [esse guia](../../manutencao/TROCAR_PLACA_CONTROLADORA.mdx) para saber como adquirir uma e trocar.
+- **Versão com fio (trocar as placas de lado):** como apenas a placa esquerda se conecta ao computador, trocar as duas placas controladoras entre si (passando a da direita para a esquerda) pode resolver sem precisar comprar peça nova. Siga o guia [Trocar placa controladora](../../manutencao/TROCAR_PLACA_CONTROLADORA.mdx).
+- **Substituir por uma placa nova:** você também pode adquirir uma placa controladora de reposição e seguir o mesmo guia [Trocar placa controladora](../../manutencao/TROCAR_PLACA_CONTROLADORA.mdx) (ou enviar o teclado para fazermos a troca).

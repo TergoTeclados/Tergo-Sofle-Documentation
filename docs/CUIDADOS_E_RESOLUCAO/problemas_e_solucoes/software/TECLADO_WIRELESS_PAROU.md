@@ -1,25 +1,18 @@
-# Teclado Wireless estava funcionando normalmente mas alguma parte parou
+# Teclado Wireless estava funcionando e parou
 
-Como solução inicial geral, tente desligar todas as partes do teclado e ligar novamente (metades e receptor).
+Na maioria das vezes, **desligar e ligar todas as partes** (as duas metades e desconectar/reconectar o receptor USB) já resolve imediatamente. Se não resolver, verifique os três motivos mais comuns abaixo:
 
-## Outras causas e soluções
+## 1. Modo de descanso automático
+Após 15 minutos sem uso, o teclado entra em sono profundo para economizar bateria.
+- **Solução:** pressione qualquer tecla e aguarde um instante para ele acordar.
 
-### Modo de descanso
+## 2. Bateria fraca
+Se uma das metades desconecta com frequência ou para de responder antes da outra, pode estar sem carga.
+- **Solução:** conecte a metade no cabo USB com a **chave lateral ligada** e aguarde a luz azul apagar (carga completa em cerca de 1 hora).
 
-Após 15 minutos parado, ele entra em modo de descanso.
+## 3. Teclado alternou para Bluetooth sem você perceber
+Se você pareou o teclado com algum celular ou notebook, pode ter acionado o atalho de troca para Bluetooth por acidente.
+- **Como verificar:** se o receptor tiver tela, olhe no canto superior esquerdo se o traço de seleção está sobre o ícone do **Bluetooth** em vez do ícone do **PC**.
+- **Solução:** na camada de ajustes, pressione `D` (`PC<->BT`) para voltar ao receptor USB, ou consulte [Como conectar múltiplos dispositivos](../../../guias/especifico_versao_wireless/COMO_CONECTAR_MULTIPLOS_DISPOSITIVOS.md) para resetar os perfis Bluetooth.
 
-Solução: Pressione qualquer tecla para voltar ao normal.
-
-### Bateria baixa
-
-Uma metade do teclado estar desconectando com certa frequência pode indicar bateria baixa.
-
-Recarregue-a.
-
-### Teclado conectou-se a um dispositivo bluetooth e você não percebeu
-
-Se está tentando digitar no teclado para enviar texto ao computador e você tem algum dispositivo bluetooth por perto, pode ser que o teclado tenha tentado se conectar a ele, dado você clicar em algo por acidente ou não.
-
-Se você tiver tela no receptor, tente ver no canto superior esquerdo qual opção está selecionada para enviar os inputs: dispositivo no qual o receptor está conectado ou dispositivo bluetooth conectado.
-
-Solução: tente primeiro reiniciar todas as partes. Se não funcionar, consulte o [guia de como conectar múltiplos dispositivos](../../../guias/especifico_versao_wireless/COMO_CONECTAR_MULTIPLOS_DISPOSITIVOS.md) para ver como resetar as configurações de bluetooth do teclado.
+*Se ainda assim uma parte não voltar a responder, consulte [Teclado não liga](../hardware/TECLADO_NAO_LIGA.mdx) ou regrave o firmware pelo [guia de atualização (Wireless)](../../../guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).*

@@ -1,58 +1,18 @@
 # Tampa superior do teclado solta
 
-A tampa (ou tampo) superior do seu teclado está solta ou com folga?
+A tampa superior (*cover*) do seu teclado está com folga ou se mexendo? [Veja um exemplo rápido neste vídeo](https://youtube.com/shorts/haTmtxk9azo).
 
-:::tip Vídeo
-Veja um exemplo do problema neste [vídeo](https://youtube.com/shorts/haTmtxk9azo).
+## Por que isso acontece
+
+A tampa superior é apoiada em 2 pilares presos por parafusos na parte interna da estrutura. Com o tempo ou vibrações durante o transporte, esses parafusos internos podem afrouxar levemente.
+
+## Como resolver
+
+:::warning Desligue antes de abrir
+Desconecte o cabo USB (versão com fio) ou desligue as chaves laterais (versão sem fio) antes de abrir o teclado.
 :::
 
-## Causas
-
-A tampa superior do teclado é sustentada por pilares que são fixados com parafusos na parte interna da estrutura. As principais causas para a tampa ficar solta são:
-
-- **Parafusos afrouxados** - Os parafusos que fixam os pilares podem ter se soltado com o tempo ou uso
-- **Vibração durante transporte** - Movimentos e impactos podem causar o afrouxamento dos parafusos
-
-## Como diagnosticar
-
-Antes de abrir o teclado, verifique:
-
-- A tampa apresenta movimento ou folga quando você pressiona levemente?
-- A tampa está visivelmente desalinhada ou solta?
-
-Se a resposta for sim para qualquer uma dessas perguntas, provavelmente os parafusos dos pilares precisam ser apertados.
-
-## Solução
-
-Para resolver o problema, você precisará abrir o teclado e apertar os parafusos que fixam os pilares da tampa. Siga os passos abaixo:
-
-:::warning Atenção
-Certifique-se de desligar completamente o teclado antes de iniciar qualquer procedimento de manutenção.
-:::
-
-1. **Desligue o teclado completamente**
-   - Desconecte o cabo USB (versão Padrão)
-   - Desligue as chaves de energia (versão Wireless)
-
-2. **Desconecte as metades** (apenas versão Padrão)
-   - Desconecte o cabo USB que conecta as duas metades do teclado
-
-3. **Abra a estrutura do teclado**
-   - Vire o teclado de cabeça para baixo
-   - Remova os **5 parafusos** localizados na parte inferior do teclado
-   - Remova cuidadosamente a parte inferior para expor o interior
-
-4. **Localize os parafusos dos pilares**
-   - Identifique os **2 parafusos internos** que fixam os pilares que sustentam a tampa superior
-   - Esses parafusos estão localizados na estrutura interna, próximos aos pilares
-
-5. **Aperte os parafusos**
-   - Use uma chave philips (o teclado acompanha uma)
-   - Aperte os parafusos com cuidado, sem forçar excessivamente para não danificar as roscas
-   - Verifique se ambos os parafusos estão bem apertados
-
-6. **Teste e feche o teclado**
-   - Antes de fechar, verifique se a tampa está firme pressionando levemente
-   - Se estiver resolvido, monte novamente a parte inferior
-   - Reinstale os 5 parafusos da parte inferior
-   - Reconecte as metades (versão Padrão) e ligue o teclado
+1. **Desconecte o cabo entre as metades** *(apenas versão com fio)*.
+2. **Abra a parte inferior:** vire a metade de cabeça para baixo, remova os **5 parafusos** da base (*bottom plate*) com a chave Philips que acompanha o teclado e retire a placa inferior com cuidado.
+3. **Aperte os 2 parafusos dos pilares:** localize os 2 parafusos internos que seguram os pilares da tampa superior e aperte-os com firmeza suave (sem forçar demais para não espanar a rosca).
+4. **Confira e feche:** pressione levemente a tampa por cima para confirmar que ficou firme, recoloque a base inferior com os 5 parafusos e ligue o teclado novamente.

@@ -2,40 +2,27 @@ import TestarMalContatoPlaca from '../../../_shared/testar_mal_contato_placa.md'
 
 # Teclas com problema
 
-Alguma tecla ou teclas não funcionam? Descubra como diagnosticar e a solução
+Alguma tecla parou de responder ou uma linha/coluna inteira falhou? Escolha qual é o seu caso abaixo:
 
-## Qual é o seu caso?
+- [Uma tecla individual não funciona](#uma-tecla-individual-apresenta-problema-ou-não-funciona)
+- [Uma linha ou coluna inteira de teclas não funciona](#linha-ou-coluna-de-teclas-não-funciona)
 
-Os mais comuns são:
+---
 
-- [Uma tecla individual apresenta problema ou não funciona](#uma-tecla-individual-apresenta-problema-ou-não-funciona)
-- [Linha ou coluna de teclas não funciona](#linha-ou-coluna-de-teclas-não-funciona)
+## Uma tecla individual apresenta problema ou não funciona {#uma-tecla-individual-apresenta-problema-ou-não-funciona}
 
-## Uma tecla individual apresenta problema ou não funciona
+As causas mais comuns são um switch mecânico mal encaixado (pino torto) ou desgastado, ou (mais raramente) um componente do circuito (diodo).
 
-Nesse caso, pode ser que:
-- O switch mecânico esteja defeituoso: substituir ele deve resolver
-- O switch não estava adequadamente encaixado: veja se o switch removido estava com pino torno e se a conexão parece estar normal sem danos
-- Algum componente do circuito apresentou defeito: nesse caso raro, o "diodo" pode estar com problemas
+**Como testar e resolver:**
+1. Remova a keycap e o switch da tecla com problema (veja como em [Trocar switches ou keycaps](/docs/CUIDADOS_E_RESOLUCAO/manutencao/COLOCAR_E_REMOVER_SWITCHES)).
+2. Verifique se um dos pinos metálicos do switch está torto e se o encaixe na placa está íntegro.
+3. Coloque um dos **switches extras** enviados com o teclado no lugar e teste novamente.
+4. Se o problema continuar mesmo com outro switch novo, fale com a nossa equipe informando o resultado desse teste.
 
-Como solução:
-- Remova o switch que parece não funcionar
-- Observe se há danos claros no conector, se as conexões estão muito dilatadas ou se a perna dele parece dobrada
-- Coloque um novo switch no lugar (deve vir 2 switches extras com seu teclado)
-- Teste novamente
-- Se persistir, entre em contato e informe esses detalhes
+---
 
-:::tip
-Para aprender a remover e colocar novo switch, veja como [clicando aqui](/docs/CUIDADOS_E_RESOLUCAO/manutencao/COLOCAR_E_REMOVER_SWITCHES).
-:::
+## Linha ou coluna de teclas não funciona {#linha-ou-coluna-de-teclas-não-funciona}
 
-## Linha ou coluna de teclas não funciona
-
-Nesse caso, é provável que haja um mal contato na placa controladora do teclado.
-
-Normalmente os procedimentos a seguir resolvem esse problema.
-
-Para testar e solucionar isso, siga o procedimento abaixo:
+Quando várias teclas da mesma fileira ou coluna param juntas, a causa mais provável é um **mau contato no encaixe da placa controladora**. O procedimento abaixo costuma resolver rapidamente:
 
 <TestarMalContatoPlaca />
-

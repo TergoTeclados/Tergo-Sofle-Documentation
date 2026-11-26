@@ -1,75 +1,54 @@
-# Customizar arte na tela OLED - Versão com fio
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
-Aqui te ensinaremos a customizar a arte ou animação que fica na tela OLED da versão com fio do teclado Tergo Sofle.
+# Customizar arte na tela OLED (Versão com fio)
 
-## Como funciona o código original
+Neste guia você aprende a trocar a imagem ou animação exibida na tela OLED do Tergo Sofle (com fio).
 
-A função `render_logo` contém a lógica para renderizar a animação.
+*Pré-requisito: já ter o ambiente configurado pelo guia [Modificar Firmware](./COMO_MODIFICAR_CODIGO_FONTE.md).*
 
-A cada intervalo de tempo, determinado pela variável `TIME_BETWEEN_LOOPING_ANIMATION`, a animação é executada na tela.
+## Como a animação original funciona
 
-Quando é a hora de executar a animação, o código percorre cada frame da animação e renderiza eles na tela, um por vez.
+A função `render_logo` controla o desenho na tela OLED. A cada intervalo definido em `TIME_BETWEEN_LOOPING_ANIMATION`, o firmware percorre e renderiza os frames cadastrados, um por vez.
 
-## Como modificar a arte
+## 1. Crie sua imagem ou animação
 
-Vamos te ensinar a modificar a arte atual existente para colocar algo que você quiser.
+Use um editor de pixel art como o [Pixilart](https://www.pixilart.com/draw) (gratuito no navegador) ou o [Aseprite](https://www.aseprite.org/) (ótimo para animações).
 
-Você pode ter uma arte estática ou uma animação se preferir.
+- **Resolução recomendada:** `32 x 128` pixels.
+- **Contraste:** prefira **fundo preto e traços brancos**, que ficam mais nítidos na tela OLED. *(Se a imagem tiver outra resolução, você ainda pode ajustá-la na etapa de conversão abaixo.)*
 
-### Crie a arte
+## 2. Converta a imagem para código
 
-#### Softwares
+Acesse o [image2cpp](https://javl.github.io/image2cpp/) e siga estes passos:
 
-Sugerimos o [pixilart](https://www.pixilart.com/draw) para esboçar uma arte de forma simples e rápida no navegador ou o [asesprite](https://www.aseprite.org/) para ter uma experiência mais completa para criar animações.
+1. Envie sua imagem na seção 1.
+2. Na seção 2, selecione **Black** em *Background color* e ajuste o enquadramento conferindo a prévia na seção 3.
+3. Na seção 4, escolha **Plain bytes** em *Code output format* e **Vertical** em *Draw mode*.
+4. Clique em **Generate code** e copie os bytes gerados.
 
-Crie um novo projeto com a resolução de 32 x 128 pixeis.
+## 3. Insira no código-fonte
 
-:::tip
+Escolha abaixo se você quer colocar uma **imagem estática** ou uma **animação**:
 
-- Prefira por artes com fundo preto e traços brancos. É o que fica mais bonito na tela.
-- A arte não precisa necessariamente ter a resolução de 32 x 128, por mais que seja sugerido para garantir um resultado final bonito como esperado. No próximo passo você poderá ver como que o software de conversão deixará ela.
+<Tabs>
+  <TabItem value="estatica" label="Imagem estática" default>
 
-:::
+1. No arquivo `oled.c`, comente ou apague a linha `#define TERGO_ENABLE_ANIMATION`.
+2. No arquivo `moon_tergo.c`, cole o código convertido no primeiro item do array `moon_tergo` (onde está o comentário `// 'Stars1', 32x128px`).
+3. Salve, compile e grave o firmware.
 
-### Converta a arte
+  </TabItem>
+  <TabItem value="animacao" label="Animação (vários frames)">
 
-Utilizaremos o [image2cpp](https://javl.github.io/image2cpp/) para converter a imagem para código:
-- Selecione a imagem no site
-- Na seção 2, em background color, selecione "Black"
-- Realize mais ajustes necessário na seção 2 para que a imagem na seção 3 fique com o resultado esperado
-- Na seção 4, mude Code output format para "Plain bytes" e Draw mode para "Vertical"
-- Clique em Generate code
+1. No arquivo `moon_tergo.h`, atualize `TERGO_ANIMATION_NUM_OF_FRAMES` com a quantidade total de frames da sua animação.
+2. No arquivo `moon_tergo.c`, ajuste o array `moon_tergo` para ter exatamente esse número de posições e cole o código convertido de cada frame em ordem.
+3. Ajuste `TIME_BETWEEN_LOOPING_ANIMATION` para definir o intervalo entre cada repetição da animação. *(O primeiro frame permanece parado na tela enquanto aguarda o próximo loop.)*
+4. Salve, compile e grave o firmware.
 
-Assim, você obterá um código final que contém dados da imagem convertidos.
+  </TabItem>
+</Tabs>
 
-### Inserindo a arte no código
+## Referência em vídeo
 
-#### Arte estática
-
-Vamos primeiro aprender a ter uma única imagem estática ao invés de uma animação.
-
-- No arquivo `oled.c`, comente ou apague a linha `#define TERGO_ENABLE_ANIMATION` para desabilitar a funcionalidade de animação;
-- No arquivo `moon_tergo.c`, cole o conteúdo da arte convertida no primeiro elemento da variável `moon_tergo`, onde há a linha comentada `// 'Stars1', 32x128px`;
-- Salve e compile o código.
-
-Assim, o firmware carregará apenas a primeira arte da variável que contém as artes.
-
-#### Animação
-
-Nesse caso:
-
-- Altere a variável `TERGO_ANIMATION_NUM_OF_FRAMES` no arquivo `moon_tergo.h` para o número de frames da sua animação;
-- Ajuste o array `moon_tergo` no arquivo `moon_tergo.c` para que tenha a exata quantidade de frames da sua animação, apagando ou adicionando itens nele para suprir a necessidade;
-- Assim como para a arte estática, converta cada frame da sua animação para código e cole na sua respectiva posição dentro da variável `moon_tergo`;
-- Ajuste a variável `TIME_BETWEEN_LOOPING_ANIMATION` para especificar um intervalo entre os loops da animação;
-- Salve e compile o código.
-
-:::tip
-
-O primeiro frame é o que permanecerá na tela até ocorrer o próximo loop da animação.
-
-:::
-
-## Extras
-
-- [Esse vídeo](https://youtu.be/OJSOEStpPIo?t=183) mostra de forma semelhante o que foi explicado neste guia.
+- [Este vídeo no YouTube](https://youtu.be/OJSOEStpPIo?t=183) mostra um processo bem semelhante na prática.

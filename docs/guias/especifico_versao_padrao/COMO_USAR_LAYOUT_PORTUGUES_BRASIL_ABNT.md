@@ -1,43 +1,22 @@
-# Como usar layout em Português (Brasil) ABNT2 - Versão com fio
+# Como usar layout Português Brasil ABNT2 (Versão com fio)
 
-## Resumo
+Este guia mostra como configurar seu Tergo Sofle (com fio) no padrão brasileiro **ABNT2**, com a tecla `Ç` e acentos na camada principal.
 
-Este guia vai te ensinar a como utilizar o layout de teclas do seu teclado no padrão Português (Brasil) ABNT2, ou seja, com teclas como "Ç" e outros acentos na camada base.
+As teclas destacadas em vermelho abaixo são as que mudam em relação ao padrão internacional (ANSI):
 
-## Alterar layout para português Brasil ABNT2
+![Mapa da camada base ABNT2](/img/base_abnt.svg)
 
-### Exemplo layout ABNT2
+## Passo a passo
 
-Nós fornecemos também um layout no padrão ABNT2 para quem está mais familiarizado. As teclas em vermelho são as que mudam em relação ao layout internacional.
+A troca envolve apenas dois pontos: gravar o _firmware_ ABNT2 no teclado e conferir se o sistema operacional e o Vial também estão em ABNT2.
 
-![Exemplo](/img/base_abnt.svg)
+1. **Baixe o firmware ABNT2** na [página de lançamentos do firmware](https://github.com/TergoTeclados/vial-qmk-firmware/releases/) (o arquivo tem nome semelhante a `firmware_tergo_sofle_vxxx_abnt2.uf2`).
+2. **Grave o firmware nas duas metades** seguindo o [guia de atualização de firmware](./COMO_ATUALIZAR_FIRMWARE.md).
+3. **Ajuste o idioma no Vial:** abra o Vial com o teclado conectado, acesse o menu `Keyboard layout` no canto superior esquerdo e selecione **Brazilian (QWERTY)** para visualizar o `Ç` corretamente.
+4. **Confira o layout do seu sistema operacional:** garanta que o computador esteja usando **Português (Brasil ABNT2)**. Se o seu teclado anterior já era ABNT2, normalmente não será preciso alterar nada.
 
-### Como mudar para o padrão ABNT2
+No Windows, quando há mais de um idioma de teclado instalado, você pode alternar clicando no indicador no canto inferior direito da barra de tarefas:
 
-:::warning
-Resume-se a realizar 2 configurações:
-- Gravar o _firmware_ da versão ABNT2 no seu teclado
-- Garantir que o teclado do seu computador está configurado para o padrão ABNT2
-:::
+![Indicador de layouts de teclado no Windows](/img/teclados_no_windows.png)
 
-1 -  Baixe o _firmware_ da versão abnt2, presente [na página do firmware](https://github.com/TergoTeclados/vial-qmk-firmware/releases/). Basta clicar no arquivo para baixá-lo.
-
-:::tip
-O arquivo terá um nome semelhante a `firmware_tergo_sofle_vxxx_abnt2.uf2`
-:::
-
-2 - Grave o _firmware_ no seu teclado. Para isso, basta seguir o guia de [como atualizar o firmware](./COMO_ATUALIZAR_FIRMWARE.md).
-
-3 - Abra o aplicativo do Vial com seu teclado conectado e selecione seu teclado.
-
-4 - Vá para o menu `Keyboard layout` e selecione a opção "Brazilian", para que o Vial mostre corretamente as teclas.
-
-5 - Garanta que o layout de teclado do seu sistema operacional seja "Português (Brasil ABNT2)".
-
-Se o seu dispositivo por padrão já utiliza um teclado no padrão ABNT2, você provavelmente não precisará realizar esse passo.
-
-Além disso, no Windows, caso haja mais que um layout de teclado configurado, você provavelmente verá o seguinte no canto inferior direito da sua tela, na barra de tarefas:
-
-![Exemplo](/img/teclados_no_windows.png)
-
-Está pronto! Experimente digitar e se guie pela interface do Vial para entender claramente o que cada tecla faz.
+Pronto! Teste digitar `Ç` e acentos e use o Vial sempre que quiser consultar a posição de qualquer tecla.

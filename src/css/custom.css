@@ -255,6 +255,26 @@ html[data-theme='dark'] .setup-share-emoji {
   line-height: 1.5;
 }
 
+/* Barra compacta de dica da busca */
+.search-hint-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem;
+  margin: 0.5rem 0 1.25rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  border: 1px solid rgba(49, 63, 194, 0.22);
+  background: rgba(49, 63, 194, 0.07);
+  color: var(--ifm-font-color-base);
+}
+
+html[data-theme='dark'] .search-hint-bar {
+  border-color: rgba(157, 166, 242, 0.28);
+  background: rgba(157, 166, 242, 0.1);
+}
+
 @media screen and (max-width: 768px) {
   .software-grid {
     grid-template-columns: 1fr;

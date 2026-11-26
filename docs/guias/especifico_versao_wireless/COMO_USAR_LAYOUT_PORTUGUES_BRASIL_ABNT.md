@@ -1,54 +1,28 @@
-# Como usar layout em Português (Brasil) ABNT2 - Versão Wireless
+# Como usar layout Português Brasil ABNT2 (Versão sem fio)
 
-## Resumo
+Este guia mostra como configurar seu Tergo Sofle Wireless no padrão brasileiro **ABNT2**, com a tecla `Ç` e acentos diretamente na camada principal.
 
-Este guia vai te ensinar a como utilizar o layout de teclas do seu teclado no padrão Português (Brasil) ABNT2, ou seja, com teclas como "Ç" e outros acentos na camada base.
+As teclas destacadas em vermelho abaixo são as que mudam em relação ao padrão internacional (ANSI):
 
-## Exemplo layout ABNT2
+![Mapa da camada base ABNT2](/img/base_abnt.svg)
 
-Nós fornecemos também um layout no padrão ABNT2 para quem está mais familiarizado. As teclas em vermelho são as que mudam em relação ao layout internacional.
+## Passo a passo
 
-![Exemplo](/img/base_abnt.svg)
+A troca envolve apenas dois pontos: gravar o _firmware_ ABNT2 no **receptor** e garantir que o sistema operacional esteja em ABNT2.
 
-## Como mudar para o padrão ABNT2
+### 1. Grave o firmware ABNT2 no receptor
 
-:::warning
+1. Baixe o arquivo `.uf2` do receptor com **ABNT2** na [página de lançamentos do firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/) (atente-se também se sua tela é `displayV1` ou `displayV2`, conforme explicado no [guia de atualização de firmware](./COMO_ATUALIZAR_FIRMWARE.mdx)).
+2. Coloque o receptor em modo de gravação (`NICENANO`) e cole o arquivo baixado dentro da pasta. *(Se precisar do passo a passo detalhado, veja [Como atualizar o firmware](./COMO_ATUALIZAR_FIRMWARE.mdx).)*
 
-Resume-se a realizar 2 configurações:
-- Uma no teclado
-- Uma no seu computador
-:::
+### 2. Confira o layout no seu computador
 
-### Atualizar firmware do teclado
+1. Garanta que o layout de teclado do sistema operacional seja **Português (Brasil ABNT2)**.
+2. Teste apertar a tecla à direita da letra `L`: ela deve digitar `Ç`.
+3. Se precisar adicionar o layout ABNT2 no Windows, [este tutorial rápido](https://tecnoblog.net/responde/como-configurar-o-teclado-de-um-notebook-windows-abnt-e-abnt2/) mostra como fazer. Quando há mais de um idioma instalado, você pode alternar pela barra de tarefas:
 
-:::tip
+![Indicador de layouts de teclado no Windows](/img/teclados_no_windows.png)
 
-O processo de mudar a lingua padrão é o mesmo de atualizar o firmware:
-
-[Clique aqui](./COMO_ATUALIZAR_FIRMWARE.mdx) para ver como isso é feito.
-:::
-
-1 - Baixe o arquivo de _firmware_ do receptor que contém o layout ABNT2 presente na [página do firmware da versão wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/). O nome do arquivo será algo semelhante a `sofle_receptor_abnt2.uf2`. Basta clicar no arquivo para baixá-lo.
-
-2 - Coloque o receptor do teclado em modo de gravação.
-
-3 - Copie e cole o arquivo de _firmware_ baixado para dentro da pasta.
-
-### Atualizar linguagem do teclado no seu computador
-
-4 - Garanta que o layout de teclado do seu sistema operacional seja "Português (Brasil ABNT2)". Experimente clicar a tecla à direita da letra `L`, que deve resultar na letra `Ç` caso a lingua esteja corretamente configurada.
-
-Caso não esteja corretamente configurado, você pode seguir [esse tutorial](https://tecnoblog.net/responde/como-configurar-o-teclado-de-um-notebook-windows-abnt-e-abnt2/) para adicionar a linguagem correta de teclado ao seu computador.
-
-No Windows, caso você tenha mais que um layout de teclado, você provavelmente verá o seguinte no canto inferior direito da sua tela, na barra de tarefas:
-
-![Exemplo](/img/teclados_no_windows.png)
-
-Após isso está pronto! Experimente digitar e se guie pela interface do Vial para entender claramente o que cada tecla faz.
-
-:::note
-
-O software de customização ZMK Studio não mostrará como esperado teclas especiais como o `Ç`. Futuras atualizações devem corrigir isso.
-
-Use a imagem fornecida previamente do layout em português para se guiar.
+:::note Sobre o visual no ZMK Studio
+O ZMK Studio ainda exibe o mapa visual no padrão internacional (ANSI), então onde o teclado digita `Ç` o software mostra `;`. Confira a tabela de equivalência no [Manual (Sem fio / Wireless)](../../MANUAL_TERGO_SOFLE_WIRELESS.mdx#usa-abnt2-leia-antes-de-customizar-no-zmk-studio) sempre que for customizar teclas especiais.
 :::

@@ -1,17 +1,13 @@
-# Como trocar o receptor do teclado Wireless
+# Como trocar o receptor (Versão sem fio)
 
-Você provavelmente irá querer trocar o receptor do seu teclado nos seguintes casos:
-- Adquiriu 2 receptores, com tela e sem tela, e quer trocar qual está usando
-- Precisa substituir seu receptor antigo
+Você pode precisar trocar o receptor do seu Tergo Sofle Wireless se adquiriu um segundo receptor (por exemplo, com tela e sem tela) ou se precisar substituir o receptor antigo.
 
-## Basta seguir o guia de como atualizar o firmware
+## Como fazer a troca
 
-Trocar o receptor requer a **regravação do firwmare em todas partes do teclado por completo**.
+Trocar o receptor exige **regravar o firmware completo em todas as partes do teclado** (receptor novo, metade esquerda e metade direita), aplicando primeiro o `reset-firmware` em cada parte.
 
-Para isso, basta seguir o [guia de atualização do firwmare](./COMO_ATUALIZAR_FIRMWARE.mdx), usando o novo receptor.
+Para isso, basta seguir o **[guia de atualização de firmware](./COMO_ATUALIZAR_FIRMWARE.mdx)** usando o novo receptor e o método físico de gravação.
 
 ## Por que isso é necessário?
 
-Na primeira vez que o firmware é gravado no teclado, o receptor e as metades do teclado se sincronizam pela primeira vez e ficam assim de forma permanente, impedindo de usar outro receptor.
-
-Para usar outro, é necessário refazer o processo de gravação de firmware, agora com o novo receptor, para que se sincronizem.
+Na primeira gravação, o receptor e as duas metades criam uma sincronização exclusiva entre si. Por isso não é possível manter dois receptores prontos ao mesmo tempo: sempre que trocar de receptor, é preciso resetar e regravar o firmware para sincronizar o conjunto novamente.

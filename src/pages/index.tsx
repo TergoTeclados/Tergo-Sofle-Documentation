@@ -116,6 +116,12 @@ function QuickAccessSection() {
           <p className={styles.sectionSubtitle}>
             Escolha o manual da sua versão ou vá direto para o que precisa agora.
           </p>
+          <div className="search-hint-bar" style={{marginTop: '1rem', marginBottom: 0}}>
+            <span aria-hidden="true">🔍</span>
+            <span>
+              Use a busca no topo (<strong>Ctrl + K</strong>) para achar qualquer assunto.
+            </span>
+          </div>
         </div>
 
         <div className={styles.cardGrid}>
