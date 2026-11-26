@@ -14,6 +14,10 @@ Existem **dois caminhos** para compilar o firmware:
 - Conhecimento básico de edição de arquivos de código e Git.
 - Se não tiver costume com Git no terminal, o [GitHub Desktop](https://desktop.github.com/) e o [VS Code](https://code.visualstudio.com/) deixam o processo visual e simples.
 
+:::tip Dica: use uma IA no computador para facilitar
+Você não precisa fazer todas as alterações e comandos na mão. Ferramentas de IA que rodam direto no computador e acessam a pasta do projeto (como editores com agente integrado ou assistentes de terminal) ajudam bastante a localizar os arquivos certos, editar o `sofle.keymap` e o `sofle.conf`, preparar o ambiente local e resolver erros de compilação. Basta abrir a pasta clonada na ferramenta e descrever em português o que você quer mudar.
+:::
+
 ---
 
 ## Opção 1: compilar na nuvem (somente com o `zmk-config-tergo-sofle`)

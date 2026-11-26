@@ -12,6 +12,10 @@ Este guia é voltado para quem quer editar diretamente o código-fonte do [firmw
 - **Conhecimento recomendado:** noções de programação (experiência com linguagem **C** e **Git** facilita bastante).
 - **Como funciona:** o Tergo Sofle com fio usa o **Vial**, um fork do firmware open-source **QMK** (em C) que adiciona a interface de edição em tempo real. O código-fonte com as adaptações da Tergo está no [nosso fork do Vial-QMK](https://github.com/TergoTeclados/vial-qmk-firmware).
 
+:::tip Dica: use uma IA no computador para facilitar
+Você não precisa fazer todas as alterações e comandos na mão. Ferramentas de IA que rodam direto no computador e acessam a pasta do projeto (como editores com agente integrado ou assistentes de terminal) facilitam muito na hora de preparar o ambiente, navegar pela pasta `keyboards/tergo_sofle`, editar código em C e corrigir eventuais erros de compilação. Basta abrir a pasta clonada na ferramenta e explicar em português o que você deseja alterar.
+:::
+
 ## 1. Preparar o ambiente
 
 1. Siga até o tópico 3 do guia oficial [Setting Up Your QMK Environment](https://docs.qmk.fm/#/newbs_getting_started) e não esqueça de rodar `qmk setup`.
