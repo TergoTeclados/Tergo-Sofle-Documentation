@@ -76,16 +76,35 @@ Selecione abaixo o padrão do seu teclado para ver o layout correspondente:
 ![Receptor com tela do Tergo Sofle Wireless](/img/receptor_com_tela.jpg)
 
 O receptor com tela mostra informações úteis em tempo real:
-- Nível de bateria de cada metade
+- Nível de bateria de cada metade (`L` esquerda e `R` direita)
 - Status da conexão com o computador (dongle) e dispositivos Bluetooth
 - Teclas modificadoras ativas (`Ctrl`, `Alt`, `Shift`, `Cmd/Win`, `CapsLock`, etc.)
-- Camada ativa no momento *(a partir do firmware `v1.4.0`, ao segurar a camada de ajustes, a tela exibe a versão do firmware instalada no receptor)*
+- Camada ativa no momento *(a partir do firmware `v1.4.0`, ao segurar a camada de ajustes, a tela mostra a versão do firmware e a porcentagem aproximada `~%` de cada bateria)*
 
 :::note Como ler o indicador de bateria na tela
-- **A queda não é linear:** é normal parecer que desce rápido de 100% para ~80%, mas isso é apenas uma limitação da estimativa visual.
-- **Durante a recarga:** a tela exibirá `100%` enquanto o cabo estiver conectado. Guie-se pelo **LED azul** próximo ao USB para saber quando a carga terminou.
-- **Quando chegar a 0%:** o indicador some, mas o teclado ainda funciona por algum tempo. Coloque para carregar assim que possível.
+- **Ícones de bateria (`L` e `R`, firmware `v1.4.0+`):** mostram até **4 blocos** de carga aproximada. Quando aparecer um **`!`** dentro do ícone vazio, é hora de recarregar.
+- **Ver porcentagem aproximada:** segure a tecla da **camada de ajustes** para consultar `L ~XX%` e `R ~XX%` no topo direito (e a versão do firmware no canto inferior).
+- **Durante a recarga:** o indicador da tela pode subir para cheio enquanto o cabo estiver conectado. Guie-se sempre pelo **LED azul** próximo ao USB para saber quando a carga terminou.
 :::
+
+<details>
+<summary>Por que a bateria usa blocos aproximados em vez de porcentagem exata? (clique para abrir)</summary>
+
+Baterias de lítio (LiPo) não descarregam de forma linear: a tensão cai mais rápido logo no início, permanece quase estável na maior parte do uso e cai depressa perto do fim. Como o teclado estima a carga lendo a tensão da bateria, o valor tem uma margem natural de aproximação.
+
+Por isso, a partir do firmware **`v1.4.0`**, o receptor passou a usar uma curva calibrada para LiPo e exibir **4 níveis visuais** (com uma pequena folga entre níveis para as barras não ficarem oscilando), deixando a porcentagem aproximada com `~` disponível ao segurar a camada de ajustes:
+
+| Indicação na tela | Carga aproximada |
+|---|---|
+| 4 blocos cheios | Acima de ~75% |
+| 3 blocos | ~50% a ~75% |
+| 2 blocos | ~25% a ~50% |
+| 1 bloco | ~12% a ~25% |
+| Ícone vazio com `!` | Abaixo de ~12% (hora de recarregar) |
+
+*(Em versões anteriores à `v1.4.0`, o receptor exibia uma porcentagem linear diretamente na tela, que parecia cair rápido de 100% para ~80% e sumia ao chegar em 0%.)*
+
+</details>
 
 ### Bateria e recarga
 

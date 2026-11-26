@@ -7,7 +7,7 @@ Após 15 minutos sem uso, o teclado entra em sono profundo para economizar bater
 - **Solução:** pressione qualquer tecla e aguarde um instante para ele acordar.
 
 ## 2. Bateria fraca
-Se uma das metades desconecta com frequência ou para de responder antes da outra, pode estar sem carga.
+Se uma das metades desconecta com frequência ou para de responder antes da outra, pode estar sem carga. *(No receptor com tela, a partir do firmware `v1.4.0`, um ícone de bateria vazio com `!` avisa quando está na hora de recarregar.)*
 - **Solução:** conecte a metade no cabo USB com a **chave lateral ligada** e aguarde a luz azul apagar (carga completa em cerca de 1 hora).
 
 ## 3. Teclado alternou para Bluetooth sem você perceber
