@@ -32,7 +32,7 @@ Toda personalização ergonômica parte de três objetivos simples:
 | Combos | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
 | Knobs (encoders) | ✅ Interface visual | ✅ Interface visual *(firmware v1.4.0+)* |
 
-*(Você pode acompanhar o que o ZMK Studio já suporta na [lista oficial de recursos](https://zmk.dev/docs/features/studio).)*
+*(Você pode acompanhar o que o ZMK Studio suporta oficialmente na [lista oficial de recursos](https://zmk.dev/docs/features/studio); além disso, o firmware da Tergo a partir da `v1.4.0` adiciona suporte visual aos knobs e ao scroll do mouse no Studio.)*
 
 ---
 
@@ -181,7 +181,7 @@ Se o seu Tergo Sofle possui **knobs** (também chamados de encoders ou botões g
 
 Por padrão, eles vêm configurados para controlar **volume** ou **rolar a página** (`PageUp` / `PageDown`), mas você pode personalizar para:
 - **Zoom:** `Ctrl + +` e `Ctrl + -`
-- **Rolagem suave:** `PageUp` / `PageDown` ou `MouseScrollUp` / `MouseScrollDown`
+- **Rolagem suave:** `PageUp` / `PageDown`, `MouseScrollUp` / `MouseScrollDown` (Vial) ou `Scroll Up` / `Scroll Dn` (ZMK Studio)
 - **Alternar abas no navegador:** `Ctrl + Tab` e `Ctrl + Shift + Tab`
 - **Brilho do RGB** (na versão com fio)
 - **Avançar / voltar** faixas de mídia, histórico ou linha do tempo em editores
