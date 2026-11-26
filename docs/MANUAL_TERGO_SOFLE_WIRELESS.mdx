@@ -93,22 +93,7 @@ O receptor com tela mostra informações úteis em tempo real:
 O indicador em blocos horizontais, a exibição de `~%` e a versão do firmware na camada de ajustes estão disponíveis a partir do **firmware `v1.4.0`**. Versões anteriores mostram a bateria de forma diferente (em porcentagem direta na tela). Se quiser atualizar, siga o [guia de atualização de firmware](./guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).
 :::
 
-<details>
-<summary>Por que a bateria usa blocos aproximados em vez de porcentagem exata? (clique para abrir)</summary>
-
-Baterias de lítio (LiPo) não descarregam de forma linear: a tensão cai mais rápido logo no início, permanece quase estável na maior parte do uso e cai depressa perto do fim. Como o teclado estima a carga lendo a tensão da bateria, o valor tem uma margem natural de aproximação.
-
-Por isso, o receptor usa uma curva calibrada para LiPo e exibe **4 níveis visuais** (com uma pequena folga entre níveis para as barras não ficarem oscilando), deixando a porcentagem aproximada com `~` disponível ao segurar a camada de ajustes:
-
-| Indicação na tela | Carga aproximada |
-|---|---|
-| 4 blocos cheios | Acima de ~75% |
-| 3 blocos | ~50% a ~75% |
-| 2 blocos | ~25% a ~50% |
-| 1 bloco | ~12% a ~25% |
-| Ícone vazio com `!` | Abaixo de ~12% (hora de recarregar) |
-
-</details>
+*Quer entender por que a bateria usa blocos aproximados e outros detalhes internos da versão Wireless? Veja a página de [Detalhes técnicos (Wireless)](./guias/especifico_versao_wireless/DETALHES_TECNICOS_WIRELESS.md#indicador-de-bateria).*
 
 ### Bateria e recarga
 
