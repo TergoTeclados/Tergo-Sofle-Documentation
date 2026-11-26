@@ -30,7 +30,7 @@ Toda personalização ergonômica parte de três objetivos simples:
 | Tecla + modificador em 1 clique | ✅ Interface visual | ✅ Interface visual |
 | Macros | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
 | Combos | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
-| Knobs (encoders) | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
+| Knobs (encoders) | ✅ Interface visual | ✅ Interface visual *(firmware v1.4.0+)* |
 
 *(Você pode acompanhar o que o ZMK Studio já suporta na [lista oficial de recursos](https://zmk.dev/docs/features/studio).)*
 
@@ -194,7 +194,21 @@ No **Vial**, basta clicar nas setas de giro do knob diretamente na tela principa
   </TabItem>
   <TabItem value="zmk" label="Sem fio (ZMK Studio)">
 
-A configuração de knobs ainda não está disponível na interface do ZMK Studio, mas pode ser alterada pelo [guia de modificação do código-fonte Wireless](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
+A partir do **firmware `v1.4.0`**, você pode alterar o giro dos dois knobs diretamente pela interface visual do **ZMK Studio** (se o seu teclado estiver em uma versão anterior, basta atualizar seguindo o [guia de atualização de firmware Wireless](../guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx)).
+
+No mapa de teclas do ZMK Studio, o giro dos knobs aparece como **4 botões extras no centro**, logo acima dos dois botões de clique dos knobs:
+
+- **Par da esquerda (knob esquerdo):** o botão de cima é o giro no sentido **horário** (padrão: `Vol+`) e o de baixo é o sentido **anti-horário** (padrão: `Vol-`).
+- **Par da direita (knob direito):** o botão de cima é o giro no sentido **horário** (padrão: `PageUp`) e o de baixo é o sentido **anti-horário** (padrão: `PageDown`).
+
+**Como atribuir scroll do mouse ao knob no ZMK Studio:**
+1. Clique em um dos botões de giro do knob na camada desejada (por padrão, as camadas superiores usam `Transparent` e herdam o que estiver na camada `Base`, mas você pode configurar ações diferentes em cada camada).
+2. No campo **Behavior**, escolha uma das opções de scroll por passo: **`Scroll Up`** (rolar para cima), **`Scroll Dn`** (para baixo), **`Scroll Lt`** (esquerda) ou **`Scroll Rt`** (direita).
+3. Teste girar o knob em uma página ou documento e clique em **Salvar** no canto superior direito do ZMK Studio.
+
+*Observação:* como cada giro do knob envia um pulso rápido (equivalente a um toque curto), comportamentos que dependem de segurar a tecla (como `Momentary Layer` ou `Mod-Tap`) não funcionam bem ao girar. Prefira teclas comuns, atalhos com modificador, controles de mídia ou as opções de `Scroll`.
+
+Se o seu teclado estiver em uma versão anterior à `v1.4.0`, ou se você quiser ajustar detalhes como a velocidade do scroll, veja o [guia de modificação do código-fonte Wireless](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
 
   </TabItem>
 </Tabs>
