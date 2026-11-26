@@ -34,6 +34,14 @@ const QUICK_LINKS: QuickLinkCard[] = [
     cta: 'Abrir manual sem fio',
   },
   {
+    icon: '🖐️',
+    title: 'Como digitar com ergonomia',
+    description:
+      'Postura, posicionamento das metades, uso dos inclinadores e dicas para praticar a digitação.',
+    to: '/docs/ergonomia/COMO_DIGITAR_COM_ERGONOMIA',
+    cta: 'Ver guia de ergonomia',
+  },
+  {
     icon: '🎛️',
     title: 'Softwares de Customização',
     description:
@@ -48,6 +56,14 @@ const QUICK_LINKS: QuickLinkCard[] = [
       'Dicas de conservação, limpeza, troca de switches e orientações de suporte sempre que precisar.',
     to: '/docs/CUIDADOS_E_RESOLUCAO/',
     cta: 'Ver cuidados e suporte',
+  },
+  {
+    icon: '🚀',
+    title: 'Recursos Avançados e Ergonomia',
+    description:
+      'Guia com técnicas como combos, tap-hold e ajustes nas camadas para evoluir sua digitação.',
+    to: '/docs/ergonomia/MODIFICACOES_E_FUNCIONALIDADES_QUE_CONTRIBUEM_PARA_ERGONOMIA',
+    cta: 'Ver guia avançado',
   },
 ];
 
@@ -121,15 +137,21 @@ function QuickAccessSection() {
 
         <div className={styles.extraLinks}>
           <span className={styles.extraLabel}>Também muito útil:</span>
-          <Link to="/docs/ergonomia/COMO_DIGITAR_COM_ERGONOMIA">
-            Como digitar com ergonomia
-          </Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/docs/ergonomia/MODIFICACOES_E_FUNCIONALIDADES_QUE_CONTRIBUEM_PARA_ERGONOMIA">
-            Personalizar funcionalidades
-          </Link>
-          <span aria-hidden="true">·</span>
           <Link to="/docs/guias/extras/">Mini guias extras</Link>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://tecladoergonomico.com.br/suporte"
+            target="_blank"
+            rel="noopener noreferrer">
+            Página de suporte ↗
+          </a>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://tecladoergonomico.com.br/pos-venda/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Blog de pós-venda ↗
+          </a>
         </div>
       </div>
     </section>

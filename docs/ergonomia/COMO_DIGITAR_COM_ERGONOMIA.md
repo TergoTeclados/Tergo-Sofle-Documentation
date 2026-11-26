@@ -3,427 +3,224 @@ sidebar_label: 'Digitar com Ergonomia'
 sidebar_position: 1
 ---
 
+import CompartilheSetup from '../_shared/compartilhe_setup.md';
+
 # Digitar com Ergonomia
 
-Este manual visa discutir aspectos de ergonomia focados na digitação e maneiras recomendadas de aprender a digitar com o Tergo.
+Neste guia você aprende como posicionar o corpo, as metades do teclado e as mãos, além das melhores formas de praticar a digitação no seu Tergo Sofle.
 
-## Parte da ergonomia é entender o que é confortável para seu corpo
+Cada corpo e cada mesa são diferentes. Use estas recomendações como ponto de partida e ajuste o que fizer mais sentido para o seu conforto no dia a dia.
 
-:::note
-Todos temos corpos e equipamentos diferentes. Caso os conselhos que você encontra aqui possam parecer não fazer sentido, procure entender o porquê deles e soluções que melhor se adequem ao seu corpo.
+<details>
+<summary>Aviso importante sobre saúde e ergonomia</summary>
+
+Não temos formação médica ou em fisioterapia. Caso você sinta dores persistentes ou tenha algum problema de saúde, procure um especialista para avaliação adequada. As dicas deste guia reúnem leituras, boas práticas e experiências reais de usuários que melhoraram o conforto combinando bons hábitos, periféricos ergonômicos e acompanhamento profissional quando necessário.
+
+</details>
+
+---
+
+## 1. Postura e posicionamento dos braços
+
+Você provavelmente já viu referências clássicas de postura ao computador, como a ilustração abaixo (retirada [deste artigo](https://fisiomedcuiaba.com.br/dicas-importantes-para-sentar-corretamente-em-frente-do-computador/)). Ela serve como uma boa base visual:
+
+![Exemplo de postura ao computador](/img/exemplo_sentado.png)
+
+Mais importante do que "ficar rígido" na posição da foto é observar três pontos simples para os braços:
+
+- **Ombros relaxados:** evite ficar com os ombros elevados ou tensionados sustentando os braços abertos.
+- **Cotovelos próximos a 90 graus:** o antebraço deve ficar confortável, sem precisar esticar nem encolher demais para alcançar o teclado.
+- **Pés bem apoiados:** se precisar subir a cadeira para alinhar os braços com a mesa e os pés ficarem soltos, use um apoio de pés (até uma pilha firme de livros ajuda bastante).
+
+*Dica: se o apoio de braço da sua cadeira bater na mesa e impedir você de se aproximar, veja a seção sobre [apoios de braço da cadeira](#apoios-de-braço-da-cadeira) mais abaixo.*
+
+---
+
+## 2. Como posicionar as duas metades na mesa
+
+A grande vantagem de um teclado dividido é a liberdade de adaptar a posição ao seu corpo. Não existe uma única posição "certa", mas há uma regra de ouro: **mantenha as mãos retas em relação aos antebraços**.
+
+### Evite desvio ulnar e radial
+
+Quando o punho dobra para os lados (desvio ulnar ou radial), há mais fadiga e pressão nos nervos do pulso:
+
+![Ilustração de desvio ulnar e radial](/img/desvio_ulnar_e_radial.png)
+
+Compare abaixo um posicionamento com o punho torto e outro alinhado:
+
+![Exemplo de posicionamento ruim](/img/exemplo_ruim_posicionamento.jpg)
+
+![Exemplo de bom posicionamento](/img/exemplo_bom_posicionamento.jpg)
+
+### Formas recomendadas de posicionar o teclado
+
+Você pode experimentar três arranjos principais:
+
+**Lados próximos e levemente angulados para dentro:** ocupa pouco espaço na mesa e mantém os punhos retos.
+
+![Metades próximas e anguladas](/img/teclados_proximos.png)
+
+**Lados afastados (na largura dos ombros):** permite manter o peito mais aberto e relaxar os ombros.
+
+![Metades afastadas](/img/teclados_afastados.png)
+
+#### Bem próximos e retos (ótimo para começar) {#primeira-forma-mais-fácil-de-se-adaptar}
+
+Se a mudança parecer brusca nos primeiros dias, você pode deixar as metades quase encostadas e paralelas, lembrando um teclado tradicional (e opcionalmente usar a [inclinação frontal](#inclinação-frontal-utilizando-inclinadores-laterais) com apoios de pulso). Conforme for se acostumando, vá afastando e angulando aos poucos.
+
+![Metades bem próximas para adaptação gradual](/img/tergo-proximos.jpg)
+
+**Onde colocar o mouse?** Com as metades afastadas, você pode testar o mouse tanto **no meio** (entre as duas metades) quanto **por fora** da metade direita.
+
+---
+
+## 3. Posicionamento das mãos, dedos e polegares
+
+### Dedos na fileira central (Home Row)
+
+Posicione os dedos indicadores nas teclas com relevo (`F` e `J`). A mão esquerda descansa sobre `A`, `S`, `D`, `F`, e a direita sobre `J`, `K`, `L`, `;` (ou `Ç` no ABNT2).
+
+Na prática, existem dois jeitos comuns de apoiar os dedos:
+
+- **Mão mais curvada ("em garra"):** você pressiona as teclas com a ponta dos dedos, o que ajuda o dedo mínimo a alcançar melhor a coluna do `A` e do `Q`.
+
+![Exemplo de mão curvada em garra](/img/mao_garra.jpg)
+
+- **Mão mais estendida:** você pressiona com a região da digital. É bem relaxado, mas o dedo mínimo tende a ficar mais abaixo (mais perto do `Z` do que do `A`).
+
+![Exemplo de mão mais estendida](/img/mao_estentida.jpg)
+
+### Polegares
+
+Os polegares descansam naturalmente sobre as teclas inferiores (especialmente a penúltima tecla de cada arco). Experimente acionar com diferentes partes do dedão para descobrir qual exige menos força: usar a lateral da ponta do polegar costuma ser o mais natural.
+
+![Exemplo de posicionamento do polegar](/img/mao_dedao.jpg)
+
+:::tip Dica para não perder a referência do dedão
+Durante a fase de adaptação, você pode colocar na tecla principal do polegar a tecla `5` (de teclado numérico) que acompanha kits completos de keycaps. Ela tem um pequeno relevo tátil, igual às teclas `F` e `J`, que ajuda o dedão a se localizar sem olhar.
 :::
 
-### Isenção de Responsabilidade
+### Dica simples de conforto: inverter as teclas dos polegares
 
-:::warning
-Antes de qualquer dica e informação sobre ergonomia que passaremos, é importante destacar que não possuimos especialista com formação em área médica nem fisioterapia. Recomenda-se que se consulte um especialista na presença de qualquer problema de saúde para o devido laudo médico.
+Em teclas tradicionais (que têm superfície curva), virar a fileira mais baixa de cabeça para baixo cria uma rampa bem confortável para o polegar se apoiar e pressionar. Você também pode testar trocar a tecla maior do polegar por uma menor invertida:
 
-As explicações e dicas que podemos oferecer a você neste momento são baseadas em leituras, relatos e experiências de pessoas com problemas de dores, dentre eles que consultaram médicos e encontraram a solução de seus problemas na melhoria de hábitos, melhores periféricos (como o teclado Tergo), e fisioterapia.
+![Teclas da linha inferior invertidas](/img/teclas-ao-contrario.jpg)
+
+*Nota: não enviamos o teclado invertido de fábrica porque as legendas ficam de cabeça para baixo (o que pode confundir no primeiro dia) e a luz RGB fica mais suave nessas teclas. Vale experimentar quando já estiver familiarizado!*
+
+---
+
+## 4. Como digitar e praticar
+
+### Touch Typing e flutuação das mãos
+
+![Mapa de dedos do Touch Typing](/img/touch-typing.png)
+
+O **Touch Typing** consiste em digitar sem olhar para o teclado, dedicando 1 ou 2 colunas para cada dedo. Ele traz um ótimo equilíbrio entre conforto e velocidade, mas não precisa ser seguido de forma engessada:
+
+- **Alcance do dedo mínimo:** se alcançar teclas como `Q` ou `P` com o mindinho parecer desconfortável, você pode usar o dedo anelar, reposicionar levemente a mão ou digitar com as mãos flutuando.
+- **Experimente flutuar as mãos:** em vez de travar os pulsos na mesa e esticar os dedos para alcançar teclas distantes, levantar levemente as mãos enquanto digita reduz a rotação dos pulsos e transfere o movimento para os braços. Se quiser ler mais sobre o assunto, veja [este artigo sobre digitação flutuante](https://www.tifaq.org/articles/keyboard_retraining-junjul99-kahan&griffin.html).
+- **Isso não cansa os braços?** Com os braços bem alinhados em ~90 graus e ombros relaxados, o esforço é mínimo. Além disso, no trabalho real alternamos digitação com pausas para pensar, quando os braços descansam naturalmente.
+
+### Pratique a digitação! {#pratique-a-digitação}
+
+Algumas regras simples tornam o treino muito mais leve:
+
+- **Separe cerca de 10 minutos por dia** para treinos focados, sem pressa.
+- **Faça uma transição gradual:** você não precisa aposentar seu teclado antigo no primeiro dia. Use o Tergo aos poucos e vá aumentando o tempo conforme ganhar confiança.
+- **Comece sem acentos e símbolos:** primeiro crie memória muscular das letras principais; depois inclua acentos, pontuação e camadas.
+
+![Tela do site Monkeytype](/img/monkeytype.png)
+*Monkeytype: nossa principal recomendação para treinar no dia a dia.*
+
+#### Sites recomendados para treinar
+
+1. **⭐ [Monkeytype](https://monkeytype.com/) (recomendação principal):** leve, personalizável e ótimo em qualquer fase da adaptação. Permite escolher português (com ou sem acentos/pontuação), ajustar o tempo do teste e até praticar **linguagens de programação**. Excelente para criar ritmo, velocidade e consistência.
+2. **[Keybr](https://www.keybr.com/):** identifica automaticamente quais letras você mais erra e gera treinos focados nelas. Muito útil para corrigir vícios e melhorar a precisão.
+3. **[TypingClub](https://www.typingclub.com/):** curso guiado com lições passo a passo para quem nunca treinou Touch Typing. Se achar o começo lento, pule direto para as lições mais avançadas.
+4. **[Typingcore](https://www.typingcore.com/portugues/teste):** opção bem simples para testes rápidos em português (também permite desativar acentos).
+
+### Curva de aprendizado e dúvidas comuns
+
+Na experiência da maioria dos usuários, leva **cerca de 1 mês** para recuperar a velocidade que você tinha no teclado tradicional (com 10 a 20 minutos de prática diária, muita gente já se sente confortável em 2 semanas).
+
+- **Primeira semana:** foco em aprender onde cada letra está e qual dedo usar. É normal digitar bem mais devagar.
+- **Semanas seguintes:** a memória muscular assume e a velocidade cresce naturalmente, tanto na camada base quanto nas outras camadas.
+
+:::note Relato de quem passou pela adaptação
+*"Quando mudei de teclado, coloquei algo para ouvir em segundo plano e fiz testes de digitação de 20 a 40 minutos por dia. Parece chato no começo, mas acaba ficando até meditativo. Em cerca de duas semanas eu estava totalmente proficiente. Compare isso com o tempo que você levou para aprender a digitar quando usou um computador pela primeira vez: um pouco de dedicação no início compensa muito rápido."*
+
+*(Comentário traduzido [desta postagem no Reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/1ed0i6j/this_is_embarrassing/)).*
 :::
 
-## Postura no Uso do Computador
+**Vou esquecer como digitar em um teclado tradicional?**
+Não! Seu cérebro cria memórias musculares separadas para cada formato. Quando você trocar para o teclado de um notebook, precisa de apenas alguns segundos para se readaptar. E, como o Tergo Sofle é compacto, você também pode levá-lo com facilidade para onde quiser.
 
-Se você chegou até aqui, provavelmente já viu aquelas imagens que demonstram a maneira ideal de se sentar em frente ao computador.
+**Dica sobre camadas:** ao personalizar suas camadas no software do teclado, procure colocar as teclas que você mais usa perto da fileira central (Home Row) para reduzir o movimento dos dedos.
 
-A imagem abaixo (retirada [daqui](https://fisiomedcuiaba.com.br/dicas-importantes-para-sentar-corretamente-em-frente-do-computador/)) é só um exemplo de inúmeras páginas que mostram maneiras recomendadas de se posicionar.
+---
 
-![Exemplo](/img/exemplo_sentado.png)
+## 5. Inclinadores e apoios de pulso
 
-Ao mesmo tempo, a imagem acima é só um exemplo de como isso pode ser feito.
+### Inclinação lateral (Tenting)
 
-:::warning
-Preste atenção nas dicas abaixo para conseguir uma melhor experiência de conforto e digitação.
-:::
+![Metades com inclinação lateral](/img/laterais-inclinadas.jpg)
 
-### Posicionamento dos braços
+Inclinar o centro de cada metade para cima reduz a rotação natural do antebraço (pronação), trazendo alívio semelhante ao de um mouse vertical.
 
-A maneira recomendada de posicionar seus braços é com:
-- Ombros relaxados;
-- Seus braços devem estar posicionado de forma parecida com a imagem anterior de modo que você não sinta que seus músculos do ombro estejam sustentando seus braços abertos (o que pode gerar fadiga);
-- Aproximadamente 90 graus entre o braço e antebraço.
+**Fica mais difícil digitar assim?** Não necessariamente. O teclado fica um pouco mais alto, então basta ajustar a altura das mãos (ou usar os apoios de pulso se preferir descansar as mãos).
 
-Para obter isso, você pode seguir as seguintes dicas:
-- Elevar a altura da cadeira (ou diminuir a altura da mesa)
-- Se aproximar da mesa com a cadeira
-- Colocar um apoio para os pés caso não estejam apoiados no chão devidamente
+### Inclinação frontal utilizando inclinadores laterais {#inclinação-frontal-utilizando-inclinadores-laterais}
 
-:::tip
-Para elevar a altura da cadeira ou se aproximar da mesa, é provável que o apoio de braço da sua cadeira venha a atrapalhar.
+Se você prefere a inclinação voltada para frente (parecida com a de teclados comuns), pode posicionar o inclinador menor sob a parte frontal do teclado, próximo à região do USB:
 
-Nesse caso, conforme será discutido em um dos últimos tópicos deste guia, recomendamos que considere removê-los da sua cadeira.
-:::
+![Inclinação frontal com inclinador menor](/img/inclinacao-frontal.jpg)
 
-:::tip
-Para os pés, você pode empilhar livros velhos ou qualquer outro objeto para obter uma superfície mais alta para apoiar seus pés.
-:::
+### Apoios de pulso e inclinação negativa {#inclinação-negativa}
 
-## Qual a melhor forma de posicionar cada lado do teclado Tergo?
+![Apoios de pulso posicionados com o teclado](/img/almofadas.jpg)
 
-O incrível dos lados serem divididos é que você possui muitas possibilidades para achar a posição ideal e mais confortável para sua digitação.
+Os apoios de pulso oferecem uma superfície macia para descansar as mãos e ajudam a elevar ligeiramente o ponto de apoio, criando a chamada **inclinação negativa**:
 
-Não há uma verdade absoluta de qual o melhor posicionamento. Varia conforme diversas variáveis, como a maneira que você está sentado, distância da mesa, entre outros.
+![Ilustração de inclinação negativa](/img/negative-tilt.jpg)
 
-Mas o que você deve ficar atento quando posicionar os lados é:
-- Manter a mão reta em relação ao antebraço, ou seja, evitar desvio ulnar e radial que pode gerar fadiga e pressão nos nervos do pulso;
-- Garantir que consiga manter boa postura no computador ao digitar.
+Em vez de dobrar o pulso para cima (comum em teclados tradicionais), a inclinação negativa mantém a **parte superior da mão alinhada ao antebraço** (ou levemente inclinada para baixo), reduzindo a tensão no punho.
 
-### Desvio Ulnar e Radial: evitar!
+**Como usar da melhor forma:**
+- **Teste onde apoiar:** experimente apoiar a base da palma, o antebraço ou usar as almofadas apenas para descansar entre uma digitação e outra.
+- **Evite pressionar diretamente o centro do pulso:** apoiar peso constante bem em cima do nervo do pulso ou travar a mão no apoio para esticar os dedos pode gerar desconforto. O ideal é combinar apoio nos momentos de pausa com movimentos soltos ao digitar.
 
-Ao posicionar a mão no teclado para digitar, queremos mantê-la neutra em relação ao antebraço, para evitar o desvio radial e ulnar que podem causar pressão nos nervos do pulso.
+---
 
-Desvio ulnar e radial são os movimentos mostrados pela imagem abaixo.
+## 6. Bons hábitos no dia a dia
 
-![Exemplo](/img/desvio_ulnar_e_radial.png)
+### Pausas e alongamentos
 
-Abaixo estão exemplos de como não posicionar e outro de como posicionar.
+Um bom teclado ergonômico ajuda muito no conforto das longas horas de trabalho, mas não substitui pausas regulares. Levante-se de tempos em tempos, movimente ombros e pescoço e alongue mãos e antebraços.
 
-![Exemplo](/img/exemplo_ruim_posicionamento.jpg)
+- [Vídeo curto com um alongamento de 2 minutos](https://youtu.be/fdD7CgN5FGg?t=129) muito recomendado para prevenir desconfortos nos tendões das mãos e pulsos.
 
-![Exemplo](/img/exemplo_bom_posicionamento.jpg)
+### Apoios de braço da cadeira {#apoios-de-braço-da-cadeira}
 
-### Exemplos de posicionamento das mãos
+![Exemplo de cadeira com apoio de braço](/img/apoio-braco.jpg)
 
-2 principais exemplos de posicionamento sugeridos são:
+Muita gente acha que os apoios de braço da cadeira ajudam na digitação, mas vale testar trabalhar **sem eles** por alguns dias. Em muitas cadeiras, os apoios podem:
+- Bater na mesa e impedir você de aproximar a cadeira o suficiente.
+- Ficar largos demais, forçando você a abrir os braços e tensionar os ombros.
+- Concentrar pressão no cotovelo quando o antebraço não apoia por inteiro (o que pode irritar o nervo ulnar / Síndrome do Túnel Cubital).
 
-- lados próximos, curvados para dentro;
-- lados afastados.
+Se você gostar dos apoios, observe se está apenas relaxando os braços neles nas pausas ou se está dependendo deles com má postura enquanto digita.
 
-### Lados próximos
+---
 
-![Exemplo](/img/teclados_proximos.png)
+<CompartilheSetup />
 
-Acima os lados estão próximos. Repare que os curvei para dentro, pois assim evito desvio ulnar e radial. Além disso, ocupa pouco espaço.
+---
 
-### Lados afastados
+## Próximo passo: personalize o teclado ao seu jeito
 
-![Exemplo](/img/teclados_afastados.png)
+Cada pessoa descobre uma combinação única de posicionamento, inclinação e atalhos que funciona melhor para o próprio corpo.
 
-Acima os lados estão afastados. Dessa forma, consigo me encostar na cadeira e usar os apoios de braço, por exemplo.
+Quando já estiver se sentindo confortável digitando, siga para o próximo guia:
 
-### Ainda mais próximos e horizontal
-
-Você pode também deixá-los muito próximos que nem um teclado convencional.
-
-Pode ser mais fácil para você se adaptar inicialmente e ainda assim ser confortável, por mais que pode não oferecer as mesmas vantagens de ergonomia.
-
-#### Onde coloco o mouse?
-
-Com os lados afastados, uma metade pode ficar onde estaria normalmente o mouse. Nesse caso, você pode experimentar usá-lo entre os lados ou mais para fora, por exemplo.
-
-## Posicionamento para digitação com o Tergo
-
-Considerando que você entendeu como se posicionar corretamente na sua cadeira, vamos discutir maneiras recomendadas de utilizar o teclado Tergo Sofle.
-
-### Posicionamento dos braços
-
-A maneira recomendada de posicionar seus braços é com:
-- Ombros relaxados;
-- Seus braços devem estar posicionado de forma parecida com a imagem anterior de modo que você não sinta que seus músculos do ombro estejam sustentando seus braços abertos (o que pode gerar fadiga);
-- Aproximadamente 90 graus entre o braço e antebraço.
-
-### Posicionamento dos dedos e mãos
-
-Posicione seus dedos na "home row", ou seja, seus indicadores nas teclas com relevo: `F` e `J`. Isto é, mão esquerda com dedos nas teclas `A`, `S`, `D`, `F`, e a direta nas teclas `J`, `K`, `L`, `;`.
-
-Perceba que ao posicionar idealmente os dedos nessas teclas, especialmente o mindinho, você estará com a ponta dos dedos tocando a superfície das teclas e com a mão curvada para dentro, como se fosse uma garra.
-
-Exemplo dos dedos nas teclas conforme sugerido anteriormente.
-
-![Exemplo Mão Garra](/img/mao_garra.jpg)
-
-Por outro lado, pode ser que você prefira deixar a mão mais alongada e pressionar as teclas com a região da digital dos dedos. A consequência disso é que o mindinho, em especial, ficará mais para baixo da tecla onde ele deveria normalmente estar, ou seja, provavelmente ficando mais perto da tecla com letra Z do que da letra A.
-
-Exemplo da mão mais estendida. Note a posição em que o mindinho ficou.
-
-![Exemplo Mão Estendida](/img/mao_estentida.jpg)
-
-#### Polegares
-
-Dependendo do tamanho das suas mãos o polegar irá cair naturalmente sob uma das teclas dos dedões. Em especial, a penúltima.
-
-Experimente pressionar essa tecla com o seu dedão. Experimente pressioná-la com diversas regiões do dedão para entender qual exige menos força e qual se adapta melhor para você.
-
-Utilizar a lateral da ponta do dedão é o mais comum e mais fácil de se adaptar.
-
-Abaixo encontra-se um exemplo ilustrativo de um possível posicionamento.
-
-![Exemplo Dedão](/img/mao_dedao.jpg)
-
-:::tip
-Uma dica para evitar que você perca referência de qual tecla seu dedão está durante a fase de adaptação à digitação nele é substituir a keycap dessa tecla pela tecla "5" que vem em kits de keycaps que incluem teclado numérico, pois essa tecla possui um **relevo** (assim com as teclas `F` e `J`) que ajudará você a se guiar.
-:::
-
-## Como digitar
-
-### Touch Typing
-
-![Exemplo](/img/touch-typing.png)
-
-"Touch Typing" é vista como a maneira recomendada de digitar mesmo em teclados convencionais.
-
-Resume-se a digitar sem olhar para o teclado e com 1 ou 2 colunas dedicadas para cada dedo da mão (exceto polegares). É um equilibrio entre aproveitar a maiora dos dedos das mãos e ter velocidade.
-
-Ao mesmo tempo, é importante destacar que variações dessa técnica podem funcionar até melhor para cada um. Você verá mais detalhes nas dicas mais abaixo.
-
-### Pratique a digitação!
-
-Recomenda-se ler o restante deste guia e usá-lo também como referência enquanto pratica a digitação.
-
-É hora de praticar para ficar proficiente no teclado e na digitação!
-
-#### Como praticar
-
-- Recomendamos separar cerca de 10 minutos por dia para treinos focados.
-- Você não precisa substituir totalmente seu teclado pelo Tergo Sofle no primeiro dia. A adaptação é progressiva, e você pode alterar entre o uso dos seus teclados.
-- Inicie com testes de digitação que não usem muitos acentos ou símbolos especiais, para que você se acostume com o layout geral de teclas primeiramente, e então insira-os na sua rotina
-
-#### Sites indicados para praticar digitação
-
-![Exemplo](/img/monkeytype.png)
-*Exemplo de site: Monkeytype*
-
-Abaixo estão alguns sites que podem ajudar. Escolha com base no que melhor se adapta a você
-
-- **[TypingClub](https://www.typingclub.com/)**: oferece cursos guiados, com lições progressivas e foco em quem está aprendendo Touch Typing do zero ou revisando a técnica. **Pode ser meio lento, então recomenda-se pular para testes mais avançados caso queira ser mais objetivo.**
-- **[Monkeytype](https://monkeytype.com/)**: permite praticar diversas linguagens, **inclusive linguagens de programação**. Ótimo para melhorar **velocidade** e praticar como você realmente escreve no dia a dia (código, textos longos, etc.).
-- **[Keybr](https://www.keybr.com/)**: gera combinações de letras e palavras pensadas para treinar exatamente as teclas que você mais erra. Excelente para melhorar **precisão** e corrigir vícios de digitação.
-- **[Typingcore](https://www.typingcore.com/portugues/teste)**: testes rápidos, em português. Site mais simples. Permite especificar teste sem acentos.
-
-De forma geral, **se você está começando do zero com Touch Typing**, use o TypingClub como principal.  
-**Se já sabe digitar, mas erra muito certas colunas/teclas**, use o Keybr para treinos focados.  
-**Se já está começando a se sentir confortável e confiante e quer ganhar velocidade e consistência**, use o Monkeytype.
-
-## Dicas e curva de aprendizado
-
-### O Uso do Mindinho em Touch Typing
-
-Dependendo da maneira que você posiciona seus dedos nas teclas, você vai reparar que os mindinhos podem ter dificuldade de alcançar certas teclas, como o `Q` e `P`.
-
-Isto é notável na foto mais acima que mostra a mão posicionada de forma estendida, na sessão de [posicionamento dos dedos e mãos](#posicionamento-dos-dedos-e-mãos).
-
-Uma alternativa recomendada é optar pelos dedos anelares para alcançarem essas teclas, reposicionar as mãos no teclado, ou digitar com flutuação das mãos.
-
-### Experimente flutuar as mãos
-
-Mesmo o teclado sendo pensado para que as teclas fiquem todas ao alcance das mãos, você pode reparar que, para alcançar certas teclas, caso você mantenha os pulsos apoiados na mesa e dependendo do posicionamento da sua mão nas teclas, seus dedos podem fazer movimentos estranhos e seus pulsos rotações.
-
-Por exemplo: você pode ter que esticar muito ou retrair muito o dedo para alcançar as teclas mais a cima e mais abaixo em uma mesma coluna.
-
-Quando você digita flutuando as mãos, ou seja, sem apoiar os pulsos na mesa enquanto digita, o movimento dos pulsos se torna mínimo e você passa a responsabilidade para alcançar certas teclas para o movimento dos braços.
-
-Por isso, **é interessante misturar as técnicas de Touch Typing com a flutuação das mãos**.
-
-<i>Caso queira mais embasamento teórico do porquê disso, [este artigo](https://www.tifaq.org/articles/keyboard_retraining-junjul99-kahan&griffin.html) discute sobre como flutuar as mão faz mais sentido e trás mais vantagens do que apoiar os pulsos e seguir restritamente as regras de Touch Typing.</i>
-
-#### Isso não vai deixar meus braços cansados?
-
-Caso você siga os conselhos da maneira ideal de posicionar seus braços em relação ao seu corpo, seus músculos do braço estarão sendo minimamente forçados.
-
-Além disso, na prática, passamos boa parte do tempo pensando e deixando os braços relaxados na mesa, então o tempo efetivo que você estará digitando é menor.
-
-### Curva de aprendizado
-
-Minha experiência e de diversos outros usuários em relação a se adaptar ao design do Tergo Sofle costuma relatar que **em cerca de 1 mês** você volta a digitar na velocidade que digitava antes de começar a utilizar o teclado ergonômico.
-
-Você não precisa fazer a mudança imediata de parar de usar o seu teclado convencional e usar 100% do tempo o Tergo. Na primeira semana é normal que você tenha uma velocidade de digitação mais lenta.
-
-Nas primeiras práticas, a tendência é você se acostumar com o posicionamento das teclas e entender com quais dedos você pressionará cada uma.
-
-Depois disso, acaba sendo questão de gerar mais memória muscular para criar velocidade.
-
-O sistema de camadas de teclas também requer prática para seu cérebro se acostumar com o posicionamento de cada tecla nas outras camadas.
-
-Há diversos relatos de usuários que começaram a usar teclados ergonômicos divididos e aprenderam a digitar corretamente. Um exemplo recente que vi foi o seguinte:
-
-:::note
-_"Quando mudei (de teclado), coloquei algo para ouvir em segundo plano e fiz testes de digitação de 20 a 40 minutos por dia. Eu sei que parece chato pra caramba, mas é meio pacífico e meditativo. Em cerca de duas semanas, eu estava totalmente proficiente. Pode levar mais ou menos tempo, mas compare isso com o tempo que você levou para aprender a digitar quando era criança e usou um computador pela primeira vez. Um pouco de dedicação no início compensa muito rapidamente."_
-
-_Comentário traduzido [dessa postagem](https://www.reddit.com/r/ErgoMechKeyboards/comments/1ed0i6j/this_is_embarrassing/)._
-:::
-
-#### Como treinar
-
-Uma sugestão é fazer diariamente treinos de digitação com Touch Typing como dito na sessão de ["pratique a digitação"](#pratique-a-digitação), de 10 minutos por exemplo, caso queira ter uma mudança gradual.
-
-### Vou esquecer como usar um teclado tradicional?
-
-Não!
-
-Seu cérebro cria memória muscular de como utilizar ambos teclados. A mudança entre eles requer um pequeno momento para ele relembrar como utilizar corretamente cada layout.
-
-Mas mesmo assim você pode levar seu Tergo para onde quiser e sempre ter as vantagens de utilizá-lo com você, dado ser compacto e compatível com qualquer sistema.
-
-### Sistema de Camada de Teclas
-
-Lembre-se de que você pode configurar as teclas de todas camadas usando o software do seu teclado. Assim, adapte as camadas de teclas para o que ficar mais confortável para você.
-
-:::tip
-Serão dadas mais dicas e sugestões sobre isso no próximo guia, o de customizações.
-:::
-
-Mas quando criar ou modificar alguma camada de teclas tenha em mente a seguinte dica: é interessante deixar os botões utilizados com mais frequência o mais próximo possível da home row, pois assim você minimizará o movimento das mãos e dedos para alcançar essas teclas.
-
-## Inclinação dos Lados
-
-![Exemplo](/img/laterais-inclinadas.jpg)
-
-Inclinar os lados diminui a tensão nos antebraços e pulso causadas pela pronação das mãos. É muito interessante de experimentar. Segundo relatos lidos, também pode fornecer alivio imediato para quem já possui problemas ou dores decorrentes da digitação tradicional, assim como mouses verticais.
-
-### Fica mais dificil de digitar?
-
-Não necessariamente. A maior diferença é que inclinar os lados faz com que de maneira geral o teclado fique mais alto e assim você precisa ajustar a altura das mãos.
-
-Além disso, caso você não queira digitar flutuando as mãos, os apoios de pulsos oferecem um ótimo suporte e altura.
-
-### Inclinação frontal utilizando inclinadores laterais
-
-Inclinar o teclado na direção do usuário é o método de inclinação mais convencional para teclados tradicionais.
-
-Isso pode facilitar o alcance das teclas e melhorar o angulo de digitação.
-
-Experimente posicionar o inclinador lateral menor na parte frontal do seu teclado, próximo à região do USB, de forma que o teclado se acomode nele e forneça uma inclinação estável e confortável, conforme exemplo abaixo.
-
-![Exemplo](/img/inclinacao-frontal.jpg)
-
-## Apoios de pulso
-
-![Exemplo](/img/almofadas.jpg)
-
-Os apoios de pulso podem te ajudar em diversos quesitos:
-- ter uma superfície macia para apoiar parte da mão/braço
-- elevar sua mão a uma posição mais alta, potencialmente fornecendo uma **inclinação negativa** para a mão
-
-Para usá-lo, experimente diversas configurações para entender o que funciona melhor para você:
-- Apoiar a palma da mão
-- Apoiar a base da mão
-- Apoiar o pulso
-
-### "Inclinação Negativa"
-
-![Exemplo](/img/negative-tilt.jpg)
-
-Muitas vezes em teclados tradicionais, especialmente os inclinados para frente, temos que inclinar nossa mão para cima para alcançar as teclas.
-
-Isso pode gerar algum grau de pressão no pulso ou já ser desconfortável para alguns usuários.
-
-A inclinação negativa é quando, ao invés de ter que inclinar a mão para cima no caso do teclado ser inclinado para o usuário, você mantém sem inclinação ou com uma inclinação negativa, ou seja, levemente para baixo, deixando a **parte superior da mão alinhada à parte superior do antebraço.
-
-Com um ponto de apoio mais alto em relação ao teclado, como as almofadas laterais, você consegue obter esse efeito. Experimente!
-
-### Potenciais controvérsias do uso do apoio de pulso
-
-Entretanto, apoios de pulso podem ser um tópico controverso.
-
-Os maiores pontos são relacionados às consequências de como você usa eles:
-- apoiar os pulsos ao invés de digitar flutuando
-- possível pressão causada no pulso
-
-### Apoiar os pulsos ao invés de digitar flutuando
-
-Isso pode ter as mesmas consequências que simplesmente apoiar os pulsos na mesa, que é você se acostumar a não mover as mãos e alcançar teclas distantes de modo que geram desvio ultar e radial.
-
-### Pressão causada no pulso?
-
-Caso você use os apoios diretamente sob o pulso, pode ser que você esteja aplicando pressão no nervo que fica no pulso, que é algo que pode vir a gerar problemas.
-
-### Usar ou não usar
-
-Além de ótimos para descansar as mãos quando não está digitando, eles tem potencial de serem confortáveis caso você prefira digitar mantendo as mãos apoiadas de maneira fixa.
-
-Experimente posicionar os apoios nas palmas, no pulso ou nos antebraços e entender o que funciona para você.
-
-## Sugestão de como usar o teclado
-
-### Primeira forma mais fácil de se adaptar
-
-Uma forma inicial de usar o teclado caso queira realizar a mudança de forma gradual é a seguinte.
-
-Ela é pensada para ficar o mais parecida possível com teclados tradicionais, sendo menos disruptiva.
-
-- Metades do teclado paralelas e bem próximas, como se fossem um teclado só
-- [Inclinação frontal](#inclinação-frontal-utilizando-inclinadores-laterais), para ficar semelhante a teclados tradicionais
-- (opcional) almofadas como ponto de apoio para o pulso ou palma
-
-![Exemplo](/img/tergo-proximos.jpg)
-
-:::tip
-Essa configuração não terá todas vantagens de ergonomia que o teclado pode trazer, mas ainda assim deve ser confortável.
-
-Gradualmente experimente ir inclinando os lados e afantando-os.
-:::
-
-## Inverter teclas da linha mais abaixo: ganhando conforto de forma simples
-
-Teclas tradicionais costumam ter curvatura na sua superfície, que não é o caso nas _low profiles_.
-
-Você tende a obter ótimo contorto se inverter as teclas da linha mais debaixo de teclas do seu teclado.
-
-Assim, a superfície delas ficará mais confortável para seu dedão se apoiar e pressionar.
-
-:::note
-
-Não fazemos isso por padrão nos teclados enviados por 2 motivos:
-- O texto ao contrário pode gerar dúvidas no usuário
-- A iluminação RGB ficará fraca na tecla invertida
-
-:::
-
-:::tip
-
-Experimente também trocar a tecla maior por uma tecla pequena e aplicar a mesma técnica de inverter, que nem na imagem abaixo.
-
-:::
-
-Veja o exemplo abaixo:
-
-![Exemplo](/img/teclas-ao-contrario.jpg)
-
-## Ergonomia e bons hábitos em geral
-
-### Alongamentos e descansos!
-
-Um bom equipamento ergonomico contribui para o conforto do seu trabalho durante as longas jornadas do dia a dia, porém não deixa de haver a necessidade de pausas para alongamentos e descansos.
-
-Faça pausas, alonge seu corpo. Faça alogamentos para os tendões das suas mãos e braços. Procure massagens para aumentar o fluxo sanguíneo nas suas mãos e pulso.
-
-E claro, exercícios e bons hábitos de vida tendem a contribuir para sua vida em geral.
-
-Não me aprofundarei neste tópico dado não ser especialista da área médica, mas cuide do seu corpo e saúde, mesmo que seja para prevenir de problemas que você ainda não tem.
-
-#### Alongamento rápido para minimizar problemas de síndrome do túnel de carpo e tendinite
-
-[Este video que mostra um alongamento de 2 minutos a ser feito diariamente](https://youtu.be/fdD7CgN5FGg?t=129) se demonstra popular nas comunidades de ergonomia. É simples de fazer, basta criar o hábito e compromisso. Porém existem muito mais vídeos como esse que valem a pena serem assistidos.
-
-### Controvérsia do Uso do Apoio de Braço da Cadeira
-
-![Exemplo](/img/apoio-braco.jpg)
-
-É comum o apoio de braço das cadeiras ser vendido como algo ideal para apoiar os braços durante a digitação. Porém pode ser muito pelo contrário.
-
-O ideal para seus braços é: ombros relaxados, braços próximos ao corpo, e aproximadamente 90 graus entre o braço e antebraço.
-
-Experimente fazer isso, sem os apoios de braço, apoiando suas mãos na mesa e deixando seu corpo e cadeira próximos à mesa. A princípio você deve perceber como isso parece natural.
-
-Os problemas principais que você pode perceber com apoios de braço são:
-- Impedem que você consiga aproximar sua cadeira para a mesa (eles podem bater na mesa);
-- São lateralmente distantes e forçam você a levantar um pouco horizontalmente seus braços para conseguir apoiar neles;
-- Você não consegue apoiar o antebraço inteiro nele e acaba botando mais pressão no cotovelo (potencial causador da Síndrome do Túnel Cubinal)
-
-Experimente usar sua cadeira com e sem apoio de braços. Entenda o que funciona para você em relação a conforto e preste atenção nos pontos colocados aqui.
-
-Entenda também, caso você use os apoios de braço, se está dependente dele ou se usa ele apenas para descansar. Ou seja, perceba se você está apoiando seu corpo neles ou apenas deixando seus braços relaxarem neles.
-
-## Modificações e Funcionalidades que Contribuem para Ergonomia
-
-O próximo passo da sua jornada é o [Guia de Modificações e Funcionalidades que Contribuem para Ergonomia](MODIFICACOES_E_FUNCIONALIDADES_QUE_CONTRIBUEM_PARA_ERGONOMIA.md).
-
-Nele, você descobrirá como diversas funcionalidades como modificar o layout de teclas ou teclas especiais da tecnologia utilizada pelo Tergo Sofle podem te fornecer uma experiência de digitação mais otimizada e aplicando ideias de ergonomia.
-
-### Busque entender o que funciona para você
-
-Cada usuário tem uma experiência diferente e cada um encontra um layout ou forma de digitar que funciona de forma mais ou menor confortável para seu corpo e uso diário.
-
-O incrível do Tergo Sofle é que ele pode ser usado de muitas maneiras diferentes e com muitas customizações diferentes, sempre com potencial de renovar sua forma de digitar.
-
-A forma certa de usá-lo, no fim, varia para cada usuário.
-Busque entender o que funciona para você.
+👉 **[Modificações e Funcionalidades que Contribuem para Ergonomia](MODIFICACOES_E_FUNCIONALIDADES_QUE_CONTRIBUEM_PARA_ERGONOMIA.md)**

@@ -1,266 +1,256 @@
 ---
-sidebar_label: 'Personalizar funcionalidades'
+sidebar_label: 'Recursos Avançados e Ergonomia'
 sidebar_position: 2
 ---
 
-# Personalizar funcionalidades
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
-Neste guia você descobrirá como diversas funcionalidades como modificar o layout de teclas ou teclas especiais da tecnologia utilizada pelo Tergo Sofle podem te fornecer uma experiência de digitação mais otimizada e aplicando ideias de ergonomia.
+# Recursos Avançados e Ergonomia
 
-## Adapte o layout de teclas para suas necessidades
+Depois que você já se adaptou ao básico do Tergo Sofle, chega a parte mais legal: **moldar o teclado ao seu jeito de trabalhar**. Aqui reunimos ideias e recursos do firmware que reduzem movimentos repetitivos e aumentam seu conforto.
 
-Procure entender que teclas você usa com mais frequência e posicioná-las estrategicamente de forma que seja confortável de usá-las.
-
-Utilize a interface do software de customização para mudar o conteúdo de cada camada de teclas.
-
-A principal dica para ter em mente ao modificar o layout das suas teclas para algo mais otimizado para você é que teclas as mais frequentemente utilizadas devem exigir o mínimo de esforço para serem digitadas.
-
-Isso pode ser alcançado aplicando 3 conceitos:
-- Reposicionar teclas de forma que as teclas mais frequentes fiquem próximas da "home row';
-- Minimizar o número de passos necessários para realizar uma ação;
-- Trocar o dedo escolhido para apertar a tecla.
-
-## Sugestões de adaptações no layout do Tergo Sofle
-
-### Tirar Backspace e Enter dos dedões
-
-Pode ser que você prefira utilizar a tecla "backspace" e/ou "enter" com algum dedo que não seja o dedão.
-
-Dessa forma, você pode colocá-lo(s), por exemplo, na coluna direita, de forma que sejam alcançáveis pelo seu dedo mindinho ou anelar, e usar a nova tecla disponível do dedão, por exemplo, para acessar uma nova camada com símbolos e funcionalidades úteis pra você.
-
-O exemplo abaixo é uma aplicação disso.
-
-![Exemplo](/img/exemplo_camada_base_diferente.svg)
-
-As teclas marcadas em vermelho foram as alteradas em relação ao layout original do Tergo Sofle.
-
-### Criar camadas dedicadas
-
-Complementando o exemplo acima que resultou em novas teclas para o dedão, que tal criar novas camadas?
-
-Você pode criar uma camada só para números (ou deixar a camada do teclado numérico mais facilmente alcançável) de forma que você não precisa usar os números da linha de teclas superior do seu teclado.
-Com eles vagos, você pode colocar novas funcionalidades para cada uma dessas teclas superiores, por exemplo.
-
-### Teclas com duplo comportamento
-
-Essa é uma das funcionalidades mais úteis e interessantes do teclado Tergo.
-
-Como funciona: ao clicar, você tem a tecla. Ao segurar, ela faz outra coisa, como, por exemplo, mudar de camada.
-
-Veja os exemplos abaixo.
-
-### Colocar duplo comportamento nas teclas extras abaixo das telas
-
-Por padrão, há 2 teclas abaixo da região das telas que servem para mudar a camada do seu teclado: uma vai para a camada de mídia ao ser segurada, e a outra para a camada de ajustes, conforme foto abaixo.
-
-![Exemplo](/img/teclas-embaixo-da-tela.png)
-
-Que tal modificarmos para que, quando eu apenas clicar nelas (ao invés de segurar), elas façam alguma outra coisa?
-
-Como, por exemplo, uma pode ser usada para ativar o CapsLock. A outra para tirar _print_ da tela.
-
-Para isso, ficamos com o exemplo abaixo:
-
-![Exemplo](/img/teclas-embaixo-da-tela-depois.png)
-
-:::note
-No Vial (software da versão com fio), para fazer isso, basta ir para o submenu de teclas `layers` e colocar no lugar das teclas a tecla `LT` seguida do número da camada de destino que você quer que seja ativada ao segurar a tecla. Em seguida, você poderá escolher qual tecla por padrão será ativada ao simplesmente clicar a tecla.
+:::tip Não precisa aplicar tudo de uma vez
+Este guia vai das ideias mais simples até conceitos avançados. Escolha **apenas 1 ou 2 sugestões** que façam sentido para a sua rotina, teste por alguns dias e só avance para a próxima quando estiver confortável.
 :::
 
-:::note
-Já é suportado pelo ZMK Studio (software da versão sem fio) esta funcionalidade. Entenda a funcionalidade vendo a documentação do ZMK sobre [Mod-Tap](https://zmk.dev/docs/keymaps/behaviors/mod-tap), [Layer-Tap](https://zmk.dev/docs/keymaps/behaviors/layers#layer-tap) e [Hold-Tap](https://zmk.dev/docs/keymaps/behaviors/hold-tap).
-:::
+## Os 3 princípios de um bom layout
 
-### Colocar duplo comportamento nas teclas do dedão para mudar de camada
+Toda personalização ergonômica parte de três objetivos simples:
+1. **Aproximar o que você mais usa da Home Row** (a fileira central onde seus dedos já descansam).
+2. **Reduzir o número de cliques** para ações que você repete o tempo todo.
+3. **Distribuir melhor o esforço entre os dedos**, tirando sobrecarga dos dedos mínimos e aproveitando os polegares.
 
-Que tal adicionar duplo comportamento para as teclas mais próximas do seu dedão: `espaço` e `backspace`.
+### O que já dá para configurar direto pelo software?
 
-Repare nessas teclas comentadas no exemplo abaixo.
+| Recurso | Com fio (Vial) | Sem fio / Wireless (ZMK Studio) |
+|---|---|---|
+| Rearranjar teclas e camadas | ✅ Interface visual | ✅ Interface visual |
+| Duplo comportamento (Tap-Hold / Home Row Mods) | ✅ Interface visual | ✅ Interface visual |
+| Tecla + modificador em 1 clique | ✅ Interface visual | ✅ Interface visual |
+| Macros | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
+| Combos | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
+| Knobs (encoders) | ✅ Interface visual | 🛠️ Via [código-fonte](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md) *(previsto no futuro)* |
 
-![Exemplo](/img/exemplo_tap_hold_layer.svg)
+*(Você pode acompanhar o que o ZMK Studio já suporta na [lista oficial de recursos](https://zmk.dev/docs/features/studio).)*
 
-Há 2 exemplos disso na camada especial do modo adepto, nas teclas do dedão esquerdo. Use-os como referência no software de customização.
+---
 
-:::note
-No Vial (software da versão com fio), para fazer isso, resumidamente, abra o submenu de teclas "Layers" e coloque no lugar da tecla que você quer substituir o botão com nome `LT` seguido de um número que representa a camada de destino que você quer ativar ao segurar a tecla. Em seguida, escolha a tecla que será ativada caso você simplesmente clique a tecla.
-:::
+## 1. Comece pelo simples: rearranjar teclas e camadas
 
-## Reposicionar teclas de forma que as teclas mais frequentes fiquem próximas da "home row"
+### Aproximar símbolos frequentes da Home Row {#reposicionar-teclas-de-forma-que-as-teclas-mais-frequentes-fiquem-próximas-da-home-row}
 
-O exemplo mais básico para você aplicar esse ponto pode ser rearranjar o posicionamento de símbolos na camada de símbolos e navegação.
+Um ótimo primeiro ajuste é abrir a camada de **Símbolos e Navegação** no software do teclado e mover os símbolos que você mais digita (como `( )`, `{ }`, `[ ]`, `=`, `-` ou `/`) para posições logo sob os dedos na fileira central. Assim, seus dedos quase não precisam viajar quando você entra na camada.
 
-Experimente trocar teclas da camada de forma que fique otimizado para que você tenha os símbolos que você usa com mais frequência pertos da home row, que é onde seus dedos descançam normalmente.
+### Liberar teclas do dedão e criar camadas dedicadas
 
-Assim, você minimiza a necessidade de ter que movê-los ao entrar na camada para digitar essas teclas.
+Os polegares são dedos fortes e muito confortáveis de usar. Se você preferir deixar `Backspace` ou `Enter` na coluna da direita (para o mindinho ou anelar), ganha teclas livres no dedão para ativar novas camadas úteis.
 
-### Home Row Mod
+No exemplo abaixo, as teclas destacadas em vermelho mostram uma reorganização da camada base:
 
-Um exemplo de aplicação muito popular desse conceito é o "home row mod", que adiciona duplo comportamento às teclas da "home row" (que são as teclas `A, S, D, F` e `J, K, L, ;`), de forma que:
-- Clicá-la te fornece o caracter (como esperado normalmente)
-- E segurá-la faz com que ela funcione como um modificador: SHIFT, CTRL, ALT e WIN/CMD.
+![Exemplo de camada base reorganizada](/img/exemplo_camada_base_diferente.svg)
 
-![Exemplo](/img/exemplo_home_row_mod.svg)
+Com uma tecla livre no dedão, você pode, por exemplo, deixar a **camada numérica** bem fácil de alcançar e liberar toda a fileira superior de números para outros atalhos.
 
-Esta é uma funcionalidade que já vem configurada na camada do modo Adepto (camada 1). Experimente mudar o teclado para o modo adepto, como explicado no manual do Tergo Sofle. Então, por exemplo, segure a letra `F` (que assim se comportará como se você estivesse segurando o `Shift`) e clique em uma letra, como a `U`, para ter o caracter maiúsculo.
+---
 
-Com isso, você não precisa mover os dedos para alcançar esses modificadores que normalmente ficam nas laterais do teclado.
+## 2. Teclas com duplo comportamento (Tap-Hold)
 
-_Como isto funciona é explicado com mais detalhes no próximo guia._
+Este é um dos recursos mais poderosos do Tergo Sofle: **uma mesma tecla faz duas coisas diferentes**:
+- **Toque rápido (Tap):** envia uma tecla comum (ex.: `Espaço` ou `CapsLock`).
+- **Segurar (Hold):** ativa outra função enquanto estiver pressionada (ex.: muda de camada ou funciona como `Shift` / `Ctrl`).
 
-## Minimizar o número de passos necessários para realizar uma ação
+Veja três aplicações muito populares, da mais simples à mais avançada:
 
-### Tecla + modificador em um só clique
+### Exemplo A: aproveitar as duas teclas abaixo das telas
 
-Se você usa com muita frequência alguma funcionalidade, como, por exemplo "Ctrl + Seta para o lado" (que resulta em pular uma palavra para a esquerda ou direita), você pode programar uma tecla para fazer esses passo com um só clique, na própria interface do software de customização.
+Por padrão, as duas teclas logo abaixo das telas servem apenas para mudar de camada ao segurar (Mídia e Ajustes):
 
-Há um exemplo disso aplicado na camada de símbolos e navegação. Repare nas teclas abaixo de onde seriam as setas (Left e Right).
+![Teclas abaixo das telas na configuração padrão](/img/teclas-embaixo-da-tela.png)
 
-![Exemplo](/img/exemplo_tecla_control_seta.png)
+Com duplo comportamento, você pode dar uma função útil para o **toque rápido** nelas (por exemplo, `CapsLock` de um lado e `Print Screen` do outro), mantendo a troca de camada quando você **segura**:
 
-:::note
-No Vial (software da versão com fio), para fazer o que foi feito no exemplo acima, você pode usar as teclas especiais disponível no submenu "Quantum". Para entender o que cada tecla desse menu faz, você pode [consultar este trecho da documentação oficial do firmware QMK](https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md#modifiers-modifiers).
-:::
+![Teclas abaixo das telas com duplo comportamento](/img/teclas-embaixo-da-tela-depois.png)
 
-:::note
-Já é suportado pelo ZMK Studio (software da versão sem fio) esta funcionalidade.
-:::
+### Exemplo B: trocar de camada segurando as teclas do dedão
+
+Você também pode adicionar troca de camada ao segurar teclas muito usadas do dedão, como `Espaço` e `Backspace`:
+
+![Exemplo de Tap-Hold nas teclas do dedão](/img/exemplo_tap_hold_layer.svg)
+
+*Dica: o **Modo Adepto** (camada 1) já traz dois exemplos disso prontos nas teclas do dedão esquerdo para você olhar no software e usar como referência.*
+
+### Exemplo C: Home Row Mods (modificadores na fileira central)
+
+Muito popular em teclados ergonômicos, o **Home Row Mod** coloca `Shift`, `Ctrl`, `Alt` e `Win/Cmd` no comportamento de **segurar** das teclas da fileira central (`A, S, D, F` e `J, K, L, ;`), enquanto o **toque rápido** continua digitando as letras normalmente:
+
+![Exemplo de Home Row Mods](/img/exemplo_home_row_mod.svg)
+
+Isso elimina a necessidade de esticar o dedo mínimo até as bordas do teclado para usar modificadores.
+
+**Quer testar agora sem configurar nada?** Ative o **Modo Adepto** (segure a tecla da camada de ajustes e pressione `C`). Em seguida, experimente segurar a tecla `F` (que age como `Shift`) e apertar `U`: sairá um `U` maiúsculo!
+
+### Como configurar duplo comportamento
+
+<Tabs groupId="keyboard-version">
+  <TabItem value="vial" label="Com fio (Vial)" default>
+
+No **Vial**, abra o submenu **Layers** e selecione o bloco `LT` seguido do número da camada que deseja ativar ao segurar (por exemplo, `LT 2`). Depois, clique no espaço interno do bloco para escolher qual tecla será enviada no toque rápido.
+
+  </TabItem>
+  <TabItem value="zmk" label="Sem fio (ZMK Studio)">
+
+O **ZMK Studio** já suporta duplo comportamento direto na interface visual. Para entender cada variação, consulte a documentação oficial do ZMK sobre [Mod-Tap](https://zmk.dev/docs/keymaps/behaviors/mod-tap), [Layer-Tap](https://zmk.dev/docs/keymaps/behaviors/layers#layer-tap) e [Hold-Tap](https://zmk.dev/docs/keymaps/behaviors/hold-tap).
+
+  </TabItem>
+</Tabs>
+
+---
+
+## 3. Menos cliques por ação: atalhos, macros e combos
+
+### Tecla + modificador em um único clique
+
+Se você usa toda hora um atalho como `Ctrl + ←` ou `Ctrl + →` (para pular palavras rapidamente), pode colocar essa combinação inteira em uma única tecla.
+
+Na camada de **Símbolos e Navegação** do seu teclado já existe um exemplo pronto logo abaixo das setas esquerda e direita:
+
+![Exemplo de tecla com Ctrl + seta configurada](/img/exemplo_tecla_control_seta.png)
+
+<Tabs groupId="keyboard-version">
+  <TabItem value="vial" label="Com fio (Vial)" default>
+
+No **Vial**, essas combinações ficam no submenu **Quantum**. Para ver o que cada código significa, consulte a [documentação oficial de modificadores do QMK](https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md#modifiers-modifiers).
+
+  </TabItem>
+  <TabItem value="zmk" label="Sem fio (ZMK Studio)">
+
+Já é suportado diretamente na interface do **ZMK Studio**: ao editar uma tecla, basta adicionar o modificador desejado junto à tecla principal.
+
+  </TabItem>
+</Tabs>
 
 ### Macros
 
-Com a ajuda de macros, você pode ser ainda mais criativo.
+Macros disparam **sequências inteiras de teclas** com um único clique (simultâneas ou em ordem). Um exemplo prático é abrir o Gerenciador de Tarefas do Windows (`Ctrl + Shift + Esc`) apertando apenas uma tecla:
 
-Macros simulam sequências de ações, como pressionar teclas específicas simultaneamente ou uma após a outra.
+![Exemplo de macro configurada](/img/exemplo_macro.png)
 
-Um exemplo mostrado é abrir o gerenciador de tarefas do Windows, por exemplo, por meio de segurar o `Ctrl`+`Shift` e clicar `ESC`:
+<Tabs groupId="keyboard-version">
+  <TabItem value="vial" label="Com fio (Vial)" default>
 
-![Exemplo](/img/exemplo_macro.png)
+No **Vial**, crie suas macros no submenu **Macros** e depois atribua a macro criada (ex.: `M0`, `M1`) a qualquer tecla. Veja ideias na [documentação de macros do Vial](https://get.vial.today/manual/macros.html#examples).
 
-:::note
-No Vial (software da versão com fio), há vários exemplos de aplicações que você pode ver na [documentação do Vial sobre macros](https://get.vial.today/manual/macros.html#examples).
-Você pode criar macros pelo submenu "Macros" no software Vial.
-:::
+  </TabItem>
+  <TabItem value="zmk" label="Sem fio (ZMK Studio)">
 
-:::note
-No ZMK Studio (software da versão sem fio), até a data de escrita desta documentação, ainda não é possível customizar isso pelo software. É necessário modificar o código-fonte. Para isso, você pode consultar o guia de [como modificar o código fonte (ZMK)](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
-É previsto que o ZMK Studio venha a suportar isso no futuro. Isso pode ser visto na [lista de funcionalidades previstas do ZMK Studio](https://zmk.dev/docs/features/studio).
-:::
+Ainda não está disponível na interface do ZMK Studio (está previsto para futuras atualizações). Por enquanto, pode ser configurado editando o código-fonte pelo [guia de modificação do firmware Wireless](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
 
-### Combos
+  </TabItem>
+</Tabs>
 
-Clique duas ou mais teclas ao mesmo tempo e tenha como resultado uma outra tecla.
+### Combos {#ideias-de-combos}
 
-Um exemplo de aplicação é fazer com que pressionar 2 teclas ao mesmo tempo resultem em teclas especiais como Enter, Backspace, ou mesmo Capslock.
+Um **combo** aciona uma ação diferente quando você pressiona **duas ou mais teclas ao mesmo tempo**. Como você usa teclas que já estão debaixo dos dedos, quase não há deslocamento das mãos.
 
-### Ideias de combos
+**Ideias para testar:**
+- `R + U` juntos → ativar `CapsLock` (veja o exemplo abaixo)
+- `W + E + R` juntos → `Espaço`
+- `U + I + O` juntos → `Backspace`
 
-Experimente, por exemplo, fazer um macro que ative Capslock ao clicar `R` e `U`, que são 2 teclas que sempre estão próximas aos seus dedos.
+![Exemplo de combo R + U para CapsLock](/img/exemplo_combo.png)
 
-![Exemplo](/img/exemplo_combo.png)
+<Tabs groupId="keyboard-version">
+  <TabItem value="vial" label="Com fio (Vial)" default>
 
-Ou então,
+No **Vial**, configure no submenu **Combos**. Saiba mais na [documentação de combos do Vial](https://get.vial.today/manual/combos.html).
 
-que tal `W`+`E`+`R` para ativar o `espaço` e `U`+`I`+`O` para ativar o `backspace`?
+  </TabItem>
+  <TabItem value="zmk" label="Sem fio (ZMK Studio)">
 
-:::note
-No Vial (software da versão com fio), você pode criar combos pelo submenu "Combos". Saiba mais vendo a [documentação do Vial sobre combos](https://get.vial.today/manual/combos.html).
-:::
+Ainda não está disponível na interface do ZMK Studio. Para criar combos na versão sem fio, siga o [guia de modificação do código-fonte Wireless](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
 
-:::note
-No ZMK Studio (software da versão sem fio), até a data de escrita desta documentação, ainda não é possível customizar isso pelo software. É necessário modificar o código-fonte. Para isso, você pode consultar o guia de [como modificar o código fonte (ZMK)](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
->
-É previsto que o ZMK Studio venha a suportar isso no futuro. Isso pode ser visto na [lista de funcionalidades previstas do ZMK Studio](https://zmk.dev/docs/features/studio).
-:::
+  </TabItem>
+</Tabs>
 
-## Knob (opcional): Para que usar?
+---
 
-Os knobs, também conhecidos como "encoders", "botões giratórios" ou "potenciômetros", permitem que você tenha funcionalidades ao girá-los no sentido horário ou anti-horário.
+## 4. Knobs / botões giratórios (opcional)
 
-Essas funcionalidades podem ser teclas ou combinações de teclas.
+Se o seu Tergo Sofle possui **knobs** (também chamados de encoders ou botões giratórios), você pode atribuir qualquer tecla ou atalho ao giro no sentido horário e anti-horário.
 
-Knobs vem configurados por padrão para ajustar volume ou rolar página (PageUp/PageDown).
+Por padrão, eles vêm configurados para controlar **volume** ou **rolar a página** (`PageUp` / `PageDown`), mas você pode personalizar para:
+- **Zoom:** `Ctrl + +` e `Ctrl + -`
+- **Rolagem suave:** `PageUp` / `PageDown` ou `MouseScrollUp` / `MouseScrollDown`
+- **Alternar abas no navegador:** `Ctrl + Tab` e `Ctrl + Shift + Tab`
+- **Brilho do RGB** (na versão com fio)
+- **Avançar / voltar** faixas de mídia, histórico ou linha do tempo em editores
 
-Algumas dicas de customizações para utilizar os encoders:
-- Volume
-- Zoom (`Ctrl` + `+` e `Ctrl` + `-`)
-- Rolar página (PgUp/PgDown ou então MouseScrollUp/MouseScrollDown)
-- Alternar abas no navegador (`shift+tab` e `ctrl+shift+tab`). Experimente esses atalhos no seu teclado
-- Regular brilho RGB
-- Avançar/Voltar coisas em geral, simulando setas ou botões de mídia
+<Tabs groupId="keyboard-version">
+  <TabItem value="vial" label="Com fio (Vial)" default>
 
-:::note
-No Vial (software da versão com fio), você pode customizar isso na página principal.
-:::
+No **Vial**, basta clicar nas setas de giro do knob diretamente na tela principal do layout.
 
-:::note
-No ZMK Studio (software da versão sem fio), até a data de escrita desta documentação, ainda não é possível customizar isso pelo software. É necessário modificar o código-fonte. Para isso, você pode consultar o guia de [como modificar o código fonte (ZMK)](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
+  </TabItem>
+  <TabItem value="zmk" label="Sem fio (ZMK Studio)">
 
-É previsto que o ZMK Studio venha a suportar isso no futuro. Isso pode ser visto na [lista de funcionalidades previstas do ZMK Studio](https://zmk.dev/docs/features/studio).
-:::
+A configuração de knobs ainda não está disponível na interface do ZMK Studio, mas pode ser alterada pelo [guia de modificação do código-fonte Wireless](../guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md).
 
-## layouts de teclas além do QWERTY
+  </TabItem>
+</Tabs>
 
-Uma das aplicações da ideia de reposicionar as teclas como comentado [mais acima neste guia](#reposicionar-teclas-de-forma-que-as-teclas-mais-frequentes-fiquem-próximas-da-home-row) (e que exige mais sair da zona de conforto) é reposicionar as letras do seu teclado de forma a otimizar sua digitação.
+---
 
-A ideia por trás é super interessante, mesmo que não pretenda experimentar.
+## 5. Para ir além: layouts alternativos e Miryoku
 
-Já se perguntou o porquê do layout das suas teclas ser do jeito que ele é? Ou seja, por que os caracteres QWERTY ficam um ao lado do outro, por exemplo?
+Esta seção é totalmente opcional, mas muito interessante para quem gosta de explorar o universo dos teclados ergonômicos.
 
-### Layout de teclas QWERTY
+### Layouts de letras além do QWERTY
 
-![Exemplo](/img/layout_qwert.png)
+O layout **QWERTY** foi herdado das máquinas de escrever antigas e não foi desenhado pensando no conforto moderno das mãos. Por isso surgiram layouts alternativos que concentram as letras mais usadas na Home Row:
 
-Não há uma resposta exata, mas foi algo que surgiu junto à máquina de escrever, e que foi historicamente herdado e é utilizado até hoje.
+<Tabs>
+  <TabItem value="qwerty" label="QWERTY (tradicional)" default>
 
-Ele não parece ter sido criado pensando em uma digitação otimizada e confortável.
+![Mapa de teclas QWERTY](/img/layout_qwert.png)
 
-Uma das teorias é que ele foi feito justamente para deixar o digitador mais lento, de forma a minimizar problemas nos mecanismos da máquina de escrever por digitar teclas muito próximas de forma rápida.
+Layout padrão herdado das máquinas de escrever (uma das teorias conhecidas é que foi organizado para evitar que teclas adjacentes emperrassem quando digitadas rápido demais).
 
-Visto isso, há diversos layouts criados pensando em otimizar a digitação. Vou te resumir 2 principais populares.
+  </TabItem>
+  <TabItem value="dvorak" label="Dvorak">
 
-#### Layout de teclas Dvorak
+![Mapa de teclas Dvorak](/img/layout_dvorak.png)
 
-![Exemplo](/img/layout_dvorak.png)
+Criado em 1930 para reduzir movimentos desconfortáveis e alternar melhor o uso entre as duas mãos.
 
-Antigo, criado em 1930 por Dvorak, mas já trazia melhorias em relação QWERTY, com a ideia de minimizar movimentos estranhos para combinações normalmente usadas de teclas.
+  </TabItem>
+  <TabItem value="colemak" label="Colemak">
 
-#### Layout de teclas Colemak
+![Mapa de teclas Colemak](/img/layout_colemak.png)
 
-![Exemplo](/img/layout_colemak.png)
+Criado em 2006, combina ideias do Dvorak mantendo vários atalhos populares do QWERTY (`Ctrl + Z/X/C/V`) nos mesmos lugares, o que facilita a transição.
 
-Criado em 2006. Pega pontos positivos do Dvorak e do QWERTY, e otimiza posicionamento das teclas baseado na língua inglesa.
+  </TabItem>
+</Tabs>
 
-_Fonte e mais detalhes comparando no site: https://typingdonewell.com/blog/dvorak-vs-colemak-in-depth-comparison-with-my-own-tests/_
+*Quer se aprofundar na comparação? Veja [este comparativo detalhado entre Dvorak e Colemak](https://typingdonewell.com/blog/dvorak-vs-colemak-in-depth-comparison-with-my-own-tests/).*
 
-## Layout popular otimizado para poucas teclas: Miryoku
+### Inspiração minimalista: Miryoku
 
-Um layout altamente popular na comunidade de teclados ergonômicos é o [Miryoku](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#layers).
+O **[Miryoku](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#layers)** é um layout famoso na comunidade por usar pouquíssimas teclas físicas, combinando camadas bem pensadas, teclas nos polegares e Home Row Mods.
 
-Ele foi pensado para usar pouquissimas teclas, utilizando altamente do sistema de camadas de teclas e teclas com duplo comportamento.
+Para ler a imagem abaixo, observe o texto colorido na parte inferior de cada **tecla do dedão**: ele indica qual camada é ativada ao segurar aquela tecla (por exemplo, segurando **Nav** em azul claro, as teclas assumem as funções marcadas em azul claro). Você também pode ver cada camada separadamente [clicando aqui](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#layers).
 
-Ele aplica diversos conceitos:
-- Utilização de um layout compacto, com poucas teclas
-- Teclas com duplo comportamento que ao serem seguradas alteram funcionalidades do teclado
-- Utilização das teclas do dedão para alteração das camadas
-- Entre outros.
+![Visão geral do layout Miryoku](/img/miryoku.png)
 
-Caso queira ver cada camada individualmente para se inspirar e entender melhor, [clique aqui](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#layers).
+---
 
-:::tip
-Para entender a imagem abaixo, recomendo vê-las separadas [clicando aqui](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#layers). Mas interpretá-la, repare nos textos que ficam na parte debaixo das **teclas do dedão**. O texto indica qual camada será ativada ao segurar a tecla. Assim, por exemplo, ao segurar a "Nav" (que tem cor azul claro), as funcionalidades das teclas mudarão para teclas de navegação (marcadas também na cor azul claro).
-:::
+## 6. Próximos passos e guias da comunidade
 
-![Exemplo](/img/miryoku.png)
+Quando já estiver confortável com a digitação no dia a dia, experimente ativar o **Modo Adepto** do seu teclado para sentir na prática o Home Row Mod e as camadas nos polegares, e vá refinando cada detalhe aos poucos.
 
-## Próximos passos
+### Guias criados pela comunidade
 
-Considera-se que você já leu o manual do usuário, entendeu como digitar com  ergonomia e leu este manual.
+Também mantemos um espaço aberto para aprendizados compartilhados por usuários do Tergo Sofle:
 
-Quando estiver ficando confiante com sua digitação ou caso queira entender melhor funcionalidades ainda mais avançadas, que podem inclusive contribuir para seu conforto, explore as funcionalidades presentes especialmente no modo adepto do seu teclado.
-
-### Guias da comunidade
-
-Deixamos abertos à nossa comunidade contribuir com guias e aprendizados! Você pode vê-los listados aqui.
-
-Pode ser interessante na sua jornada ou resolver dúvidas que tenha no momento.
-
-[Substituir uma sequência de teclas por outra tecla](../guias/guias_da_comunidade/SUBSTITUIR_SEQUENCIA_DE_TECLAS_POR_OUTRA.md), por EGmux.
+- [Substituir uma sequência de teclas por outra tecla](../guias/guias_da_comunidade/SUBSTITUIR_SEQUENCIA_DE_TECLAS_POR_OUTRA.md), por EGmux.

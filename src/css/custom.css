@@ -48,3 +48,224 @@ html[data-theme='dark'] {
   display: table;
   width: 100%;
 }
+
+/* Grid de Softwares de Customização (lado a lado no desktop, empilhado no mobile) */
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.software-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.75rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-card-background-color);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.software-card:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+html[data-theme='dark'] .software-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+}
+
+.software-card-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+  background: rgba(49, 63, 194, 0.12);
+  color: #2533a8;
+}
+
+html[data-theme='dark'] .software-card-badge {
+  background: rgba(157, 166, 242, 0.18);
+  color: #cad0fa;
+}
+
+.software-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 92px;
+  margin-bottom: 0.9rem;
+}
+
+.software-card-icon img {
+  max-height: 88px;
+  width: auto;
+  object-fit: contain;
+}
+
+.software-card-title {
+  margin: 0 0 0.45rem !important;
+  font-size: 1.35rem;
+}
+
+.software-card-desc {
+  font-size: 0.94rem;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0 0 1.25rem;
+  line-height: 1.5;
+}
+
+.software-card-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 240px;
+  padding: 0.72rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.2;
+  text-decoration: none !important;
+  margin-bottom: 0.9rem;
+  background-color: #2533a8;
+  color: #ffffff !important;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.software-card-primary-btn p,
+.setup-share-btn p {
+  margin: 0;
+}
+
+.software-card-primary-btn:hover {
+  background-color: #1d288a;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+html[data-theme='dark'] .software-card-primary-btn {
+  background-color: #ffffff;
+  color: #1d2880 !important;
+}
+
+html[data-theme='dark'] .software-card-primary-btn:hover {
+  background-color: #eef1ff;
+  color: #141d66 !important;
+}
+
+.software-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.software-card-note {
+  margin-top: 1.15rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  text-align: left;
+  width: 100%;
+  background: rgba(230, 167, 0, 0.12);
+  border: 1px solid rgba(230, 167, 0, 0.35);
+}
+
+/* Card de convite para compartilhar foto do setup */
+.setup-share-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 14px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-card-background-color);
+}
+
+.setup-share-emoji {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 88px;
+  border-radius: 18px;
+  font-size: 3rem;
+  line-height: 1;
+  background: rgba(49, 63, 194, 0.1);
+}
+
+html[data-theme='dark'] .setup-share-emoji {
+  background: rgba(157, 166, 242, 0.14);
+}
+
+.setup-share-content {
+  flex: 1;
+}
+
+.setup-share-content p:last-child {
+  margin-bottom: 0;
+}
+
+.setup-share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0.85rem 0 0.75rem;
+}
+
+.setup-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.52rem 1rem;
+  border-radius: 9px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none !important;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base) !important;
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.setup-share-btn:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary) !important;
+  transform: translateY(-1px);
+}
+
+.setup-share-contacts {
+  font-size: 0.88rem;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 768px) {
+  .software-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .setup-share-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .setup-share-actions {
+    justify-content: center;
+  }
+}
