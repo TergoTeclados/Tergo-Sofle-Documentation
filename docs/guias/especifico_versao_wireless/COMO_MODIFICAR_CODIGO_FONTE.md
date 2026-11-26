@@ -51,6 +51,7 @@ Na maioria das personalizações, você edita apenas os arquivos dentro do `zmk-
 | `config/west.yml` | Define qual repositório e versão do núcleo ZMK será baixado na compilação (atualmente aponta para o fork `TergoTeclados/zmk`) |
 | `src/behaviors/` e `dts/bindings/` | Behaviors customizados da Tergo (giro dos knobs no ZMK Studio e scroll de mouse por passo) |
 | `boards/shields/dongle_display` | Configuração da tela OLED do receptor |
+| `VERSION` | Versão do firmware exibida na tela do receptor quando a camada de ajustes está ativa |
 | `boards/shields/sofle` | Definição de hardware e layout físico do receptor (`sofle_dongle.overlay`) |
 | `local-build/` | Scripts e guias técnicos para quem prefere compilar localmente |
 | `build.yaml` e `.github/` | Definem os 7 arquivos `.uf2` que o GitHub Actions compila automaticamente |
