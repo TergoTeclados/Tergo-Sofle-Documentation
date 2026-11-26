@@ -4,7 +4,7 @@ O Tergo Sofle Wireless permite controlar até **5 dispositivos Bluetooth** além
 
 Todas as conexões são gerenciadas pelo receptor usando atalhos na **camada de ajustes**:
 
-![Camada de ajustes com atalhos Bluetooth](/img/camada-ajustes-wireless.svg)
+![Camada de ajustes com atalhos Bluetooth](/img/keymaps/ajustes-wireless.svg)
 
 ---
 

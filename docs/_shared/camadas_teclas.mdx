@@ -1,0 +1,129 @@
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+**"Onde foram parar as setas, o F1-F12 e os outros símbolos?"**
+
+O Tergo Sofle tem todas essas teclas, mas organizadas em **camadas**, para que você alcance tudo sem precisar tirar as mãos da posição de repouso.
+
+:::tip Pense nas camadas como a tecla Shift
+Em qualquer teclado comum, segurar **Shift** muda temporariamente o que as teclas fazem (letras viram maiúsculas, números viram símbolos). No Tergo Sofle, existem teclas dedicadas que fazem o mesmo para outras funções: **você segura a tecla da camada e pressiona a tecla desejada**.
+:::
+
+Seu teclado vem com **6 camadas** configuradas de fábrica:
+
+| Camada | O que tem nela |
+|---|---|
+| **Base** | Letras, números e teclas do dia a dia |
+| **Símbolos e Navegação** | Símbolos especiais, `F1-F12` e setas direcionais |
+| **Mídia** | Controle de volume e play/pause |
+| **Numérico** | Teclado numérico completo |
+| **Ajustes** | Configurações do próprio teclado (RGB, modos, Bluetooth, etc.) |
+| **Mouse** | Simula movimentos e cliques do mouse *(acessível no Modo Adepto, explicado ao final)* |
+
+Veja abaixo onde ficam as teclas que ativam cada camada:
+
+![Teclas de mudança de camada destacadas](/img/keymaps/teclas-camada-destacadas.svg)
+
+### Na prática: como usar as setas
+
+As setas direcionais ficam na camada **Símbolos e Navegação**, na metade direita:
+
+<Tabs groupId="keyboard-layout">
+  <TabItem value="abnt2" label="Português (ABNT2)" default>
+
+![Camada de símbolos e navegação ABNT2](/img/keymaps/simbolos-abnt2.svg)
+
+  </TabItem>
+  <TabItem value="ansi" label="Internacional (ANSI)">
+
+![Camada de símbolos e navegação ANSI](/img/keymaps/simbolos-ansi.svg)
+
+  </TabItem>
+</Tabs>
+
+Para usá-las:
+1. **Segure** a tecla da camada **Símbolos e Navegação** (tecla do dedão na metade esquerda).
+2. **Pressione** onde ficam `I`, `J`, `K` e `L`:
+   - `I` → `↑` (cima)
+   - `K` → `↓` (baixo)
+   - `J` → `←` (esquerda)
+   - `L` → `→` (direita)
+
+### Mapa completo das camadas
+
+Navegue pelas abas abaixo para consultar cada camada separadamente.
+
+*Dica: você também pode visualizar e editar todas as camadas em tempo real pelo software do teclado, mostrado logo adiante (na versão com fio, o Vial identifica as camadas por número em vez de nome).*
+
+<Tabs>
+  <TabItem value="base" label="Base" default>
+    <Tabs groupId="keyboard-layout">
+      <TabItem value="abnt2" label="Português (ABNT2)" default>
+
+![Camada base ABNT2](/img/keymaps/base-abnt2.svg)
+
+      </TabItem>
+      <TabItem value="ansi" label="Internacional (ANSI)">
+
+![Camada base Internacional ANSI](/img/keymaps/base-ansi.svg)
+
+      </TabItem>
+    </Tabs>
+  </TabItem>
+  <TabItem value="simbolos" label="Símbolos e Navegação">
+    <Tabs groupId="keyboard-layout">
+      <TabItem value="abnt2" label="Português (ABNT2)" default>
+
+![Camada de símbolos e navegação ABNT2](/img/keymaps/simbolos-abnt2.svg)
+
+      </TabItem>
+      <TabItem value="ansi" label="Internacional (ANSI)">
+
+![Camada de símbolos e navegação ANSI](/img/keymaps/simbolos-ansi.svg)
+
+      </TabItem>
+    </Tabs>
+  </TabItem>
+  <TabItem value="midia" label="Mídia">
+
+![Camada de mídia](/img/keymaps/midia.svg)
+
+  </TabItem>
+  <TabItem value="numerico" label="Numérico">
+
+![Camada de teclado numérico](/img/keymaps/numerico.svg)
+
+  </TabItem>
+  <TabItem value="ajustes" label="Ajustes">
+    {props.version === 'com-fio' ? (
+      <img
+        src={useBaseUrl('/img/keymaps/ajustes-com-fio.svg')}
+        alt="Camada de ajustes da versão Com fio"
+      />
+    ) : props.version === 'wireless' ? (
+      <img
+        src={useBaseUrl('/img/keymaps/ajustes-wireless.svg')}
+        alt="Camada de ajustes da versão Sem fio (Wireless)"
+      />
+    ) : (
+      <Tabs groupId="keyboard-version">
+        <TabItem value="vial" label="Com fio" default>
+
+![Camada de ajustes da versão Com fio](/img/keymaps/ajustes-com-fio.svg)
+
+        </TabItem>
+        <TabItem value="zmk" label="Sem fio (Wireless)">
+
+![Camada de ajustes da versão Sem fio (Wireless)](/img/keymaps/ajustes-wireless.svg)
+
+        </TabItem>
+      </Tabs>
+    )}
+  </TabItem>
+  <TabItem value="mouse" label="Mouse (Adepto)">
+
+![Simulador de mouse do Modo Adepto](/img/keymaps/mouse-modo-adepto.svg)
+
+  </TabItem>
+</Tabs>

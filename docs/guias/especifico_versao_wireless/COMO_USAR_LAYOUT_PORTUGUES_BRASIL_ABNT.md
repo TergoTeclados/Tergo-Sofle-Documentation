@@ -4,7 +4,7 @@ Este guia mostra como configurar seu Tergo Sofle Wireless no padrão brasileiro 
 
 As teclas destacadas em vermelho abaixo são as que mudam em relação ao padrão internacional (ANSI):
 
-![Mapa da camada base ABNT2](/img/base_abnt.svg)
+![Mapa da camada base ABNT2](/img/keymaps/base-abnt2.svg)
 
 ## Passo a passo
 

@@ -8,6 +8,6 @@ Seu teclado já vem com **3 camadas base** prontas (camadas `0`, `1` e `2` no so
 
 Para alternar entre elas, segure a tecla da **camada de ajustes** (abaixo da tampa direita) e pressione `X` (Básico), `C` (Adepto) ou `V` (Extra):
 
-![Como alternar entre os modos](/img/alternar_modos.svg)
+![Como alternar entre os modos](/img/keymaps/alternar-modos.svg)
 
 *Nota: a troca de modo não fica salva ao reiniciar o teclado. Ao religá-lo, ele sempre volta para o Modo Básico.*

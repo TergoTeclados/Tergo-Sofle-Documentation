@@ -1,6 +1,6 @@
 Este é o mapa da camada principal no padrão **Internacional (ANSI)**:
 
-![Camada base Internacional ANSI](/img/base_internacional.svg)
+![Camada base Internacional ANSI](/img/keymaps/base-ansi.svg)
 
 <details>
 <summary>Como fazer acentos e Ç no padrão internacional (clique para abrir)</summary>

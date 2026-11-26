@@ -18,3 +18,10 @@ Estas diretrizes se aplicam a toda a documentação e páginas deste repositóri
 ## Formatação em Docusaurus / MDX
 - Mantenha os manuais em Markdown simples de editar, recorrendo apenas a recursos nativos do Docusaurus quando trouxerem ganho claro (como `<Tabs>`, tabelas e `<details>`).
 - Evite empilhar várias caixas coloridas (`:::tip`, `:::note`, `:::warning`, `:::danger`) em sequência. Reserve alertas visuais fortes para avisos realmente críticos (como risco de dano ao hardware ou bloqueios no primeiro uso).
+
+## Diagramas de layout de teclado (keymap-drawer)
+- Nunca edite manualmente os SVGs de layout nem peça ao usuário para exportá-los pela interface web do `keymap-drawer`.
+- A fonte única da verdade dos layouts é `static/img/misc/keymap_draw.yaml`, com configuração visual em `static/img/misc/keymap_draw_config.yaml` (`dark_mode: true`, `footer_text: ""`).
+- Para regenerar todos os SVGs individuais (1 por camada em `static/img/keymaps/`), execute `npm run keymaps` (ou `uv run scripts/generate_keymaps.py`).
+- Para detalhes completos sobre nomenclatura, novas camadas e uso de `<Tabs>` sincronizados, consulte a skill `.agents/skills/keymap-diagrams/SKILL.md` e `static/img/misc/DESENVOLVIMENTO_DA_DOCUMENTACAO.md`.
+

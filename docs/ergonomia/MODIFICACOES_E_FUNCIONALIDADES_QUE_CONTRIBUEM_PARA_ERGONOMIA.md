@@ -84,7 +84,7 @@ Você também pode adicionar troca de camada ao segurar teclas muito usadas do d
 
 Muito popular em teclados ergonômicos, o **Home Row Mod** coloca `Shift`, `Ctrl`, `Alt` e `Win/Cmd` no comportamento de **segurar** das teclas da fileira central (`A, S, D, F` e `J, K, L, ;`), enquanto o **toque rápido** continua digitando as letras normalmente:
 
-![Exemplo de Home Row Mods](/img/exemplo_home_row_mod.svg)
+![Exemplo de Home Row Mods](/img/keymaps/exemplo-home-row-mod.svg)
 
 Isso elimina a necessidade de esticar o dedo mínimo até as bordas do teclado para usar modificadores.
 

@@ -1,0 +1,7 @@
+# Configuração do keymap-drawer usada pelo script scripts/generate_keymaps.py
+# Pode ser usada também diretamente na CLI:
+#   uvx --from keymap-drawer keymap -c static/img/misc/keymap_draw_config.yaml draw static/img/misc/keymap_draw.yaml
+
+draw_config:
+  dark_mode: true
+  footer_text: ""
