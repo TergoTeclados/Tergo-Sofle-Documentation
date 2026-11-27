@@ -80,7 +80,9 @@ Selecione abaixo o padrão do seu teclado para ver o layout correspondente:
 
 ---
 
-## 4. Telas OLED
+## 4. Telas OLED e iluminação RGB
+
+### Telas OLED
 
 As duas telas OLED ajudam você a se localizar no dia a dia, especialmente enquanto se acostuma com as camadas:
 
@@ -93,6 +95,33 @@ As duas telas OLED ajudam você a se localizar no dia a dia, especialmente enqua
 ![Exemplo da tela OLED direita na camada de ajustes](/img/exemplo_tela_config.jpg)
 
 *Dica: na camada de ajustes, pressione `B` para alternar entre o nome das camadas e o número delas. Isso ajuda bastante quando você estiver configurando camadas no Vial.*
+
+### Iluminação RGB
+
+Se o seu Tergo Sofle possui iluminação RGB, ele conta com luz nas teclas e um leve brilho embaixo do teclado, ainda mais visível quando usado com os inclinadores.
+
+![Exemplo da iluminação RGB no Tergo Sofle](/img/exemplo_rgb.jpg)
+
+Você pode escolher entre vários efeitos de iluminação (cores fixas, transições suaves, efeito de respiração, luzes reativas à digitação e outros) e personalizar tudo de duas formas:
+
+- **Pelo Vial:** abra a aba **Lighting** para escolher facilmente o efeito, a cor, o brilho e a velocidade.
+- **Direto no teclado:** na camada de ajustes, pressione `T` para ligar ou desligar as luzes. As demais teclas de ajuste de efeito, cor, brilho e velocidade ficam nessa mesma camada, como mostra o mapa abaixo:
+
+![Teclas de controle do RGB na camada de ajustes](/img/keymaps/ajustes-com-fio.svg)
+
+#### Mudança de cor ao trocar de camada
+
+Para te ajudar ainda mais a se guiar no dia a dia, a iluminação muda de cor automaticamente quando você troca de camada:
+
+- Na **camada base** (sua camada principal de digitação), o teclado mantém o efeito RGB que você escolheu.
+- Ao acessar **qualquer outra camada** (como símbolos, numérico ou mídia), a iluminação passa para uma cor fixa, deixando bem fácil perceber visualmente que a camada mudou.
+- Assim que você volta para a camada base, o seu efeito escolhido retorna automaticamente.
+
+Essa função já vem ativada de fábrica. Se preferir manter o mesmo efeito em todas as camadas, basta segurar a camada de ajustes e pressionar `Y` (`Camada RGB ON/OFF` no mapa acima) para desativar ou ativar novamente quando quiser. A sua escolha fica salva no teclado.
+
+:::note Sobre a versão do firmware
+A mudança de cor por camada está disponível a partir do **firmware `v1.09`**. Para conferir qual versão está no seu teclado, segure a camada de ajustes e olhe o topo da tela OLED direita. Se estiver em uma versão anterior, basta seguir o [guia de atualização de firmware](./guias/especifico_versao_padrao/COMO_ATUALIZAR_FIRMWARE.md).
+:::
 
 ---
 
@@ -134,7 +163,8 @@ Algumas configurações podem ser feitas diretamente pelo teclado usando a **cam
 |---|---|---|
 | `G` | Liga ou desliga as telas OLED | Não é persistente (ao religar o teclado, voltam ligadas) |
 | `B` | Alterna o OLED entre **nome** e **número** das camadas | Ótimo para cruzar com os números no Vial |
-| `T` | Liga ou desliga o RGB | Outros controles de brilho, efeito, saturação e velocidade também ficam nesta camada (ou no Vial) |
+| `T` | Liga ou desliga a iluminação RGB | Outros controles de brilho, efeito, cor e velocidade também ficam nesta camada (ou na aba **Lighting** do Vial) |
+| `Y` | Liga ou desliga a **mudança de cor por camada** | Disponível a partir do firmware `v1.09`; a escolha fica salva no teclado |
 | `X` / `C` / `V` | Troca a camada base (Básico / Adepto / Extra) | Volta ao Básico ao reiniciar o teclado |
 
 *Você pode visualizar ou modificar o mapa exato de todos esses atalhos no Vial.*
