@@ -16,7 +16,7 @@ Atualizar o _firmware_ restaura o teclado para o padrão de fábrica. Se você j
 
 ## 2. Baixe o arquivo do firmware
 
-1. Acesse a [página de lançamentos do Firmware (Com fio)](https://github.com/TergoTeclados/vial-qmk-firmware/releases).
+1. Acesse a [página da versão mais recente do Firmware (Com fio)](https://github.com/TergoTeclados/vial-qmk-firmware/releases/latest).
 2. Baixe o arquivo `.uf2` mais recente escolhendo o layout desejado (**ABNT2** ou **Internacional / ANSI**).
 
 *(Se quiser mudar para ABNT2, confira também o guia [Como usar layout Português Brasil ABNT2](./COMO_USAR_LAYOUT_PORTUGUES_BRASIL_ABNT.md).)*

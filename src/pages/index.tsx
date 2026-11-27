@@ -5,6 +5,7 @@ import {useColorMode} from '@docusaurus/theme-common';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import {FirmwareVersionsInline} from '@site/src/components/FirmwareReleases';
 
 import styles from './index.module.css';
 
@@ -14,6 +15,7 @@ type QuickLinkCard = {
   description: string;
   to: string;
   cta: string;
+  extra?: ReactNode;
 };
 
 const QUICK_LINKS: QuickLinkCard[] = [
@@ -34,12 +36,13 @@ const QUICK_LINKS: QuickLinkCard[] = [
     cta: 'Abrir manual sem fio',
   },
   {
-    icon: '🖐️',
-    title: 'Como digitar com ergonomia',
+    icon: '🔄',
+    title: 'Firmware e Atualizações',
     description:
-      'Postura, posicionamento das metades, uso dos inclinadores e dicas para praticar a digitação.',
-    to: '/docs/ergonomia/COMO_DIGITAR_COM_ERGONOMIA',
-    cta: 'Ver guia de ergonomia',
+      'Versão mais recente, novidades de cada lançamento e passo a passo para atualizar seu teclado.',
+    to: '/docs/FIRMWARE',
+    cta: 'Ver versões e atualizar',
+    extra: <FirmwareVersionsInline />,
   },
   {
     icon: '🎛️',
@@ -50,12 +53,12 @@ const QUICK_LINKS: QuickLinkCard[] = [
     cta: 'Ir para os softwares',
   },
   {
-    icon: '🛠️',
-    title: 'Cuidados, Manutenção e Suporte',
+    icon: '🖐️',
+    title: 'Como digitar com ergonomia',
     description:
-      'Dicas de conservação, limpeza, troca de switches e orientações de suporte sempre que precisar.',
-    to: '/docs/CUIDADOS_E_RESOLUCAO/',
-    cta: 'Ver cuidados e suporte',
+      'Postura, posicionamento das metades, uso dos inclinadores e dicas para praticar a digitação.',
+    to: '/docs/ergonomia/COMO_DIGITAR_COM_ERGONOMIA',
+    cta: 'Ver guia de ergonomia',
   },
   {
     icon: '🚀',
@@ -84,10 +87,7 @@ function HomepageHeader() {
         <Heading as="h1" className={styles.heroTitle}>
           {siteConfig.title}
         </Heading>
-        <p className={styles.heroSubtitle}>
-          {siteConfig.tagline}. Tudo o que você precisa do primeiro uso à
-          personalização.
-        </p>
+        <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
         <div className={styles.buttons}>
           <Link className={styles.primaryBtn} to="/docs/intro">
             👋 Primeira vez? Comece aqui!
@@ -113,10 +113,7 @@ function QuickAccessSection() {
           <Heading as="h2" className={styles.sectionTitle}>
             Acesso rápido
           </Heading>
-          <p className={styles.sectionSubtitle}>
-            Escolha o manual da sua versão ou vá direto para o que precisa agora.
-          </p>
-          <div className="search-hint-bar" style={{marginTop: '1rem', marginBottom: 0}}>
+          <div className="search-hint-bar" style={{marginTop: '0.5rem', marginBottom: 0}}>
             <span aria-hidden="true">🔍</span>
             <span>
               Use a busca no topo (<strong>Ctrl + K</strong>) para achar qualquer assunto.
@@ -135,6 +132,7 @@ function QuickAccessSection() {
                   {item.title}
                 </Heading>
                 <p className={styles.cardDescription}>{item.description}</p>
+                {item.extra}
                 <span className={styles.cardCta}>{item.cta} →</span>
               </div>
             </Link>
@@ -143,6 +141,10 @@ function QuickAccessSection() {
 
         <div className={styles.extraLinks}>
           <span className={styles.extraLabel}>Também muito útil:</span>
+          <Link to="/docs/CUIDADOS_E_RESOLUCAO/">
+            Cuidados, manutenção e suporte
+          </Link>
+          <span aria-hidden="true">·</span>
           <Link to="/docs/guias/extras/">Mini guias extras</Link>
           <span aria-hidden="true">·</span>
           <a

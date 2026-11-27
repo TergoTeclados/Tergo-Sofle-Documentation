@@ -4,7 +4,7 @@
  */
 
 .heroBanner {
-  padding: 4rem 1.5rem 3.5rem;
+  padding: 2.25rem 1.5rem 2rem;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -25,25 +25,25 @@
 }
 
 .logo {
-  width: 180px;
+  width: 135px;
   height: auto;
   display: block;
-  margin-bottom: 1rem;
+  margin-bottom: 0.65rem;
 }
 
 .heroTitle {
-  font-size: 2.75rem;
+  font-size: 2.25rem;
   font-weight: 800;
   line-height: 1.15;
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.45rem;
   text-align: center;
 }
 
 .heroSubtitle {
   max-width: 540px;
-  margin: 0 auto 2rem;
-  font-size: 1.18rem;
-  line-height: 1.55;
+  margin: 0 auto 1.35rem;
+  font-size: 1.06rem;
+  line-height: 1.5;
   text-align: center;
 }
 
@@ -73,13 +73,14 @@
   color: rgba(255, 255, 255, 0.9);
 }
 
-/* Botões empilhados e centralizados */
+/* Botões lado a lado no desktop para economizar espaço vertical */
 .buttons {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.9rem;
+  gap: 0.75rem;
   width: 100%;
 }
 
@@ -89,10 +90,9 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  min-width: 290px;
-  padding: 1rem 2.25rem;
+  padding: 0.78rem 1.75rem;
   border-radius: 12px;
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
   line-height: 1.2;
   text-decoration: none !important;
@@ -103,27 +103,27 @@
 :global(html[data-theme='light']) .primaryBtn {
   background-color: #2533a8;
   color: #ffffff !important;
-  box-shadow: 0 8px 22px rgba(37, 51, 168, 0.35);
+  box-shadow: 0 6px 18px rgba(37, 51, 168, 0.32);
 }
 
 :global(html[data-theme='light']) .primaryBtn:hover {
   background-color: #1d288a;
   color: #ffffff !important;
   transform: translateY(-2px);
-  box-shadow: 0 12px 26px rgba(37, 51, 168, 0.45);
+  box-shadow: 0 10px 22px rgba(37, 51, 168, 0.42);
 }
 
 :global(html[data-theme='dark']) .primaryBtn {
   background-color: #ffffff;
   color: #1d2880 !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
 }
 
 :global(html[data-theme='dark']) .primaryBtn:hover {
   background-color: #eef1ff;
   color: #141d66 !important;
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.42);
 }
 
 /* Botão secundário: legível, mas sem competir com o botão principal */
@@ -132,9 +132,8 @@
   align-items: center;
   justify-content: center;
   gap: 0.35rem;
-  min-width: 220px;
-  padding: 0.6rem 1.4rem;
-  border-radius: 10px;
+  padding: 0.72rem 1.35rem;
+  border-radius: 11px;
   font-size: 0.95rem;
   font-weight: 600;
   line-height: 1.2;
@@ -170,37 +169,32 @@
 
 /* Seção de cards de acesso rápido */
 .quickAccess {
-  padding: 3rem 0 3.5rem;
+  padding: 2rem 0 2.75rem;
 }
 
 .sectionHeader {
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .sectionTitle {
-  font-size: 1.65rem;
-  margin-bottom: 0.4rem;
-}
-
-.sectionSubtitle {
-  color: var(--ifm-color-emphasis-700);
-  margin-bottom: 0;
+  font-size: 1.55rem;
+  margin-bottom: 0.35rem;
 }
 
 .cardGrid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
-  max-width: 960px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  max-width: 1120px;
   margin: 0 auto;
 }
 
 .card {
   display: flex;
   align-items: flex-start;
-  gap: 1rem;
-  padding: 1.4rem 1.5rem;
+  gap: 0.9rem;
+  padding: 1.2rem 1.25rem;
   border-radius: 12px;
   border: 1px solid var(--ifm-color-emphasis-200);
   background: var(--ifm-card-background-color);
@@ -220,7 +214,7 @@
 }
 
 .cardIcon {
-  font-size: 1.85rem;
+  font-size: 1.65rem;
   line-height: 1;
   flex-shrink: 0;
   margin-top: 0.1rem;
@@ -233,20 +227,20 @@
 }
 
 .cardTitle {
-  font-size: 1.15rem;
-  margin-bottom: 0.4rem;
+  font-size: 1.08rem;
+  margin-bottom: 0.35rem;
   color: var(--ifm-heading-color);
 }
 
 .cardDescription {
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: 0.92rem;
+  line-height: 1.48;
   color: var(--ifm-color-emphasis-700);
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.65rem;
 }
 
 .cardCta {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--ifm-color-primary);
   margin-top: auto;
@@ -258,8 +252,8 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem 0.75rem;
-  margin-top: 2rem;
-  font-size: 0.95rem;
+  margin-top: 1.75rem;
+  font-size: 0.94rem;
   color: var(--ifm-color-emphasis-700);
 }
 
@@ -268,19 +262,29 @@
   color: var(--ifm-font-color-base);
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 996px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 640px) {
   .heroBanner {
-    padding: 2.75rem 1.25rem 2.5rem;
+    padding: 1.85rem 1.25rem 1.65rem;
   }
 
   .heroTitle {
-    font-size: 2.1rem;
+    font-size: 1.9rem;
   }
 
-  .primaryBtn {
+  .buttons {
+    flex-direction: column;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
     width: 100%;
-    max-width: 320px;
-    min-width: 0;
+    max-width: 300px;
   }
 
   .cardGrid {
@@ -288,6 +292,6 @@
   }
 
   .quickAccess {
-    padding: 2.25rem 0 2.75rem;
+    padding: 1.75rem 0 2.25rem;
   }
 }

@@ -1,0 +1,112 @@
+.firmwareCard {
+  justify-content: flex-start;
+}
+
+.versionMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 0.6rem;
+  min-height: 1.7rem;
+  margin-bottom: 0.75rem;
+}
+
+.versionPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: rgba(49, 63, 194, 0.12);
+  color: #2533a8;
+  border: 1px solid rgba(49, 63, 194, 0.25);
+}
+
+:global(html[data-theme='dark']) .versionPill {
+  background: rgba(157, 166, 242, 0.18);
+  color: #cad0fa;
+  border-color: rgba(157, 166, 242, 0.32);
+}
+
+.versionDate,
+.versionStatus {
+  font-size: 0.84rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.notesDetails {
+  width: 100%;
+  margin-top: 1.1rem;
+  padding: 0.7rem 0.95rem;
+  border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color);
+  text-align: left;
+}
+
+.notesSummary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--ifm-font-color-base);
+  user-select: none;
+}
+
+.notesContent {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ifm-font-color-base);
+}
+
+.notesHeading {
+  font-weight: 700;
+  margin: 0.65rem 0 0.3rem;
+}
+
+.notesHeading:first-child {
+  margin-top: 0;
+}
+
+.notesParagraph {
+  margin: 0 0 0.5rem;
+}
+
+.notesList {
+  margin: 0 0 0.5rem;
+  padding-left: 1.2rem;
+}
+
+.notesExternalLink {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.inlineBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.75rem;
+}
+
+.inlineBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(49, 63, 194, 0.12);
+  color: #2533a8;
+}
+
+:global(html[data-theme='dark']) .inlineBadge {
+  background: rgba(157, 166, 242, 0.18);
+  color: #cad0fa;
+}

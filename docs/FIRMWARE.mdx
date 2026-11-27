@@ -1,0 +1,28 @@
+---
+sidebar_label: 'Firmware e Atualizações'
+sidebar_position: 98
+---
+
+import FirmwareCards from '@site/src/components/FirmwareReleases';
+
+# Firmware e Atualizações
+
+Aqui você encontra a **versão mais recente do firmware oficial** do Tergo Sofle, as novidades de cada lançamento (puxadas diretamente das releases no GitHub) e o passo a passo para atualizar o seu teclado.
+
+<FirmwareCards />
+
+## Como conferir qual versão está no meu teclado?
+
+- **Com fio:** se o seu teclado possui telas OLED, entre na **camada de ajustes** e olhe o topo da tela direita.
+- **Sem fio (Wireless):** a partir do firmware `v1.4.0`, ao segurar a **camada de ajustes**, a tela OLED do receptor exibe a versão instalada.
+
+## Antes de baixar, confira estes detalhes
+
+- **Layout do teclado:** escolha o arquivo `.uf2` no padrão desejado (**ABNT2** ou **ANSI**).
+- **Receptor da versão Wireless:** além do layout, verifique se a tela do seu receptor é `displayV1` (pedidos anteriores ao 7261, antes de 04/12/2025) ou `displayV2` (a partir de 04/12/2025). Os detalhes completos estão no [guia de atualização Wireless](./guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).
+- **Backup das customizações (Com fio):** atualizar o firmware restaura o teclado para o padrão de fábrica. Se você personalizou teclas no Vial, salve seu layout antes (`File > Save current layout` ou `Ctrl + S`) pelo aplicativo desktop.
+
+## Outros links úteis
+
+- 🎛️ [Softwares de Customização (Vial e ZMK Studio)](./LINKS_SOFTWARES.md)
+- ⚙️ Modificar código-fonte (avançado): [Com fio](./guias/especifico_versao_padrao/modificar_codigo_fonte/COMO_MODIFICAR_CODIGO_FONTE.md) | [Sem fio (Wireless)](./guias/especifico_versao_wireless/COMO_MODIFICAR_CODIGO_FONTE.md)

@@ -130,6 +130,11 @@ const config: Config = {
           label: 'Documentação',
         },
         {
+          to: '/docs/FIRMWARE',
+          position: 'left',
+          label: 'Firmware',
+        },
+        {
           href: 'https://tecladoergonomico.com.br/',
           label: 'Site oficial',
         },
@@ -150,6 +155,10 @@ const config: Config = {
             {
               label: 'Documentação',
               to: '/docs/intro',
+            },
+            {
+              label: 'Firmware e Atualizações',
+              to: '/docs/FIRMWARE',
             },
           ],
         },
