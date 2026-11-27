@@ -25,3 +25,7 @@ Estas diretrizes se aplicam a toda a documentação e páginas deste repositóri
 - Para regenerar todos os SVGs individuais (1 por camada em `static/img/keymaps/`), execute `npm run keymaps` (ou `uv run scripts/generate_keymaps.py`).
 - Para detalhes completos sobre nomenclatura, novas camadas e uso de `<Tabs>` sincronizados, consulte a skill `.agents/skills/keymap-diagrams/SKILL.md` e `static/img/misc/DESENVOLVIMENTO_DA_DOCUMENTACAO.md`.
 
+## Notas de release de firmware
+- Sempre que redigir ou revisar notas de release para os firmwares **Com fio** (`vial-qmk-firmware`) ou **Sem fio (Wireless)** (`zmk-config-tergo-sofle`), consulte `static/img/misc/PADRAO_NOTAS_DE_RELEASE.md`.
+- Descreva correções de forma serena e construtiva (evite linguagem alarmante sobre bugs) e mantenha o Markdown compatível com o renderizador da página `docs/FIRMWARE.mdx` (evite `> [!TIP]`/`> [!IMPORTANT]` e `*itálico*`).
+

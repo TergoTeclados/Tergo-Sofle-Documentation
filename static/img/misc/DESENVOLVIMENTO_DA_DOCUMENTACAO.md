@@ -61,6 +61,12 @@ Em vez de agrupar várias camadas em uma única imagem gigante, use os SVGs indi
 
 ---
 
+## Padrão de notas de release de firmware
+
+As diretrizes de tom, estrutura e modelos para publicar novas versões no GitHub (compatíveis com a página `Firmware e Atualizações`) ficam documentadas em `static/img/misc/PADRAO_NOTAS_DE_RELEASE.md`.
+
+---
+
 ## Hook para formatação
 
 No Windows:
