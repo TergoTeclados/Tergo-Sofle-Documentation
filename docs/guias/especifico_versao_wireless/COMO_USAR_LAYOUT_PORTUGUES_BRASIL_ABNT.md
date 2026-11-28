@@ -8,12 +8,12 @@ As teclas destacadas em vermelho abaixo são as que mudam em relação ao padrã
 
 ## Passo a passo
 
-A troca envolve apenas dois pontos: gravar o _firmware_ ABNT2 no **receptor** e garantir que o sistema operacional esteja em ABNT2.
+A troca envolve dois pontos: atualizar o _firmware_ do teclado escolhendo a versão **ABNT2** para o receptor e garantir que o sistema operacional esteja em ABNT2.
 
-### 1. Grave o firmware ABNT2 no receptor
+### 1. Grave o firmware com a versão ABNT2
 
-1. Baixe o arquivo `.uf2` do receptor com **ABNT2** na [página de lançamentos do firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/) (atente-se também se sua tela é `displayV1` ou `displayV2`, conforme explicado no [guia de atualização de firmware](./COMO_ATUALIZAR_FIRMWARE.mdx)).
-2. Coloque o receptor em modo de gravação (`NICENANO`) e cole o arquivo baixado dentro da pasta. *(Se precisar do passo a passo detalhado, veja [Como atualizar o firmware](./COMO_ATUALIZAR_FIRMWARE.mdx).)*
+1. Baixe os 3 arquivos `.uf2` na [página de lançamentos do firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/): o arquivo do receptor com **ABNT2** (atentando-se se sua tela é `displayV1` ou `displayV2`), a metade esquerda e a metade direita.
+2. Siga o passo a passo completo em [Como atualizar o firmware](./COMO_ATUALIZAR_FIRMWARE.mdx) para gravar todas as partes (sem precisar usar o `reset-firmware`).
 
 ### 2. Confira o layout no seu computador
 

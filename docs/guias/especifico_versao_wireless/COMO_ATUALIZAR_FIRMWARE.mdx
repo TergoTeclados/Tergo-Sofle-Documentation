@@ -2,13 +2,29 @@ import YouTubeVideo from '@site/src/components/YouTubeVideo';
 
 # Atualizar Firmware (Versão sem fio / Wireless)
 
-Atualizar o _firmware_ do Tergo Sofle Wireless permite receber melhorias oficiais, trocar entre os layouts **ABNT2** e **ANSI**, sincronizar um novo receptor ou instalar customizações próprias.
+Atualizar o _firmware_ do Tergo Sofle Wireless permite receber melhorias oficiais, trocar entre os layouts **ABNT2** e **ANSI**, sincronizar uma parte nova ou instalar customizações próprias.
+
+Este guia conta com **vídeos demonstrativos** para os dois métodos de gravação. Escolha o caminho certo para o seu caso:
+- **Atualização normal ou troca de layout (ABNT2/ANSI):** siga o **[Método 1 (por atalhos no teclado)](#ativar-modo-de-gravação-por-atalhos-no-teclado)** logo abaixo, com vídeo completo do início ao fim.
+- **Teclado parou de parear, parte nova (receptor/metade) ou dificuldade nos atalhos:** pule direto para o **[Método 2 (físico, por botão / clipe)](#ativar-modo-de-gravação-de-cada-parte-fisicamente)**, que também conta com vídeo.
 
 ---
 
-## 1. Baixe os arquivos do firmware
+## Método 1: atualizar por atalhos no teclado (recomendado) {#ativar-modo-de-gravação-por-atalhos-no-teclado}
 
-Acesse a [página da versão mais recente do Firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/latest) e baixe os arquivos `.uf2` necessários (receptor, metade esquerda e metade direita).
+Assista ao vídeo abaixo (ele já mostra desde o download dos arquivos até a gravação completa das 3 partes) e use os tópicos escritos logo em seguida como complemento para baixar os arquivos e conferir os atalhos:
+
+<YouTubeVideo
+  videoId="mrsgMt5WpEs"
+  title="Tutorial de Atualização de Firmware por Atalhos - Versão Wireless"
+  embed={true}
+/>
+
+### 1. Baixe os arquivos do firmware
+
+Acesse a [página da versão mais recente do Firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/latest) e baixe os **3 arquivos `.uf2`** do teclado: **receptor**, **metade esquerda** e **metade direita**.
+
+*(Na atualização normal você **não precisa** do `reset-firmware.uf2`; ele só é usado no Método 2 quando é preciso reconectar/reparear as partes.)*
 
 :::tip Qual arquivo baixar para o receptor?
 Existem 4 variações para o receptor, combinando dois critérios:
@@ -22,49 +38,30 @@ Confira a data da compra ou o número do pedido:
 - **Antes de 04/12/2025** (pedidos anteriores ao **7261**): `displayV1`
 - **A partir de 04/12/2025** (pedidos a partir do **7261**): `displayV2`
 
+Se o seu receptor já estiver funcionando com a revisão atual do firmware `v1.4.0` ou superior, você também pode conferir direto na tela: basta segurar a tecla da **camada de ajustes** para ver `DispV1` ou `DispV2` no canto inferior direito.
+
 *Observação: as duas telas são fisicamente iguais, mas usam componentes internos diferentes. Se o seu receptor não tem tela, qualquer uma das duas funciona. Gravar a versão errada não danifica o teclado; apenas faz a tela exibir artefatos ou ficar apagada.*
 
 </details>
 :::
 
----
+### 2. Como funciona a gravação e avisos rápidos {#colocar-firmware-no-teclado}
 
-## 2. Entenda o processo antes de começar {#colocar-firmware-no-teclado}
-
-Gravar o firmware consiste em três passos simples para cada parte que precisar atualizar (**receptor**, **metade esquerda** e **metade direita**):
-1. Colocar a parte desejada em **modo de gravação** (abre uma pasta chamada `NICENANO` no computador).
+Para evitar qualquer dúvida e manter tudo sincronizado, **grave sempre todas as 3 partes** (**receptor**, **metade esquerda** e **metade direita**). Em cada parte, o processo é sempre o mesmo:
+1. Colocar a parte em **modo de gravação** (abre uma pasta chamada `NICENANO` no computador).
 2. Copiar e colar o arquivo `.uf2` correspondente dentro da pasta `NICENANO`.
 3. Aguardar a pasta fechar sozinha (isso significa que o dispositivo reiniciou com o novo firmware).
 
 ![Pasta NICENANO aberta no computador](/img/exemplo_modo_boot_wireless.png)
 
-**Dois avisos rápidos que evitam sustos:**
+**Alguns avisos rápidos que evitam sustos:**
 - **Erro de transferência no sistema operacional:** às vezes a pasta `NICENANO` fecha tão rápido após gravar que o Windows/macOS exibe um erro de "falha na transferência". Isso é normal e pode ser ignorado; o firmware geralmente gravou normalmente. Se houver algum problema real, consulte o [guia de solução de gravação do ZMK](https://zmk.dev/docs/troubleshooting/flashing-issues).
 - **A pasta sempre abre "vazia":** ao entrar em modo de gravação novamente, você não verá o `.uf2` anterior dentro dela, pois a placa consome o arquivo na gravação.
 - **Customizações do ZMK Studio:** atualizar o firmware pode apagar alterações feitas pelo ZMK Studio.
 
-:::warning Está regravando para resolver um problema ou trocar o receptor?
-Se alguma parte parou de se comunicar ou você trocou o receptor, grave primeiro o arquivo **`reset-firmware`** em **todas as partes** (receptor, esquerda e direita) antes de gravar o firmware definitivo de cada uma. O `reset-firmware` limpa o pareamento antigo para que as três partes voltem a se sincronizar.
-:::
+### 3. Gravar o receptor
 
----
-
-## 3. Escolha o método de gravação
-
-Existem dois caminhos para colocar as partes em modo de gravação:
-
-- **[Método por atalhos no teclado](#ativar-modo-de-gravação-por-atalhos-no-teclado):** mais prático! Recomendado para atualizações oficiais ou customizações de layout/keymap.
-- **[Método físico (botão / clipe)](#ativar-modo-de-gravação-de-cada-parte-fisicamente):** recomendado quando você **trocou o receptor**, precisa aplicar `reset-firmware` ou quando o teclado não está respondendo aos atalhos.
-
----
-
-## Método 1: ativar modo de gravação por atalhos {#ativar-modo-de-gravação-por-atalhos-no-teclado}
-
-### Gravar o receptor
-
-*(Se você customizou apenas o arquivo `sofle.keymap`, normalmente só precisa atualizar o receptor, pois é ele quem processa a maioria das funções.)*
-
-1. Copie o arquivo `.uf2` do receptor *(se for usar `reset-firmware`, grave-o primeiro e depois repita o passo com o firmware principal)*.
+1. Copie o arquivo `.uf2` do receptor.
 2. Com o receptor conectado ao computador e o teclado funcionando, pressione **ao mesmo tempo as 4 teclas destacadas abaixo**:
 
 ![Atalho de 4 teclas para modo bootloader do receptor](/img/keymaps/ativar-bootloader-receptor.svg)
@@ -72,9 +69,9 @@ Existem dois caminhos para colocar as partes em modo de gravação:
 3. Localize a pasta `NICENANO` que vai abrir no computador e cole o arquivo `.uf2` dentro dela.
 4. Aguarde a pasta fechar sozinha e teste se o teclado responde.
 
-### Gravar as metades (quando necessário)
+### 4. Gravar as metades (esquerda e direita)
 
-Comece sempre pela **metade esquerda** (facilita diagnósticos) e depois repita na **metade direita**:
+Comece pela **metade esquerda** e depois repita o mesmo procedimento na **metade direita**:
 
 1. Copie o arquivo `.uf2` correspondente à metade que vai gravar.
 2. Com o teclado ligado, conecte um cabo USB-C do computador à entrada superior dessa metade.
@@ -84,15 +81,23 @@ Comece sempre pela **metade esquerda** (facilita diagnósticos) e depois repita 
 
 4. Cole o arquivo `.uf2` na pasta `NICENANO` que abrir e aguarde ela fechar automaticamente.
 
-*Dica: se você removeu ou moveu o atalho `Bootloader` da camada de ajustes, pode recolocá-lo temporariamente pelo ZMK Studio.*
+*Dica: se você removeu ou moveu o atalho `Bootloader` da camada de ajustes, pode recolocá-lo temporariamente pelo ZMK Studio ou usar o [Método 2 (físico)](#ativar-modo-de-gravação-de-cada-parte-fisicamente).*
 
 ---
 
 ## Método 2: ativar modo de gravação fisicamente {#ativar-modo-de-gravação-de-cada-parte-fisicamente}
 
+:::tip Quando usar o Método 2?
+Se você quer apenas **atualizar o firmware** ou trocar entre ABNT2 e ANSI com o teclado funcionando normalmente, recomendamos usar o **[Método 1 (por atalhos no teclado)](#ativar-modo-de-gravação-por-atalhos-no-teclado)**, que é mais rápido e prático.
+
+Este **Método 2** é o caminho certo se você teve **dificuldades com os atalhos**, se as partes **pararam de se comunicar/parear**, se recebeu **alguma parte nova** (como um novo receptor ou uma nova metade) ou se alguma atualização exigir o reset.
+:::
+
+**Quando usar o `reset-firmware`:** se as partes pararam de se comunicar ou se alguma parte é nova, baixe também o arquivo **`reset-firmware.uf2`** na [página do firmware Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle/releases/latest). Ele limpa o pareamento antigo para reconectar todas as partes entre si. Nesses casos, grave primeiro o `reset-firmware` em **todas as 3 partes** (receptor, esquerda e direita) e depois grave o firmware definitivo de cada uma.
+
 ### Vídeo demonstrativo
 
-Este vídeo mostra o processo completo gravando todas as partes fisicamente. Em alguns detalhes o texto abaixo está mais atualizado, então use ambos juntos:
+Você pode assistir ao vídeo abaixo e/ou seguir o passo a passo escrito. Em alguns detalhes o texto abaixo está mais atualizado, então vale usar ambos juntos:
 
 <YouTubeVideo
   videoId="1R6661NIb30"
@@ -108,13 +113,13 @@ Antes de começar, **desligue as duas metades** e grave na ordem: **receptor →
 1. Conecte o receptor ao computador por cabo USB.
 2. Localize o pequeno furo na parte de baixo do receptor.
 3. Usando o clipe metálico enviado com o teclado (ou uma pinça fina), encoste **2 vezes rapidamente** no contato metálico (geralmente dourado) dentro do furo.
-4. Quando a pasta `NICENANO` abrir, cole o `reset-firmware` (se necessário), entre no modo de gravação novamente e cole o firmware do receptor.
+4. Quando a pasta `NICENANO` abrir, cole o `reset-firmware` (se estiver repareando), entre no modo de gravação novamente e cole o firmware do receptor.
 
 **2. Nas metades (esquerda e depois direita)**
 1. Com a chave Philips que acompanha o teclado, solte o parafuso da tampa superior mais próximo das teclas e gire a tampa para o lado para expor a placa.
 2. Conecte a metade ao computador via cabo USB-C.
 3. Localize o pequeno botão abaixo da chave liga/desliga e pressione-o **2 vezes rapidamente** (a ponta plástica traseira da chave facilita bastante).
-4. Quando a pasta `NICENANO` abrir, cole o `reset-firmware` (se necessário), repita o duplo clique e cole o firmware da respectiva metade.
+4. Quando a pasta `NICENANO` abrir, cole o `reset-firmware` (se estiver repareando), repita o duplo clique e cole o firmware da respectiva metade.
 
 *Dica: às vezes 1 único toque curto ou longo já ativa o modo `NICENANO`. Aguarde 1 a 2 segundos após tocar; é normal precisar tentar mais de uma vez.*
 
@@ -124,4 +129,4 @@ Antes de começar, **desligue as duas metades** e grave na ordem: **receptor →
 
 1. Desconecte e reconecte o receptor no computador.
 2. Desligue e ligue novamente as duas metades do teclado.
-3. Se continuar sem responder, verifique se você gravou o `reset-firmware` sem gravar o firmware definitivo depois, se houve algum erro no firmware customizado, ou se a atualização exigia `reset-firmware` em todas as três partes. Em qualquer desses casos, refaça o processo completo pelo **[Método físico](#ativar-modo-de-gravação-de-cada-parte-fisicamente)**.
+3. Se continuar sem responder, verifique se você gravou o `reset-firmware` sem gravar o firmware definitivo depois, se houve algum erro no firmware customizado, ou se a atualização exigia `reset-firmware` em todas as três partes. Em qualquer desses casos, refaça o processo completo pelo **[Método 2 (físico)](#ativar-modo-de-gravação-de-cada-parte-fisicamente)**.

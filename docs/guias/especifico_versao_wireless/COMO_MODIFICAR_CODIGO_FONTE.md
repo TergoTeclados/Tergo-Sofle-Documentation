@@ -48,10 +48,10 @@ Na maioria das personalizações, você edita apenas os arquivos dentro do `zmk-
 |---|---|
 | `config/sofle.keymap` | Layout das teclas, camadas, macros, combos, rotação padrão dos knobs e passo do scroll |
 | `config/sofle.conf` | Configurações gerais, como o tempo para o teclado entrar em modo de descanso |
-| `config/west.yml` | Define qual repositório e versão do núcleo ZMK será baixado na compilação (atualmente aponta para o fork `TergoTeclados/zmk`) |
+| `config/west.yml` | Define qual repositório e versão do núcleo ZMK será baixado na compilação (atualmente aponta para o fork `TergoTeclados/zmk`, na branch `tergo-v0.3`) |
 | `src/behaviors/` e `dts/bindings/` | Behaviors customizados da Tergo (giro dos knobs no ZMK Studio e scroll de mouse por passo) |
 | `boards/shields/dongle_display` | Configuração da tela OLED do receptor |
-| `VERSION` | Versão do firmware exibida na tela do receptor quando a camada de ajustes está ativa |
+| `VERSION` | Versão do firmware exibida na tela do receptor quando a camada de ajustes está ativa (junto com a versão do display, `DispV1` ou `DispV2`) |
 | `boards/shields/sofle` | Definição de hardware e layout físico do receptor (`sofle_dongle.overlay`) |
 | `local-build/` | Scripts e guias técnicos para quem prefere compilar localmente |
 | `build.yaml` e `.github/` | Definem os 7 arquivos `.uf2` que o GitHub Actions compila automaticamente |
@@ -103,7 +103,7 @@ Os scripts prontos em `local-build/` organizam tudo automaticamente em pastas ir
 ```text
 sua-pasta-de-projetos/
 ├── zmk-config-tergo-sofle/   # Suas configurações, shields, behaviors e build-artifacts/
-├── zmk/                      # Cópia local do fork TergoTeclados/zmk + workspace West
+├── zmk/                      # Cópia local do fork TergoTeclados/zmk (branch tergo-v0.3) + workspace West
 └── zmk-workspace/            # Toolchain isolada (Python 3.12, Zephyr SDK ARM e protoc)
 ```
 
@@ -190,7 +190,8 @@ Os arquivos `.uf2` gerados são copiados automaticamente para a pasta `build-art
   - Alterou apenas código `.c` / `.h` (no `zmk/app/src/` ou em `src/behaviors/` / `dongle_display/`): **não precisa** de pristine; o build incremental leva de 3 a 10 segundos.
   - Alterou `sofle.keymap`, `.overlay`, `sofle.conf`, `Kconfig` ou `CMakeLists.txt`: **use `-Pristine` / `--pristine`** para garantir que Devicetree e Kconfig sejam regenerados corretamente.
 - **Editando o núcleo do firmware (`../zmk`):**
-  - Se você precisar alterar arquivos em `../zmk/app/src/` e quiser que o **GitHub Actions** do seu fork do `zmk-config-tergo-sofle` também compile com essas mudanças, crie um fork de `TergoTeclados/zmk`, envie suas alterações para uma branch ou tag e atualize o `remote` e `revision` em `config/west.yml`.
+  - A branch principal do firmware da Tergo no fork `TergoTeclados/zmk` é a **`tergo-v0.3`** (não use a branch `main`, que acompanha o ZMK upstream). Se você clonar ou fizer fork manualmente desse repositório, confira se está na branch `tergo-v0.3`.
+  - Se você precisar alterar arquivos em `../zmk/app/src/` e quiser que o **GitHub Actions** do seu fork do `zmk-config-tergo-sofle` também compile com essas mudanças, crie um fork de `TergoTeclados/zmk`, envie suas alterações a partir da branch `tergo-v0.3` para uma branch ou tag sua e atualize o `remote` e `revision` em `config/west.yml`.
 - **Depurando com logs USB:**
   - Passe `-UsbLogging` (Windows) ou `--usb-logging` (Linux/macOS) no script de build para gerar um arquivo `*_logging.uf2` com o snippet `zmk-usb-logging`, e acompanhe os logs via monitor serial (como `python -m serial.tools.miniterm <porta> 115200`).
 - **Inspecionando o resultado da compilação:**
