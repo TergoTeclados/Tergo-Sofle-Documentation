@@ -114,6 +114,10 @@ const config: Config = {
         name: 'algolia-site-verification',
         content: '4384C9508F6A5A1E',
       },
+      {
+        name: 'google-site-verification',
+        content: 'c7qtVWv4FL6sgZnKC1UABogLz8lvXKo0YZmf4ULqnP0',
+      },
     ],
     navbar: {
       title: 'Tergo Wiki',
