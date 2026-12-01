@@ -22,7 +22,7 @@ Este guia interno define o formato, o tom e as regras para escrever notas de rel
 
 ## Compatibilidade com o Hub de Firmware da documentação
 
-A página [Firmware e Atualizações](https://tergoteclados.github.io/Tergo-Sofle-Documentation/docs/FIRMWARE) puxa automaticamente o texto da última release do GitHub (`src/components/FirmwareReleases/index.tsx`). Para que as notas fiquem bonitas tanto no **GitHub Releases** quanto no **site da documentação**:
+A página [Firmware e Atualizações](https://docs.tecladoergonomico.com.br/docs/FIRMWARE) puxa automaticamente o texto da última release do GitHub (`src/components/FirmwareReleases/index.tsx`). Para que as notas fiquem bonitas tanto no **GitHub Releases** quanto no **site da documentação**:
 
 - **Use:** títulos (`##`, `###`), parágrafos, listas com `-`, `**negrito**`, `` `código` `` e `[links](https://...)`.
 - **Evite:** blocos de alerta do GitHub (`> [!TIP]`, `> [!IMPORTANT]`, `> [!NOTE]`), tabelas Markdown e `*itálico*` com asterisco simples. O renderizador da página de firmware não interpreta `> [!TIP]` nem itálico, exibindo esses símbolos literalmente. Prefira parágrafos começando com `**Dica:**` ou `**Importante:**`.
@@ -38,12 +38,12 @@ A página [Firmware e Atualizações](https://tergoteclados.github.io/Tergo-Sofl
 - **Arquivos `.uf2`:**
   - `firmware_tergo_sofle_v109_abnt2.uf2`
   - `firmware_tergo_sofle_v109_internacional.uf2`
-- **Link do guia de atualização:** `https://tergoteclados.github.io/Tergo-Sofle-Documentation/docs/guias/especifico_versao_padrao/COMO_ATUALIZAR_FIRMWARE`
+- **Link do guia de atualização:** `https://docs.tecladoergonomico.com.br/docs/guias/especifico_versao_padrao/COMO_ATUALIZAR_FIRMWARE`
 
 ### Versão Sem fio / Wireless (`TergoTeclados/zmk-config-tergo-sofle`)
 - **Tag:** `vX.Y.Z` (ex.: `v1.4.0`)
 - **Título da release:** `Tergo Sofle Wireless v1.4.0`
-- **Link do guia de atualização:** `https://tergoteclados.github.io/Tergo-Sofle-Documentation/docs/guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE`
+- **Link do guia de atualização:** `https://docs.tecladoergonomico.com.br/docs/guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE`
 
 ---
 
@@ -52,13 +52,13 @@ A página [Firmware e Atualizações](https://tergoteclados.github.io/Tergo-Sofl
 ```markdown
 Firmware oficial do [teclado Tergo Sofle](https://tecladoergonomico.com.br/) na versão **Com fio**.
 
-Consulte o [Guia de Atualização do Firmware (Com fio)](https://tergoteclados.github.io/Tergo-Sofle-Documentation/docs/guias/especifico_versao_padrao/COMO_ATUALIZAR_FIRMWARE) para atualizar o seu teclado passo a passo.
+Consulte o [Guia de Atualização do Firmware (Com fio)](https://docs.tecladoergonomico.com.br/docs/guias/especifico_versao_padrao/COMO_ATUALIZAR_FIRMWARE) para atualizar o seu teclado passo a passo.
 
 **Qual arquivo baixar?** Escolha a versão **ABNT2** (padrão brasileiro, com `Ç`) ou **Internacional** (padrão ANSI), conforme o layout que você utiliza.
 
 ## Novidades desta versão (`vX.YZ`)
 
-- **Recurso principal:** explicação clara e direta do benefício, com link para a [seção correspondente da documentação](https://tergoteclados.github.io/Tergo-Sofle-Documentation/docs/MANUAL_TERGO_SOFLE) quando útil.
+- **Recurso principal:** explicação clara e direta do benefício, com link para a [seção correspondente da documentação](https://docs.tecladoergonomico.com.br/docs/MANUAL_TERGO_SOFLE) quando útil.
 - **Outro destaque ou melhoria:** descrição objetiva, sem jargão desnecessário.
 - **Mais estabilidade (opcional):** descrição serena de ajustes internos ou comportamentos incomuns resolvidos.
 
@@ -75,7 +75,7 @@ Consulte o [Guia de Atualização do Firmware (Com fio)](https://tergoteclados.g
 ```markdown
 Firmware oficial do [teclado Tergo Sofle](https://tecladoergonomico.com.br/) na versão **Sem fio (Wireless)**.
 
-Consulte o [Guia de Atualização do Firmware (Wireless)](https://tergoteclados.github.io/Tergo-Sofle-Documentation/docs/guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE) para atualizar o seu teclado passo a passo.
+Consulte o [Guia de Atualização do Firmware (Wireless)](https://docs.tecladoergonomico.com.br/docs/guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE) para atualizar o seu teclado passo a passo.
 
 **Não sabe quais arquivos baixar?** O guia acima explica como escolher entre **ABNT2 / ANSI** e **displayV1 / displayV2**.
 

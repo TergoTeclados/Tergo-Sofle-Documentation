@@ -9,7 +9,7 @@ sidebar_position: 99
   <div className="software-card">
     <span className="software-card-badge">Versão com fio</span>
     <div className="software-card-icon">
-      <a href="https://vial.rocks/" target="_blank" rel="noopener noreferrer"><img src="/Tergo-Sofle-Documentation/img/vial-icon.png" alt="Logo do Vial" /></a>
+      <a href="https://vial.rocks/" target="_blank" rel="noopener noreferrer"><img src="/img/vial-icon.png" alt="Logo do Vial" /></a>
     </div>
     <h2 className="software-card-title">Vial</h2>
     <p className="software-card-desc">Visualize o mapa de teclas e personalize camadas, atalhos e RGB em tempo real.</p>
@@ -24,7 +24,7 @@ sidebar_position: 99
   <div className="software-card">
     <span className="software-card-badge">Versão sem fio (Wireless)</span>
     <div className="software-card-icon">
-      <a href="https://zmk.studio/" target="_blank" rel="noopener noreferrer"><img src="/Tergo-Sofle-Documentation/img/zmk-icon.png" alt="Logo do ZMK Studio" /></a>
+      <a href="https://zmk.studio/" target="_blank" rel="noopener noreferrer"><img src="/img/zmk-icon.png" alt="Logo do ZMK Studio" /></a>
     </div>
     <h2 className="software-card-title">ZMK Studio</h2>
     <p className="software-card-desc">Consulte e altere o mapeamento das teclas e camadas do seu teclado sem fio.</p>

@@ -1,4 +1,5 @@
 import React from 'react';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './styles.module.css';
 
 interface YouTubeVideoProps {
@@ -43,7 +44,7 @@ export default function YouTubeVideo({
       ) : (
         <a href={youtubeUrl} target="_blank" rel="noopener noreferrer" className={styles.link}>
           <img 
-            src="/Tergo-Sofle-Documentation/img/youtube-icon.png" 
+            src={useBaseUrl('/img/youtube-icon.png')} 
             alt={title || 'Assistir no YouTube'} 
             className={styles.icon}
           />
