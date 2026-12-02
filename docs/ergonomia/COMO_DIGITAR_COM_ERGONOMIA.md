@@ -38,7 +38,7 @@ Mais importante do que "ficar rígido" na posição da foto é observar três po
 
 ## 2. Como posicionar as duas metades na mesa
 
-A grande vantagem de um teclado dividido é a liberdade de adaptar a posição ao seu corpo. Não existe uma única posição "certa", mas há uma regra de ouro: **mantenha as mãos retas em relação aos antebraços**.
+A grande vantagem de um teclado dividido (split) é a liberdade de adaptar a posição ao seu corpo. Não existe uma única posição "certa", mas há uma regra de ouro: **mantenha as mãos retas em relação aos antebraços**.
 
 ### Evite desvio ulnar e radial
 
