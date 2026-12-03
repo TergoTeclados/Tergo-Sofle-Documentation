@@ -1,6 +1,7 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {SITEMAP_IGNORE_PATTERNS} from './src/config/noIndexRoutes';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -47,21 +48,12 @@ const config: Config = {
           editUrl:
             'https://github.com/TergoTeclados/Tergo-Sofle-Documentation/edit/main/',
         },
-        blog: {
-          showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          editUrl:
-            'https://github.com/TergoTeclados/Tergo-Sofle-Documentation/edit/main/',
-          // Useful options to enforce blogging best practices
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-        },
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
+        },
+        sitemap: {
+          ignorePatterns: SITEMAP_IGNORE_PATTERNS,
         },
       } satisfies Preset.Options,
     ],
