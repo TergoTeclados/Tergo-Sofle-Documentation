@@ -13,7 +13,8 @@
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
-    "keymaps": "uv run scripts/generate_keymaps.py"
+    "keymaps": "uv run scripts/generate_keymaps.py",
+    "llms": "node scripts/generate-llms.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "^3.9.2",

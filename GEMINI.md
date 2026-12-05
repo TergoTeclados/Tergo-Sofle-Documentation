@@ -29,3 +29,7 @@ Estas diretrizes se aplicam a toda a documentação e páginas deste repositóri
 - Sempre que redigir ou revisar notas de release para os firmwares **Com fio** (`vial-qmk-firmware`) ou **Sem fio (Wireless)** (`zmk-config-tergo-sofle`), consulte `static/img/misc/PADRAO_NOTAS_DE_RELEASE.md`.
 - Descreva correções de forma serena e construtiva (evite linguagem alarmante sobre bugs) e mantenha o Markdown compatível com o renderizador da página `docs/FIRMWARE.mdx` (evite `> [!TIP]`/`> [!IMPORTANT]` e `*itálico*`).
 
+## Índice para IA (`llms.txt` e `llms-full.txt`)
+- Todo `npm run build` / `yarn build` (incluindo o deploy do GitHub Pages) gera automaticamente `llms.txt`, `llms-full.txt` e espelhos limpos em `llms/*.md` a partir de `docs/` via `scripts/generate-llms.mjs` (plugado no `docusaurus.config.ts`).
+- Não commite arquivos gerados manualmente em `static/`; para testar localmente, execute `npm run llms` (saída em `build/`).
+

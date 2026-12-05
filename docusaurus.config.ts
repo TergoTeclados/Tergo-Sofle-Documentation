@@ -1,3 +1,5 @@
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
@@ -57,6 +59,24 @@ const config: Config = {
         },
       } satisfies Preset.Options,
     ],
+  ],
+
+  plugins: [
+    function llmsTxtPlugin(context) {
+      return {
+        name: 'tergo-llms-txt',
+        async postBuild({outDir}) {
+          const scriptUrl = pathToFileURL(
+            path.join(context.siteDir, 'scripts', 'generate-llms.mjs'),
+          ).href;
+          const {generateLlms} = await import(scriptUrl);
+          const result = generateLlms({repoRoot: context.siteDir, outDir});
+          console.log(
+            `[tergo-llms-txt] Gerados llms.txt (${(result.llmsTxtBytes / 1024).toFixed(1)} KB), llms-full.txt (${(result.llmsFullTxtBytes / 1024).toFixed(1)} KB) e ${result.count} arquivos .md em llms/.`,
+          );
+        },
+      };
+    },
   ],
 
   themeConfig: {
