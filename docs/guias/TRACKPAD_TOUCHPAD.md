@@ -8,7 +8,7 @@ description: 'Guia de uso, gestos, ajustes e cuidados do módulo trackpad (touch
 
 <!-- TODO antes do lançamento:
   1. Adicionar foto real do módulo trackpad/touchpad montado na metade direita do Tergo Sofle.
-  2. Adicionar foto real da tela OLED esquerda no modo animação (meteoro) com o nome da camada no rodapé.
+  2. Adicionar foto real da tela OLED esquerda no modo animação (lua com estrela cadente) com o nome da camada no rodapé.
   3. Validar e confirmar os gestos e parâmetros finais na implementação da versão Sem fio (Wireless / ZMK).
 -->
 
@@ -43,7 +43,7 @@ Além dos gestos direto na superfície, você pode combinar o touchpad com os bo
 ### Versão Com fio
 - O módulo trackpad ocupa o espaço da **tampa direita** (onde normalmente ficaria a segunda tela OLED com arte animada).
 - Se o seu teclado possui tela OLED, ela fica instalada na **metade esquerda**, concentrando as informações principais (camada ativa, status e indicadores como `CapsLock`, além da versão do firmware e ajustes de RGB ao segurar a camada de ajustes).
-- **Prefere ver a animação do meteoro da Tergo na tela esquerda?** Se você já se acostumou com as camadas, basta segurar a camada de ajustes e pressionar `U` (`OLED Anim. ON/OFF`). A escolha fica salva no teclado: nas camadas base a tela exibe a animação com `Tergo` na última linha e, sempre que você ativar outra camada, essa última linha muda automaticamente para mostrar o nome (ou número) da camada ativa.
+- **Prefere ver a lua da Tergo, com a estrela cadente, na tela esquerda?** Se você já se acostumou com as camadas, basta segurar a camada de ajustes e pressionar `U` (`OLED Anim. ON/OFF`). A escolha fica salva no teclado: nas camadas base a tela exibe a animação com `Tergo` na última linha e, sempre que você ativar outra camada, essa última linha muda automaticamente para mostrar o nome (ou número) da camada ativa.
 - Ao tocar ou mover o dedo no touchpad, a tela OLED esquerda acorda automaticamente junto com o teclado.
 
 ### Versão Sem fio (Wireless)
