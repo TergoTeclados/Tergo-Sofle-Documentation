@@ -15,6 +15,8 @@ Se o seu Tergo Sofle conta com o módulo **trackpad (touchpad) integrado**, ele 
 
 A proposta é permitir que você mova o cursor, clique, role páginas e faça pequenos ajustes sem precisar tirar a mão da posição de digitação. Ele já chega pronto para uso, sem necessidade de instalar drivers no computador.
 
+*Comprou o módulo avulso para instalar em um Tergo Sofle que você já tem? Veja o passo a passo completo em [Instalar módulo Trackpad / Touchpad integrado](../CUIDADOS_E_RESOLUCAO/manutencao/INSTALAR_MODULO_TRACKPAD.md).*
+
 ---
 
 ## Gestos padrão (prontos para usar)
@@ -99,6 +101,6 @@ Sim. O módulo fica montado acima da área das teclas e do botão giratório dir
 <details>
 <summary><strong>Posso instalar o trackpad depois, se meu Tergo Sofle veio sem?</strong></summary>
 
-Como o módulo exige ligação elétrica interna, estrutura dedicada e firmware configurado, a instalação posterior pode ser feita pela nossa assistência técnica. Fale com a gente pela [página de suporte](https://tecladoergonomico.com.br/suporte) para verificar a compatibilidade com a geração do seu teclado.
+Sim. O módulo trackpad (touchpad) avulso já vai com os pinos (header) prontos para encaixar sem solda: você pode optar por receber em casa e seguir o [guia passo a passo de instalação](../CUIDADOS_E_RESOLUCAO/manutencao/INSTALAR_MODULO_TRACKPAD.md) (incluindo atualização de firmware), ou enviar seu teclado para a nossa equipe fazer a instalação pelo [Formulário de Assistência Técnica](https://tecladoergonomico.com.br/suporte/assistencia).
 
 </details>
