@@ -90,7 +90,7 @@ Reconecte os cabos (ou ligue a chave lateral no Wireless) e faça um teste rápi
 4. **2 dedos deslizando:** confirme a rolagem (scroll).
 5. **Segurar 1 dedo (~0,2 s) e arrastar:** confirme o arraste de janelas ou seleção de texto.
 
-Para ver todas as dicas de uso, ajustes de sensibilidade no Windows/macOS/Linux e cuidados de limpeza, consulte o guia [Trackpad / Touchpad integrado](../../guias/TRACKPAD_TOUCHPAD.md).
+Para ver todas as dicas de uso, ajustes de sensibilidade no Windows/macOS/Linux e cuidados de limpeza, consulte a seção de **Trackpad / Touchpad integrado** no [Manual (Com fio)](../../MANUAL_TERGO_SOFLE.mdx#trackpad-touchpad) ou no [Manual (Sem fio / Wireless)](../../MANUAL_TERGO_SOFLE_WIRELESS.mdx#trackpad-touchpad).
 
 ---
 
