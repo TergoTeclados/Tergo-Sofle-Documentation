@@ -1,22 +1,47 @@
+import TrackpadGestureIcon from '@site/src/components/TrackpadGestureIcon';
+
 Se o seu Tergo Sofle conta com o módulo **trackpad (touchpad) integrado**, ele fica posicionado na parte superior da **metade direita**, no lugar da tampa superior, mantendo todas as 60 teclas e os botões giratórios (knobs) livres.
 
 A proposta é permitir que você mova o cursor, clique, role páginas e faça pequenos ajustes sem precisar tirar a mão da posição de digitação. Ele já chega pronto para uso, sem necessidade de instalar drivers no computador.
 
 ### Gestos padrão (prontos para usar)
 
-O módulo usa um sensor capacitivo de `43 × 40 mm` que reconhece gestos com um ou dois dedos diretamente no hardware:
+O módulo tem superfície de toque de `43 × 40 mm` e reconhece gestos com um ou dois dedos diretamente no hardware:
 
 | Ação | Como fazer no trackpad / touchpad |
 | --- | --- |
-| **Mover o cursor** | Deslize **1 dedo** pela superfície. |
-| **Clique esquerdo** | Dê **1 toque rápido (tap)** com **1 dedo**. |
-| **Clique direito** | Dê **1 toque rápido (tap)** com **2 dedos** ao mesmo tempo. |
-| **Rolagem (scroll)** | Deslize **2 dedos** juntos na vertical (cima/baixo) ou na horizontal (esquerda/direita). |
-| **Clicar e arrastar** | **Segure 1 dedo** parado por uma fração de segundo (~0,2 s) até ativar o clique e então arraste o dedo para mover janelas, arquivos ou selecionar textos. Solte o dedo para liberar. |
+| <TrackpadGestureIcon tipo="mover" /> **Mover o cursor** | Deslize **1 dedo** pela superfície. |
+| <TrackpadGestureIcon tipo="clique-esquerdo" /> **Clique esquerdo** | Dê **1 toque rápido (tap)** com **1 dedo**. |
+| <TrackpadGestureIcon tipo="clique-direito" /> **Clique direito** | Dê **1 toque rápido (tap)** com **2 dedos** ao mesmo tempo. |
+| <TrackpadGestureIcon tipo="rolagem" /> **Rolagem (scroll)** | Deslize **2 dedos** juntos na vertical (cima/baixo) ou na horizontal (esquerda/direita). |
+| <TrackpadGestureIcon tipo="arrastar" /> **Clicar e arrastar** | **Segure 1 dedo** parado por uma fração de segundo (~0,2 s) até ativar o clique e então arraste o dedo para mover janelas, arquivos ou selecionar textos. Solte o dedo para liberar. |
 
-:::tip Dica para arrastar textos ou fazer cliques frequentes
-Além dos gestos direto na superfície, você pode combinar o touchpad com os botões de clique da **camada Mouse** do Tergo Sofle (por exemplo, segurar o clique esquerdo ou clique do meio com a mão esquerda enquanto desliza o cursor com a mão direita). Você também pode remapear cliques de mouse para qualquer tecla pelo software de customização do seu teclado.
-:::
+### Botões do mouse automáticos nos polegares (camada Touch)
+
+Além dos gestos direto na superfície, o teclado ativa automaticamente uma camada dedicada (**camada `Touch`**, índice `8`) assim que você desliza o dedo no trackpad:
+
+![Camada automática do trackpad com botões de mouse nos polegares](/img/keymaps/mouse-touchpad.svg)
+
+Com ela ativa, as **três teclas do polegar esquerdo** (mão oposta ao trackpad) passam a funcionar como botões físicos de mouse:
+
+- **Espaço:** botão esquerdo (`Mouse Left`)
+- **Tecla de Símbolos (L2):** botão direito (`Mouse Right`)
+- **Alt esquerdo:** botão do meio (`Mouse Middle`)
+
+Isso torna muito mais confortável e preciso **clicar e arrastar**, **selecionar textos**, **abrir abas com o botão do meio** ou fazer vários cliques rápidos sem mexer o cursor sem querer.
+
+**Como a camada volta para a digitação normal:**
+- Todas as demais teclas permanecem **transparentes** (`▽`): se você voltar a digitar qualquer letra, ela sai normalmente e a camada é desativada na hora.
+- Se você apenas soltar o trackpad sem apertar nada, a camada desativa sozinha em menos de 1 segundo (`0,7 s`).
+- Enquanto você **mantiver um botão de mouse segurado** (por exemplo, arrastando uma janela ou selecionando texto), a camada permanece ativa até você soltar a tecla.
+- Também há uma pequena proteção logo após digitar (`0,2 s`) e um deslocamento mínimo de movimento para evitar acionamentos acidentais por esbarrões.
+
+**Atalhos e personalização:**
+- **Ligar ou desligar a ativação automática** (a escolha fica salva na memória do teclado):
+  - **Versão Com fio:** segure a camada de **Ajustes** e pressione `I` (`Auto Mouse ON/OFF`).
+  - **Versão Sem fio (Wireless):** segure a camada de **Ajustes** e pressione `Y` (`Auto Mouse ON/OFF`).
+- **Cor RGB da camada Touch (versão Com fio):** se você usa a mudança de cor por camada e prefere que o teclado não troque de cor ao tocar no trackpad, segure **Ajustes** e pressione `O` (`RGB Touch ON/OFF`). As demais camadas continuam mudando de cor normalmente.
+- **Customizar as teclas:** a camada `Touch` (camada `8`) pode ser editada livremente no Vial ou no ZMK Studio. Você pode, por exemplo, mover os cliques para o polegar direito ou adicionar atalhos como `Ctrl+C`/`Ctrl+V` e rolagem.
 
 <details>
 <summary><strong>Ajustar velocidade, sensibilidade e direção da rolagem</strong></summary>
@@ -46,7 +71,7 @@ Alguns gestos extras do sensor (como *swipe* rápido para voltar/avançar e *pin
 **Cuidados e limpeza**
 
 - **Limpeza:** use um pano de microfibra seco ou levemente umedecido com água para tirar poeira ou marcas de dedo da superfície. Evite álcool em excesso, solventes ou produtos abrasivos.
-- **Dedos limpos e secos:** assim como em notebooks e celulares, sensores capacitivos respondem melhor com as mãos limpas e secas.
+- **Dedos limpos e secos:** assim como em notebooks e celulares, a superfície de toque responde melhor com as mãos limpas e secas.
 - **Não force a tampa superior:** a camada de toque fica acoplada diretamente ao sensor interno para manter a sensibilidade uniforme. Evite tentar levantar ou descolar a superfície por conta própria.
 
 **Dúvidas comuns**

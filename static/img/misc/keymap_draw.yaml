@@ -208,8 +208,8 @@ layers:
   - 'RGB ON/OFF'
   - 'Camada RGB ON/OFF'
   - 'OLED Anim. ON/OFF'
-  - ''
-  - ''
+  - 'Auto Mouse ON/OFF'
+  - 'RGB Touch ON/OFF'
   - ''
   - {t: ▽, type: trans}
   - 'RGB Speed-'
@@ -267,7 +267,7 @@ layers:
   - ''
   - ''
   - ''
-  - ''
+  - 'Auto Mouse ON/OFF'
   - ''
   - '🛜 Clear All'
   - ''
@@ -490,6 +490,67 @@ layers:
   - 'Mouse Right'
   - 'Mouse Left'
   - 'Mouse Middle'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Mouse (Trackpad / Touchpad):
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - 'Mouse Middle'
+  - 'Mouse Left'
+  - 'Mouse Right'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Exemplo Home Row Mod: [ESC, '1 !', '2 @', '3 #', '4 $', '5 %', '6 ^', '7 &', '8 *', '9 (', '0 )', '- _', TAB, Q, W, E, R, T, Y, U, I, O, P, BSPC, LSFT, {h: GUI, t: A, type: held}, {h: ALT, t: S, type: held}, {h: CTRL, t: D, type: held}, {h: SFT, t: F, type: held}, G, H, {h: SFT, t: J, type: held}, {h: CTRL, t: K, type: held}, {h: ALT, t: L, type: held}, {h: GUI, t: '; :', type: held}, ''' "', LCTL, Z, X, C,

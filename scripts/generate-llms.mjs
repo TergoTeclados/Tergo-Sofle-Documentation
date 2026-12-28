@@ -123,6 +123,9 @@ function cleanMdxToMarkdown(rawBody, currentFilePath) {
   text = text.replace(/^\s*import\s+[\s\S]*?from\s+['"][^'"]+['"]\s*;?\s*$/gm, '');
   text = text.replace(/\{\/\*[\s\S]*?\*\/\}/g, '');
 
+  // Strip purely decorative inline gesture icons
+  text = text.replace(/<TrackpadGestureIcon\b[^>]*\/>\s*/g, '');
+
   // Convert <YouTubeVideo ... /> components to plain links
   text = text.replace(/<YouTubeVideo\b([\s\S]*?)\/>/g, (_match, attrs) => {
     const idMatch = attrs.match(/videoId\s*=\s*["']([^"']+)["']/);

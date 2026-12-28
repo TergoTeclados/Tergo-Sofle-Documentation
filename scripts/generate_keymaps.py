@@ -45,6 +45,7 @@ LAYER_SLUGS: dict[str, str] = {
     "Mídia": "midia",
     "Teclado Numérico": "numerico",
     "Simulador de Mouse (modo Adepto)": "mouse-modo-adepto",
+    "Mouse (Trackpad / Touchpad)": "mouse-touchpad",
     "Exemplo Home Row Mod": "exemplo-home-row-mod",
     "Receptor - Ativar modo de gravação": "ativar-bootloader-receptor",
     "Desbloquear ZMK Studio (Forma 1)": "desbloquear-zmk-studio-forma-1",
