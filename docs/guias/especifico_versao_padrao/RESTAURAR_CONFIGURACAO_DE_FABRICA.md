@@ -2,13 +2,13 @@
 
 Este guia mostra como limpar todas as customizações feitas pelo Vial e devolver seu Tergo Sofle (com fio) ao layout padrão de fábrica.
 
-## 1. Salve um backup antes (opcional)
+## Salve um backup antes (opcional)
 
 Se quiser guardar seu layout atual antes de resetar:
 1. Abra o [aplicativo desktop do Vial](https://get.vial.today/download/).
 2. Clique em **File > Save current layout** (ou `Ctrl + S`) e salve o arquivo no seu computador.
 
-## 2. Restaure a metade esquerda
+## Restaure a metade esquerda
 
 Todas as customizações do Vial ficam salvas na placa controladora da **metade esquerda**, então você só precisa fazer o processo nela.
 
@@ -26,7 +26,7 @@ Use sempre a entrada **USB superior** da metade esquerda. As entradas laterais s
 
 *Nota: você não precisa repetir o processo na metade direita.*
 
-## 3. Confirme se voltou ao padrão
+## Confirme se voltou ao padrão
 
 1. Reconecte o teclado ao computador normalmente.
 2. Abra o Vial e confira se as teclas voltaram ao layout de fábrica.

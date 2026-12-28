@@ -11,14 +11,14 @@ Neste guia você aprende a trocar a imagem ou animação exibida na tela OLED do
 
 A função `render_logo` controla o desenho na tela OLED. A cada intervalo definido em `TIME_BETWEEN_LOOPING_ANIMATION`, o firmware percorre e renderiza os frames cadastrados, um por vez.
 
-## 1. Crie sua imagem ou animação
+## Crie sua imagem ou animação
 
 Use um editor de pixel art como o [Pixilart](https://www.pixilart.com/draw) (gratuito no navegador) ou o [Aseprite](https://www.aseprite.org/) (ótimo para animações).
 
 - **Resolução recomendada:** `32 x 128` pixels.
 - **Contraste:** prefira **fundo preto e traços brancos**, que ficam mais nítidos na tela OLED. *(Se a imagem tiver outra resolução, você ainda pode ajustá-la na etapa de conversão abaixo.)*
 
-## 2. Converta a imagem para código
+## Converta a imagem para código
 
 Acesse o [image2cpp](https://javl.github.io/image2cpp/) e siga estes passos:
 
@@ -27,7 +27,7 @@ Acesse o [image2cpp](https://javl.github.io/image2cpp/) e siga estes passos:
 3. Na seção 4, escolha **Plain bytes** em *Code output format* e **Vertical** em *Draw mode*.
 4. Clique em **Generate code** e copie os bytes gerados.
 
-## 3. Insira no código-fonte
+## Insira no código-fonte
 
 Escolha abaixo se você quer colocar uma **imagem estática** ou uma **animação**:
 

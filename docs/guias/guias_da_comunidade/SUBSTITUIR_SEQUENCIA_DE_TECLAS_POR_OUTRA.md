@@ -20,7 +20,7 @@ Imagine que você quer transformar `Ctrl + H / J / K / L` em setas de navegaçã
 - `Ctrl + K` → seta para cima (`⬆️`)
 - `Ctrl + J` → seta para baixo (`⬇️`)
 
-### 1. Configurar o *Trigger* (gatilho)
+### Configurar o *Trigger* (gatilho)
 
 No menu **Key Overrides** do Vial, configure o primeiro atalho (`Ctrl + H` → `⬅️`):
 
@@ -29,7 +29,7 @@ No menu **Key Overrides** do Vial, configure o primeiro atalho (`Ctrl + H` → `
 3. Na linha **Trigger mods**, clique em `LCtrl`.
 4. Em **Replacement**, selecione a tecla **seta para a esquerda**.
 
-### 2. Usar *Suppressed mods* para evitar que o `Ctrl` "vaze"
+### Usar *Suppressed mods* para evitar que o `Ctrl` "vaze"
 
 Se você testar agora segurando `Ctrl + H`, notará que o computador recebe `Ctrl + ⬅️` em vez de apenas `⬅️`, pois o `Ctrl` continua sendo enviado!
 
@@ -37,7 +37,7 @@ Para resolver isso, basta marcar **`LCtrl`** também na linha **Suppressed mods*
 
 Repita os passos para `J`, `K` e `L`. Agora sua navegação funciona até combinada com outros modificadores (como `Alt + ➡️` ou `Shift + ⬆️`).
 
-### 3. Evitar conflitos com *Negative mods*
+### Evitar conflitos com *Negative mods*
 
 **Atenção:** com a regra acima, os atalhos originais `Ctrl + H`, `Ctrl + J`, `Ctrl + K` e `Ctrl + L` ficam substituídos pelas setas.
 

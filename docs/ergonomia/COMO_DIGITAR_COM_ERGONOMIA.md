@@ -20,7 +20,7 @@ Não temos formação médica ou em fisioterapia. Caso você sinta dores persist
 
 ---
 
-## 1. Postura e posicionamento dos braços
+## Postura e posicionamento dos braços
 
 Você provavelmente já viu referências clássicas de postura ao computador, como a ilustração abaixo (retirada [deste artigo](https://fisiomedcuiaba.com.br/dicas-importantes-para-sentar-corretamente-em-frente-do-computador/)). Ela serve como uma boa base visual:
 
@@ -36,7 +36,7 @@ Mais importante do que "ficar rígido" na posição da foto é observar três po
 
 ---
 
-## 2. Como posicionar as duas metades na mesa
+## Como posicionar as duas metades na mesa
 
 A grande vantagem de um teclado dividido (split) é a liberdade de adaptar a posição ao seu corpo. Não existe uma única posição "certa", mas há uma regra de ouro: **mantenha as mãos retas em relação aos antebraços**.
 
@@ -74,7 +74,7 @@ Se a mudança parecer brusca nos primeiros dias, você pode deixar as metades qu
 
 ---
 
-## 3. Posicionamento das mãos, dedos e polegares
+## Posicionamento das mãos, dedos e polegares
 
 ### Dedos na fileira central (Home Row)
 
@@ -110,7 +110,7 @@ Em teclas tradicionais (que têm superfície curva), virar a fileira mais baixa 
 
 ---
 
-## 4. Como digitar e praticar
+## Como digitar e praticar
 
 ### Touch Typing e flutuação das mãos
 
@@ -160,7 +160,7 @@ Não! Seu cérebro cria memórias musculares separadas para cada formato. Quando
 
 ---
 
-## 5. Inclinadores e apoios de pulso
+## Inclinadores e apoios de pulso
 
 ### Inclinação lateral (Tenting)
 
@@ -192,7 +192,7 @@ Em vez de dobrar o pulso para cima (comum em teclados tradicionais), a inclinaç
 
 ---
 
-## 6. Bons hábitos no dia a dia
+## Bons hábitos no dia a dia
 
 ### Pausas e alongamentos
 

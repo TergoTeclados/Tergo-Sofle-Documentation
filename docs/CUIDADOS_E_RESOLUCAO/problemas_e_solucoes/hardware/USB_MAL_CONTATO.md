@@ -2,13 +2,13 @@
 
 Se a conexão USB da placa controladora está falhando ou desconectando quando você mexe no cabo, verifique primeiro as causas mais simples:
 
-## 1. Diagnóstico rápido
+## Diagnóstico rápido
 
 - **Inspecione a entrada USB:** veja se há sinais visíveis de dano ou folga.
 - **Teste outro cabo USB:** cabos desgastados são a causa mais frequente de mau contato.
 - **Limpe o conector:** com o teclado desligado, remova poeira ou fiapos acumulados dentro da entrada USB usando a vassourinha ou cuidadosamente com uma pinça.
 
-## 2. Se o defeito for na placa controladora
+## Se o defeito for na placa controladora
 
 Se outro cabo não resolveu e a entrada está limpa:
 

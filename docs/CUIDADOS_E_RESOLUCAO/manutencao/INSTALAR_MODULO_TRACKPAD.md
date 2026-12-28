@@ -29,14 +29,14 @@ Faça a instalação com calma, em uma mesa limpa e bem iluminada. Na versão **
 
 ---
 
-## Passo 1: Desligue o teclado
+## Desligue o teclado
 
 1. **Versão Com fio:** desconecte o cabo USB do computador e também o cabo USB-C que liga uma metade à outra.
 2. **Versão Sem fio (Wireless):** coloque a chave lateral da metade direita na posição **desligado**.
 
 ---
 
-## Passo 2: Remova a tampa direita (e a tela OLED direita, se houver)
+## Remova a tampa direita (e a tela OLED direita, se houver)
 
 1. Na **metade direita** do teclado, solte os **2 parafusos M2** que prendem a tampa superior (*cover*) aos pilares metálicos.
 2. Retire a tampa superior com cuidado e guarde os parafusos em um local seguro.
@@ -45,7 +45,7 @@ Faça a instalação com calma, em uma mesa limpa e bem iluminada. Na versão **
 
 ---
 
-## Passo 3: Encaixe os pinos e parafuse a base nos pilares M2
+## Encaixe os pinos e parafuse a base nos pilares M2
 
 :::tip Ordem importante
 Os 2 parafusos M2 ficam **por baixo** da superfície do trackpad. Por isso, encaixe os pinos e aperte os 2 parafusos da base **antes** de assentar a placa do sensor e a tampa superior.
@@ -62,7 +62,7 @@ Os 2 parafusos M2 ficam **por baixo** da superfície do trackpad. Por isso, enca
 
 ---
 
-## Passo 4: Acomode os fios e encaixe o topo do módulo
+## Acomode os fios e encaixe o topo do módulo
 
 1. Acomode os fios com folga dentro do vão interno abaixo do sensor, verificando se nenhum fio ficou prensado sob a borda do apoio.
 2. Assente o conjunto do **sensor capacitivo com a tampa superior (overlay)** no rebaixo da moldura até ficar perfeitamente nivelado com as bordas externas.
@@ -70,7 +70,7 @@ Os 2 parafusos M2 ficam **por baixo** da superfície do trackpad. Por isso, enca
 
 ---
 
-## Passo 5: Atualize o firmware do teclado
+## Atualize o firmware do teclado
 
 Com o hardware montado, falta apenas gravar o firmware com suporte ao trackpad (touchpad) integrado. O processo leva cerca de 5 a 10 minutos e não exige programação:
 
@@ -80,7 +80,7 @@ Com o hardware montado, falta apenas gravar o firmware com suporte ao trackpad (
 
 ---
 
-## Passo 6: Teste rápido
+## Teste rápido
 
 Reconecte os cabos (ou ligue a chave lateral no Wireless) e faça um teste rápido na área de trabalho:
 

@@ -36,7 +36,7 @@ Toda personalização ergonômica parte de três objetivos simples:
 
 ---
 
-## 1. Comece pelo simples: rearranjar teclas e camadas
+## Comece pelo simples: rearranjar teclas e camadas
 
 ### Aproximar símbolos frequentes da Home Row {#reposicionar-teclas-de-forma-que-as-teclas-mais-frequentes-fiquem-próximas-da-home-row}
 
@@ -54,7 +54,7 @@ Com uma tecla livre no dedão, você pode, por exemplo, deixar a **camada numér
 
 ---
 
-## 2. Teclas com duplo comportamento (Tap-Hold)
+## Teclas com duplo comportamento (Tap-Hold)
 
 Este é um dos recursos mais poderosos do Tergo Sofle: **uma mesma tecla faz duas coisas diferentes**:
 - **Toque rápido (Tap):** envia uma tecla comum (ex.: `Espaço` ou `CapsLock`).
@@ -107,7 +107,7 @@ O **ZMK Studio** já suporta duplo comportamento direto na interface visual. Par
 
 ---
 
-## 3. Menos cliques por ação: atalhos, macros e combos
+## Menos cliques por ação: atalhos, macros e combos
 
 ### Tecla + modificador em um único clique
 
@@ -175,7 +175,7 @@ Ainda não está disponível na interface do ZMK Studio. Para criar combos na ve
 
 ---
 
-## 4. Knobs / botões giratórios (opcional)
+## Knobs / botões giratórios (opcional)
 
 Se o seu Tergo Sofle possui **knobs** (também chamados de encoders ou botões giratórios), você pode atribuir qualquer tecla ou atalho ao giro no sentido horário e anti-horário.
 
@@ -215,7 +215,7 @@ Se o seu teclado estiver em uma versão anterior à `v1.4.0`, ou se você quiser
 
 ---
 
-## 5. Para ir além: layouts alternativos e Miryoku
+## Para ir além: layouts alternativos e Miryoku
 
 Esta seção é totalmente opcional, mas muito interessante para quem gosta de explorar o universo dos teclados ergonômicos.
 
@@ -259,7 +259,7 @@ Para ler a imagem abaixo, observe o texto colorido na parte inferior de cada **t
 
 ---
 
-## 6. Próximos passos e guias da comunidade
+## Próximos passos e guias da comunidade
 
 Quando já estiver confortável com a digitação no dia a dia, experimente ativar o **Modo Adepto** do seu teclado para sentir na prática o Home Row Mod e as camadas nos polegares, e vá refinando cada detalhe aos poucos.
 

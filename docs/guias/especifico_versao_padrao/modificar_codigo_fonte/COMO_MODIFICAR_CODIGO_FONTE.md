@@ -16,7 +16,7 @@ Este guia é voltado para quem quer editar diretamente o código-fonte do [firmw
 Você não precisa fazer todas as alterações e comandos na mão. Ferramentas de IA que rodam direto no computador e acessam a pasta do projeto (como editores com agente integrado ou assistentes de terminal) facilitam muito na hora de preparar o ambiente, navegar pela pasta `keyboards/tergo_sofle`, editar código em C e corrigir eventuais erros de compilação. Basta abrir a pasta clonada na ferramenta e explicar em português o que você deseja alterar.
 :::
 
-## 1. Preparar o ambiente
+## Preparar o ambiente
 
 1. Siga até o tópico 3 do guia oficial [Setting Up Your QMK Environment](https://docs.qmk.fm/#/newbs_getting_started) e não esqueça de rodar `qmk setup`.
 2. Faça um fork ou clone o [repositório Vial-QMK da Tergo](https://github.com/TergoTeclados/vial-qmk-firmware). *(Se preferir usar interface visual para o Git, recomendamos o [GitHub Desktop](https://desktop.github.com/).)*
@@ -33,7 +33,7 @@ Como o repositório tem muitos arquivos e submódulos, as operações de Git pod
 - **Linux / macOS:** `./setup-git-optimizations.sh`
 :::
 
-## 2. Editar e compilar o firmware
+## Editar e compilar o firmware
 
 As configurações específicas do teclado ficam em `keyboards/tergo_sofle`. Faça suas alterações lá e, para compilar:
 
@@ -43,7 +43,7 @@ As configurações específicas do teclado ficam em `keyboards/tergo_sofle`. Fa�
 
 *Nota: mesmo que o seu teclado não tenha RGB ou telas OLED, você não precisa desabilitar esses recursos no código; o firmware funciona normalmente.*
 
-## 3. Gravar no teclado
+## Gravar no teclado
 
 Pegue o arquivo `.uf2` gerado e grave nas duas metades seguindo o [guia de atualização de firmware](../COMO_ATUALIZAR_FIRMWARE.md).
 

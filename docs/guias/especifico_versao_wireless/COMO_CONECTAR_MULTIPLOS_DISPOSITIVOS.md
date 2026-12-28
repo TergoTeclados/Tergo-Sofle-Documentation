@@ -8,7 +8,7 @@ Todas as conexões são gerenciadas pelo receptor usando atalhos na **camada de 
 
 ---
 
-## 1. Como parear um novo dispositivo
+## Como parear um novo dispositivo
 
 1. **Escolha um perfil Bluetooth (1 a 5):** segure a tecla da camada de ajustes e pressione o número desejado (ex.: `1` para o perfil `BT1`).
 2. **Limpe o perfil se já foi usado antes:** ainda na camada de ajustes, pressione `K` (`Clear Profile`).
@@ -22,7 +22,7 @@ Teclados com firmware a partir da versão `v1.3.0` (ou enviados a partir de 31/0
 
 ---
 
-## 2. Como alternar entre dispositivos
+## Como alternar entre dispositivos
 
 Com seus dispositivos já pareados, use os atalhos na **camada de ajustes**:
 
@@ -37,7 +37,7 @@ Com seus dispositivos já pareados, use os atalhos na **camada de ajustes**:
 
 ---
 
-## 3. Como ler os ícones na tela do receptor
+## Como ler os ícones na tela do receptor
 
 No canto superior esquerdo da tela do receptor:
 - **Primeiro ícone (receptor USB):** `✓` indica comunicação ativa com o PC; `X` indica sem comunicação.

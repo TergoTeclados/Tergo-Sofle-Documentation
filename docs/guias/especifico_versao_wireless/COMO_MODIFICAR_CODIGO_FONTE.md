@@ -24,13 +24,13 @@ Você não precisa fazer todas as alterações e comandos na mão. Ferramentas d
 
 A grande vantagem do ZMK é que **você não precisa instalar nada no seu computador** para compilar alterações de keymap, configurações ou behaviors do repositório: o próprio GitHub Actions gera todos os arquivos `.uf2` automaticamente a cada `push`.
 
-### 1. Preparar seu fork no GitHub
+### Preparar seu fork no GitHub
 
 1. Faça um **fork** do [repositório do Tergo Sofle Wireless](https://github.com/TergoTeclados/zmk-config-tergo-sofle).
 2. No seu fork, abra a aba **Actions** e ative os workflows (você também pode disparar uma compilação manual por lá para testar).
 3. Clone o seu fork para o computador e abra a pasta no editor de texto.
 
-### 2. Editar, compilar e baixar o firmware
+### Editar, compilar e baixar o firmware
 
 1. Faça suas alterações nos arquivos de configuração (veja a estrutura na seção abaixo).
 2. Salve, faça **commit** e **push** para o seu fork no GitHub.
@@ -75,7 +75,7 @@ Edite `CONFIG_ZMK_IDLE_SLEEP_TIMEOUT` em `config/sofle.conf` informando o valor 
 
 ### Knobs e scroll do mouse no código-fonte
 
-A partir do **firmware `v1.4.0`**, você já pode alterar o comportamento dos knobs e configurar `Scroll Up`, `Scroll Dn`, `Scroll Lt` e `Scroll Rt` diretamente pela interface visual do **ZMK Studio** (veja o passo a passo na seção [Knobs / botões giratórios](../../ergonomia/MODIFICACOES_E_FUNCIONALIDADES_QUE_CONTRIBUEM_PARA_ERGONOMIA.md#4-knobs--botões-giratórios-opcional)).
+A partir do **firmware `v1.4.0`**, você já pode alterar o comportamento dos knobs e configurar `Scroll Up`, `Scroll Dn`, `Scroll Lt` e `Scroll Rt` diretamente pela interface visual do **ZMK Studio** (veja o passo a passo na seção [Knobs / botões giratórios](../../ergonomia/MODIFICACOES_E_FUNCIONALIDADES_QUE_CONTRIBUEM_PARA_ERGONOMIA.md#knobs--botões-giratórios-opcional)).
 
 Se quiser alterar os valores **padrão de fábrica** ou ajustar a **velocidade do scroll** no código-fonte:
 
@@ -107,7 +107,7 @@ sua-pasta-de-projetos/
 └── zmk-workspace/            # Toolchain isolada (Python 3.12, Zephyr SDK ARM e protoc)
 ```
 
-### 1. Pré-requisitos
+### Pré-requisitos
 
 Tenha instalados no `PATH` do sistema:
 - `git`
@@ -115,7 +115,7 @@ Tenha instalados no `PATH` do sistema:
 - `tar` (já vem nativo no Windows 10/11, Linux e macOS)
 - No Linux e macOS, também `curl` (geralmente já instalado)
 
-### 2. Preparar o ambiente (apenas uma vez)
+### Preparar o ambiente (apenas uma vez)
 
 A partir da raiz do repositório `zmk-config-tergo-sofle`, rode o script correspondente ao seu sistema operacional:
 
@@ -138,7 +138,7 @@ A partir da raiz do repositório `zmk-config-tergo-sofle`, rode o script corresp
 
 Esse script cria o ambiente virtual Python 3.12 em `../zmk-workspace`, baixa apenas a parte ARM do Zephyr SDK 0.16.8 e o `protoc` (necessário para o ZMK Studio), clona o fork `TergoTeclados/zmk` (branch `tergo-v0.3`) em `../zmk` e executa `west init` e `west update`.
 
-### 3. Compilar os arquivos `.uf2`
+### Compilar os arquivos `.uf2`
 
 Depois que o ambiente estiver pronto, use o script de build na raiz do `zmk-config-tergo-sofle`:
 

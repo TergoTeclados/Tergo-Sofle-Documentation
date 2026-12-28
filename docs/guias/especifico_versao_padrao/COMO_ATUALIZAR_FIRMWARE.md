@@ -18,7 +18,7 @@ Você pode acompanhar o processo pelo **vídeo demonstrativo** abaixo e/ou segui
 
 ---
 
-## 1. Salve suas customizações do Vial (opcional)
+## Salve suas customizações do Vial (opcional)
 
 Atualizar o _firmware_ restaura o teclado para o padrão de fábrica. Se você já personalizou teclas no Vial e não quer perder tudo:
 
@@ -26,14 +26,14 @@ Atualizar o _firmware_ restaura o teclado para o padrão de fábrica. Se você j
 2. Clique em **File > Save current layout** (ou pressione `Ctrl + S`) e salve o arquivo no seu computador.
 3. Depois da atualização, basta reimportar clicando em **File > Load saved layout**.
 
-## 2. Baixe o arquivo do firmware
+## Baixe o arquivo do firmware
 
 1. Acesse a [página da versão mais recente do Firmware (Com fio)](https://github.com/TergoTeclados/vial-qmk-firmware/releases/latest).
 2. Baixe o arquivo `.uf2` mais recente escolhendo o layout desejado (**ABNT2** ou **Internacional / ANSI**).
 
 *(Se quiser mudar para ABNT2, confira também o guia [Como usar layout Português Brasil ABNT2](./COMO_USAR_LAYOUT_PORTUGUES_BRASIL_ABNT.md).)*
 
-## 3. Grave o firmware em cada metade
+## Grave o firmware em cada metade
 
 Cada metade do teclado possui sua própria placa controladora, acessada pelo conector **USB superior** de cada lado.
 

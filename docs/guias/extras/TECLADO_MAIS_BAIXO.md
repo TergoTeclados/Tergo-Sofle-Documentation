@@ -4,7 +4,7 @@ Veio de um teclado de notebook (_low profile_) e quer diminuir a altura do seu T
 
 ![Tergo Sofle com configuração mais baixa](/img/tergo-sofle-switch-pudim.jpg)
 
-## 1. Será que o problema é mesmo a altura? {#será-que-o-que-está-afetando-sua-experiência-realmente-é-a-altura-do-teclado}
+## Será que o problema é mesmo a altura? {#será-que-o-que-está-afetando-sua-experiência-realmente-é-a-altura-do-teclado}
 
 Antes de investir em peças novas, vale testar dois ajustes gratuitos que mudam completamente a sensação de altura:
 - **[Aproximar as metades como um teclado tradicional](/docs/ergonomia/COMO_DIGITAR_COM_ERGONOMIA#primeira-forma-mais-f%C3%A1cil-de-se-adaptar):** traz mais familiaridade nos primeiros dias.
@@ -18,7 +18,7 @@ Teclados de notebook combinam teclas finas e planas, perfil baixo, curso curto e
 
 ---
 
-## 2. Diminuindo a altura fisicamente {#diminuindo-a-altura-do-teclado}
+## Diminuindo a altura fisicamente {#diminuindo-a-altura-do-teclado}
 
 A combinação ideal para o Tergo Sofle é juntar **keycaps _low profile_** + **switches mecânicos de perfil médio** (compatíveis com o padrão **MX**).
 

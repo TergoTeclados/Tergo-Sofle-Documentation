@@ -2,11 +2,11 @@
 
 Se você alterou ou removeu as teclas usadas para desbloquear o teclado no ZMK Studio, veja como recuperar o acesso:
 
-## 1. Tente a segunda forma de desbloqueio
+## Tente a segunda forma de desbloqueio
 
 Primeiro, teste a **Forma 2** (pressionar simultaneamente as duas teclas destacadas no canto) mostrada na seção [Primeiro acesso: desbloquear o teclado](../../../MANUAL_TERGO_SOFLE_WIRELESS.mdx#primeiro-acesso-desbloquear-o-teclado) do Manual Sem fio.
 
-## 2. Se não funcionar, restaure usando o firmware de desbloqueio
+## Se não funcionar, restaure usando o firmware de desbloqueio
 
 1. Baixe o [firmware especial com ZMK Studio já desbloqueado](https://drive.google.com/file/d/10Cg9ifkHMFN5sqUrocjji1m3S-rXUi6Z/view?usp=sharing).
 2. Grave esse arquivo no receptor seguindo o [guia de atualização de firmware (Wireless)](../../../guias/especifico_versao_wireless/COMO_ATUALIZAR_FIRMWARE.mdx).

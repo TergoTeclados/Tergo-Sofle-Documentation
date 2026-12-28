@@ -35,7 +35,7 @@ sidebar_position: 99
       <a href="https://zmk.dev/docs/features/studio" target="_blank" rel="noopener noreferrer">Documentação oficial</a>
     </div>
     <div className="software-card-note">
-      <p style={{margin: 0}}><strong>Primeiro acesso:</strong> é preciso desbloquear o teclado antes de editar. <a href="./MANUAL_TERGO_SOFLE_WIRELESS#5-zmk-studio-software-para-configurar-suas-teclas">Veja como fazer no Manual Sem fio</a>.</p>
+      <p style={{margin: 0}}><strong>Primeiro acesso:</strong> é preciso desbloquear o teclado antes de editar. <a href="./MANUAL_TERGO_SOFLE_WIRELESS#zmk-studio-software-para-configurar-suas-teclas">Veja como fazer no Manual Sem fio</a>.</p>
     </div>
   </div>
 </div>
